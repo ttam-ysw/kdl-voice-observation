@@ -1,0 +1,20 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-motion.js",
+    "01_KDL语音观察网页/app/frontend/fusion-demo-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.css",
+    "01_KDL语音观察网页/app/frontend/m027.html"
+  ],
+  "adjustments": [
+    "在已与M025素材字节相同的前端基础上直接调用createM021Dialog、installPressMotion、revealEditedCard，不改资源库和原颜料链。",
+    "modal-motion用于五类弹窗；transition条目仅采用interaction-motion.js中的按钮按压，不采用字母飞行或整页转场；card-motion采用操作后定位。",
+    "新增M027适配层补足select和summary的可见焦点循环、关闭后导航、卡片定位与卸载清理；减少动态遵从原组件。",
+    "interaction.css置于observation.css之后、m011.css之前；新按钮关闭旧active缩放叠加，保持真实命中区不动。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m027-demo-r5/verification.json",
+    "01_KDL语音观察网页/app/evidence/m027-demo-r5-motion/verification.json"
+  ]
+}

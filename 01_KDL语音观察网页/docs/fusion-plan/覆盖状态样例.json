@@ -1,0 +1,436 @@
+{
+  "type": "PLANNING_EXAMPLES_NOT_RUNTIME_TESTS",
+  "version": "1.1",
+  "referenceType": "AI_DRAFT_NOT_TEACHER_GOLD",
+  "cases": [
+    {
+      "id": "C01",
+      "description": "已完成归类，当前对象该指标无任何相关记录",
+      "fictional": true,
+      "input": {
+        "related_record_count": 0,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "NO_RELATED_RECORD",
+        "may_assert_no_related_record": true
+      }
+    },
+    {
+      "id": "C02",
+      "description": "U031因伤遵照教师指令休息，相关事实已确认但不能评价坚持表现",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 1,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C03",
+      "description": "有明确指标关联，但单条证据不足且教师仅保留事实",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C04",
+      "description": "可评价候选尚未经教师采纳",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 1,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": [
+          "NEEDS_REVIEW"
+        ]
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C05",
+      "description": "一项已采纳有效评价，单条采纳不等于范围充分",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C06",
+      "description": "教师依本次范围的标准确认充分，依据版本有效",
+      "fictional": true,
+      "input": {
+        "related_record_count": 2,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 2,
+        "scoped_sufficiency_valid": true,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "SUFFICIENT_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C07",
+      "description": "独立有效评价仍在，另一事件关联方向有冲突且不贡献正式评价",
+      "fictional": true,
+      "input": {
+        "related_record_count": 2,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": [
+          "CONFLICT",
+          "NEEDS_REVIEW"
+        ]
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C08",
+      "description": "尚无可归属相关记录，但分析仍在进行",
+      "fictional": true,
+      "input": {
+        "related_record_count": 0,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "PENDING",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "NO_RELATED_RECORD",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C09",
+      "description": "已有明确关联事实，新版本分析未完成；保留当前有效关联",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "PENDING",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C10",
+      "description": "对象不明的队伍材料未分摊给当前学生",
+      "fictional": true,
+      "input": {
+        "related_record_count": 0,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": [
+          "ATTRIBUTION_UNRESOLVED"
+        ]
+      },
+      "expected": {
+        "coverage_state": "NO_RELATED_RECORD",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C11",
+      "description": "当前模板尚未到时机，但已取得并采纳有效评价",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "FUTURE_PHASE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C12",
+      "description": "当前课堂安排不适用，已存在的相关材料仍可查看",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "NOT_APPLICABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C13",
+      "description": "充分性依据被撤销，只剩一项独立有效评价，旧范围确认失效",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C14",
+      "description": "所有相关记录已撤销，当前归类已完成，历史原文仍保留",
+      "fictional": true,
+      "input": {
+        "related_record_count": 0,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "NO_RELATED_RECORD",
+        "may_assert_no_related_record": true
+      }
+    },
+    {
+      "id": "C15",
+      "description": "重复提交同一条事实，不重复增加相关记录数",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 1,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C16",
+      "description": "教师评价词按规则可用且已采纳，不要求学生原话",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C17",
+      "description": "已有可评价的中性证据，neutral不自动降为情境事实",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C18",
+      "description": "来源校验失败，只有待核对材料，不能据此宣称未观察",
+      "fictional": true,
+      "input": {
+        "related_record_count": 0,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "PARTIAL_FAILED",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": [
+          "SOURCE_INVALID"
+        ]
+      },
+      "expected": {
+        "coverage_state": "NO_RELATED_RECORD",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C19",
+      "description": "旧结果全部过期，新版尚未归类，历史不能继续计数",
+      "fictional": true,
+      "input": {
+        "related_record_count": 0,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "PENDING",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "NO_RELATED_RECORD",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C20",
+      "description": "一条观察同时涉及U007和U011，每项各有一条独立可追溯关联",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 1,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "HAS_EVALUABLE_EVIDENCE",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C21",
+      "description": "已有事实且本次机会结束，不抹除已涉及",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 0,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "MISSED_OPPORTUNITY",
+        "review_flags": []
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    },
+    {
+      "id": "C22",
+      "description": "明确有比赛中断，外因限制表现归因，只记涉及",
+      "fictional": true,
+      "input": {
+        "related_record_count": 1,
+        "context_only_record_count": 1,
+        "candidate_evidence_count": 0,
+        "confirmed_evaluable_evidence_count": 0,
+        "scoped_sufficiency_valid": false,
+        "analysis_state": "COMPLETE",
+        "opportunity_state": "AVAILABLE",
+        "review_flags": [
+          "NEEDS_REVIEW"
+        ]
+      },
+      "expected": {
+        "coverage_state": "RELATED_ONLY",
+        "may_assert_no_related_record": false
+      }
+    }
+  ]
+}

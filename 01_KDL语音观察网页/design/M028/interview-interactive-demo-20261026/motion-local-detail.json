@@ -1,0 +1,107 @@
+{
+  "results": [
+    {
+      "name": "chromium: navigation animates",
+      "pass": true
+    },
+    {
+      "name": "chromium: navigation ghosts removed",
+      "pass": true
+    },
+    {
+      "name": "chromium: sheet has entry animation",
+      "pass": true
+    },
+    {
+      "name": "chromium: closing sheet has inert visual only",
+      "pass": true
+    },
+    {
+      "name": "chromium: sheet exit cleaned",
+      "pass": true
+    },
+    {
+      "name": "chromium: same speaker retains exact bubble node",
+      "pass": true
+    },
+    {
+      "name": "chromium: paused indicator does not pulse",
+      "pass": true
+    },
+    {
+      "name": "chromium: rapid sheets leave no overlay or active transition",
+      "pass": true
+    },
+    {
+      "name": "chromium: switching reduced motion cancels active transition",
+      "pass": true
+    },
+    {
+      "name": "chromium: reduced motion opens immediately",
+      "pass": true
+    },
+    {
+      "name": "chromium: reduced motion closes immediately",
+      "pass": true
+    },
+    {
+      "name": "chromium: restored motion resumes indicator",
+      "pass": true
+    },
+    {
+      "name": "webkit: navigation animates",
+      "pass": true
+    },
+    {
+      "name": "webkit: navigation ghosts removed",
+      "pass": true
+    },
+    {
+      "name": "webkit: sheet has entry animation",
+      "pass": true
+    },
+    {
+      "name": "webkit: closing sheet has inert visual only",
+      "pass": true
+    },
+    {
+      "name": "webkit: sheet exit cleaned",
+      "pass": true
+    },
+    {
+      "name": "webkit: same speaker retains exact bubble node",
+      "pass": true
+    },
+    {
+      "name": "webkit: paused indicator does not pulse",
+      "pass": true
+    },
+    {
+      "name": "webkit: rapid sheets leave no overlay or active transition",
+      "pass": true
+    },
+    {
+      "name": "webkit: switching reduced motion cancels active transition",
+      "pass": true
+    },
+    {
+      "name": "webkit: reduced motion opens immediately",
+      "pass": true
+    },
+    {
+      "name": "webkit: reduced motion closes immediately",
+      "pass": true
+    },
+    {
+      "name": "webkit: restored motion resumes indicator",
+      "pass": true
+    },
+    {
+      "name": "No script errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "physicalPhoneTest": false
+}

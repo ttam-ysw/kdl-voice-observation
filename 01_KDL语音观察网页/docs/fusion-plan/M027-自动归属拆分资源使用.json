@@ -1,0 +1,10 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-record-detail.js",
+    "01_KDL语音观察网页/app/frontend/fusion-record-checks.js",
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js"
+  ],
+  "adjustments": ["沿用手机卡牌v1复核浮层、按压及课堂卡片动效；加入返回层级、默认折叠与创建时间排序，冻结基准不改"],
+  "verificationRefs": ["01_KDL语音观察网页/app/evidence/m027-auto-preparation-20261003/browser-report.json"]
+}

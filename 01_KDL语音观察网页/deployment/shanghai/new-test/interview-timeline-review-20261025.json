@@ -1,0 +1,15 @@
+{
+  "oldManifest": "0ba146a25022c8e8033834eee4c059c0cf95bcf643301ee347edac91324af101",
+  "newManifest": "46ba744a3ecd7d1bbc42abc1b1fae240628db8e01b577e8afbeaa5ea350ab437",
+  "changes": {
+    "api": [],
+    "frontend": [
+      "frontend-pilot/src/components/InterviewCapturePanel.vue",
+      "frontend-pilot/src/components/InterviewTranscript.vue",
+      "frontend-pilot/src/components/LocalInterview.vue"
+    ]
+  },
+  "addedSchema": [],
+  "compatibilityUnchanged": true,
+  "legacyUnchanged": true
+}

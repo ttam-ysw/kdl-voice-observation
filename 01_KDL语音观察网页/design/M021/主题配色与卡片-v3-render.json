@@ -1,0 +1,30 @@
+{
+  "overflow": false,
+  "images": true,
+  "phones": [
+    {
+      "width": 387,
+      "contentWidth": 387,
+      "height": 782,
+      "contentHeight": 782
+    },
+    {
+      "width": 387,
+      "contentWidth": 387,
+      "height": 782,
+      "contentHeight": 782
+    },
+    {
+      "width": 387,
+      "contentWidth": 387,
+      "height": 782,
+      "contentHeight": 782
+    }
+  ],
+  "heights": [
+    112,
+    72
+  ],
+  "errors": [],
+  "passed": true
+}

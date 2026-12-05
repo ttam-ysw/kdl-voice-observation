@@ -1,0 +1,2912 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kdl.example/schemas/v1.4/observation-local.schema.json",
+  "title": "M014 1.4 M006 KDL 单场观察本地数据规范",
+  "description": "M014用户授权的1.4补充；准确记录识别不可用、上限复核及不可播放原音后的确认手打。1.3读取继续使用原合同，旧数据不迁移。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "errorCatalogVersion",
+    "observationContext",
+    "configSnapshot",
+    "session",
+    "records",
+    "audioAssets",
+    "retentionRuntime"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.4"
+    },
+    "errorCatalogVersion": {
+      "const": "1.1"
+    },
+    "observationContext": {
+      "$ref": "#/$defs/observationContext"
+    },
+    "configSnapshot": {
+      "$ref": "#/$defs/configSnapshot"
+    },
+    "session": {
+      "$ref": "#/$defs/session"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "audioAssets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/audioAsset"
+      }
+    },
+    "exportManifest": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/exportManifest"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "exportRuntime": {
+      "$ref": "#/$defs/exportRuntime"
+    },
+    "retentionRuntime": {
+      "$ref": "#/$defs/retentionRuntime"
+    }
+  },
+  "$defs": {
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "nullableTimestamp": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/timestamp"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "nullableIdentifier": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/identifier"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "nonblankText": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "fileName": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[^/\\\\:\\u0000-\\u001f]+$",
+      "not": {
+        "enum": [
+          ".",
+          ".."
+        ]
+      }
+    },
+    "storageKey": {
+      "type": "string",
+      "pattern": "^(audio|temp)/[A-Za-z0-9][A-Za-z0-9_-]*/[A-Za-z0-9][A-Za-z0-9_-]*$"
+    },
+    "mimeType": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+(?:;[^\\r\\n]+)?$",
+      "description": "按运行时实际返回值保存；不限定浏览器、容器或编解码器。音轨是否合格另行验证。"
+    },
+    "checksum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "observationContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observer",
+        "observationTarget"
+      ],
+      "properties": {
+        "observer": {
+          "$ref": "#/$defs/nonblankText",
+          "readOnly": true
+        },
+        "observationTarget": {
+          "$ref": "#/$defs/nonblankText",
+          "readOnly": true
+        }
+      },
+      "description": "开始前填写并锁定；姓名简称及颜色编号是约定示例，不用正则改写用户身份。readOnly 是注释，跨快照锁定由程序验证。"
+    },
+    "configSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "configVersion",
+        "minValidDurationMs",
+        "maxCaptureDurationMs",
+        "audioCleanupReminderDays",
+        "autoDeleteLocalAudio"
+      ],
+      "properties": {
+        "configVersion": {
+          "$ref": "#/$defs/nonblankText"
+        },
+        "minValidDurationMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maxCaptureDurationMs": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "audioCleanupReminderDays": {
+          "const": 7
+        },
+        "autoDeleteLocalAudio": {
+          "const": false
+        }
+      },
+      "description": "M003 当前 capture-policy-1.0 配置为800/25000毫秒；Schema保留配置可迁移性，版本取值及max>min由确定性校验验证。"
+    },
+    "scope": {
+      "enum": [
+        "session",
+        "record",
+        "audio",
+        "transcription",
+        "export"
+      ]
+    },
+    "errorPhase": {
+      "enum": [
+        "preflight",
+        "capture",
+        "finalize",
+        "storage",
+        "transcription",
+        "recovery",
+        "export"
+      ]
+    },
+    "errorCode": {
+      "$ref": "#/$defs/nonblankText",
+      "description": "保留未知错误码原值，读者采用通用展示；不把旧数据拒绝在枚举之外。"
+    },
+    "technicalContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "httpStatus": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 599
+        },
+        "retryCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "byteLength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "expectedByteLength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actualByteLength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationMs": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "description": "白名单仅收数值技术信息，禁止原文、音频、身份、密钥和任意自由文本。"
+    },
+    "activeIssue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "issueId",
+        "code",
+        "occurredAt",
+        "scope",
+        "severity"
+      ],
+      "properties": {
+        "issueId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "code": {
+          "$ref": "#/$defs/errorCode"
+        },
+        "occurredAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "severity": {
+          "enum": [
+            "warning",
+            "error",
+            "fatal"
+          ]
+        },
+        "phase": {
+          "$ref": "#/$defs/errorPhase"
+        },
+        "attemptId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "context": {
+          "$ref": "#/$defs/technicalContext"
+        }
+      }
+    },
+    "errorEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eventId",
+        "issueId",
+        "eventType",
+        "code",
+        "scope",
+        "phase",
+        "severity",
+        "occurredAt"
+      ],
+      "properties": {
+        "eventId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "issueId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "eventType": {
+          "enum": [
+            "raised",
+            "resolved"
+          ]
+        },
+        "code": {
+          "$ref": "#/$defs/errorCode"
+        },
+        "scope": {
+          "$ref": "#/$defs/scope"
+        },
+        "phase": {
+          "$ref": "#/$defs/errorPhase"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "error",
+            "fatal"
+          ]
+        },
+        "occurredAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "attemptId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "resolution": {
+          "$ref": "#/$defs/nonblankText"
+        },
+        "context": {
+          "$ref": "#/$defs/technicalContext"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "eventType": {
+                "const": "resolved"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "required": [
+              "resolution"
+            ],
+            "properties": {
+              "severity": {
+                "const": "info"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "not": {
+              "required": [
+                "resolution"
+              ],
+              "type": "object"
+            }
+          }
+        }
+      ]
+    },
+    "errorConsistency": {
+      "if": {
+        "required": [
+          "activeIssues"
+        ],
+        "properties": {
+          "activeIssues": {
+            "maxItems": 0,
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "then": {
+        "properties": {
+          "errorCode": {
+            "type": "null"
+          }
+        },
+        "type": "object"
+      },
+      "else": {
+        "properties": {
+          "errorCode": {
+            "$ref": "#/$defs/errorCode"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "endReason": {
+      "enum": [
+        "released",
+        "pointer_cancelled",
+        "pointer_capture_lost",
+        "page_hidden",
+        "page_unloading",
+        "media_track_muted",
+        "media_track_ended",
+        "input_device_changed",
+        "max_duration_reached",
+        "session_end_requested",
+        "user_cancelled",
+        "recorder_error",
+        "unclean_shutdown_detected",
+        "start_failed"
+      ]
+    },
+    "audioIntegrity": {
+      "enum": [
+        "unchecked",
+        "complete",
+        "partial",
+        "empty",
+        "unplayable",
+        "corrupted",
+        "missing"
+      ]
+    },
+    "storageStatus": {
+      "enum": [
+        "not_started",
+        "saving",
+        "saved",
+        "memory_only",
+        "verification_failed",
+        "failed",
+        "recovery_required",
+        "missing"
+      ]
+    },
+    "fallbackReason": {
+      "enum": [
+        null,
+        "capture_interrupted",
+        "audio_too_short",
+        "audio_unavailable"
+      ]
+    },
+    "capturePhase": {
+      "enum": [
+        "starting",
+        "recording",
+        "finalizing",
+        "saving",
+        "completed",
+        "interrupted",
+        "awaiting_user_choice",
+        "manual_entry",
+        "ready_to_archive",
+        "failed",
+        "recovery_required"
+      ]
+    },
+    "attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attemptId",
+        "attemptSequence",
+        "phase",
+        "startedAt",
+        "lastChunkPersistedAt",
+        "persistedChunkCount",
+        "temporaryAudioKey",
+        "audioIntegrity",
+        "storageStatus",
+        "fallbackReason"
+      ],
+      "properties": {
+        "attemptId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "attemptSequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "phase": {
+          "$ref": "#/$defs/capturePhase"
+        },
+        "startedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "lastChunkPersistedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "persistedChunkCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "temporaryAudioKey": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/storageKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "audioIntegrity": {
+          "$ref": "#/$defs/audioIntegrity"
+        },
+        "storageStatus": {
+          "$ref": "#/$defs/storageStatus"
+        },
+        "fallbackReason": {
+          "$ref": "#/$defs/fallbackReason"
+        },
+        "endReason": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/endReason"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mimeType": {
+          "$ref": "#/$defs/mimeType"
+        },
+        "fileExtension": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]+$"
+        },
+        "byteLength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationMs": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "checksum": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/checksum"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "description": "M003临时录音格；没有可播放原音可为null键，已有可播放临时原音的键不能被重录覆盖。"
+    },
+    "activeCapture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "draftId",
+        "finalizeId",
+        "captureOrder",
+        "phase",
+        "currentAttemptId",
+        "attempts"
+      ],
+      "properties": {
+        "draftId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "finalizeId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "captureOrder": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "phase": {
+          "$ref": "#/$defs/capturePhase"
+        },
+        "currentAttemptId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "attempts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/attempt"
+          }
+        },
+        "capturedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "rawText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "textSource": {
+          "enum": [
+            null,
+            "manual",
+            "asr"
+          ]
+        },
+        "captureResolution": {
+          "enum": [
+            "pending",
+            "manual_entry",
+            "not_required"
+          ]
+        },
+        "manualEntryReason": {
+          "$ref": "#/$defs/manualEntryReason"
+        },
+        "errorCode": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/errorCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "activeIssues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/activeIssue"
+          }
+        },
+        "errorHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/errorEvent"
+          }
+        }
+      },
+      "dependentRequired": {
+        "errorCode": [
+          "activeIssues",
+          "errorHistory"
+        ],
+        "activeIssues": [
+          "errorCode",
+          "errorHistory"
+        ],
+        "errorHistory": [
+          "errorCode",
+          "activeIssues"
+        ]
+      },
+      "allOf": [
+        {
+          "$ref": "#/$defs/errorConsistency"
+        }
+      ]
+    },
+    "pendingCapture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "draftId",
+        "finalizeId",
+        "captureOrder",
+        "phase",
+        "selectedAttemptId",
+        "attempts",
+        "audioStorageStatus",
+        "transcriptionStatus",
+        "errorCode",
+        "activeIssues",
+        "errorHistory"
+      ],
+      "properties": {
+        "draftId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "finalizeId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "captureOrder": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "phase": {
+          "enum": [
+            "queued_for_asr",
+            "asr_uploading",
+            "asr_processing",
+            "ready_to_archive",
+            "asr_failed_waiting_action"
+          ]
+        },
+        "selectedAttemptId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "attempts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/attempt"
+          }
+        },
+        "audioStorageStatus": {
+          "const": "saved"
+        },
+        "transcriptionStatus": {
+          "enum": [
+            "not_requested",
+            "deferred",
+            "queued",
+            "uploading",
+            "processing",
+            "completed",
+            "failed",
+            "retrying",
+            "cancelled",
+            "skipped_by_user"
+          ]
+        },
+        "capturedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "captureStatus": {
+          "enum": [
+            "completed",
+            "interrupted",
+            "failed"
+          ]
+        },
+        "endReason": {
+          "$ref": "#/$defs/endReason"
+        },
+        "audioIntegrity": {
+          "$ref": "#/$defs/audioIntegrity"
+        },
+        "rawText": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "textSource": {
+          "enum": [
+            null,
+            "asr",
+            "manual"
+          ]
+        },
+        "errorCode": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/errorCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "activeIssues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/activeIssue"
+          }
+        },
+        "errorHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/errorEvent"
+          }
+        },
+        "manualEntryReason": {
+          "enum": [
+            "asr_unavailable"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "#/$defs/errorConsistency"
+        },
+        {
+          "if": {
+            "properties": {
+              "phase": {
+                "const": "ready_to_archive"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "required": [
+              "rawText",
+              "textSource"
+            ],
+            "properties": {
+              "transcriptionStatus": {
+                "enum": [
+                  "completed",
+                  "skipped_by_user"
+                ]
+              },
+              "rawText": {
+                "$ref": "#/$defs/nonblankText"
+              },
+              "textSource": {
+                "enum": [
+                  "asr",
+                  "manual"
+                ]
+              },
+              "errorCode": {
+                "type": "null"
+              },
+              "activeIssues": {
+                "maxItems": 0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "phase": {
+                "const": "asr_failed_waiting_action"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "transcriptionStatus": {
+                "enum": [
+                  "failed",
+                  "cancelled"
+                ]
+              },
+              "activeIssues": {
+                "minItems": 1,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "phase": {
+                "const": "asr_processing"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "transcriptionStatus": {
+                "enum": [
+                  "processing",
+                  "retrying"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "phase": {
+                "const": "asr_uploading"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "transcriptionStatus": {
+                "enum": [
+                  "uploading",
+                  "retrying"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "phase": {
+                "const": "queued_for_asr"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "transcriptionStatus": {
+                "enum": [
+                  "not_requested",
+                  "deferred",
+                  "queued",
+                  "retrying"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "textSource": {
+                "const": "manual"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "required": [
+              "manualEntryReason"
+            ],
+            "properties": {
+              "phase": {
+                "const": "ready_to_archive"
+              },
+              "transcriptionStatus": {
+                "const": "skipped_by_user"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "not": {
+              "required": [
+                "manualEntryReason"
+              ],
+              "type": "object"
+            }
+          }
+        }
+      ]
+    },
+    "pendingItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "recording",
+            "saving",
+            "transcription",
+            "manual_entry",
+            "rerecord",
+            "asr_failed",
+            "awaiting_user_choice",
+            "archive_order",
+            "active_issue",
+            "not_started"
+          ]
+        },
+        "draftId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "issueId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        }
+      }
+    },
+    "endEligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canEnd",
+        "pendingItems"
+      ],
+      "properties": {
+        "canEnd": {
+          "type": "boolean"
+        },
+        "pendingItems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pendingItem"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "canEnd": {
+                "const": true
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "pendingItems": {
+                "maxItems": 0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "pendingItems": {
+                "minItems": 1,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sessionId",
+        "sessionStatus",
+        "recorderReadinessStatus",
+        "contextLockedAt",
+        "startedAt",
+        "endedAt",
+        "updatedAt",
+        "endEligibility",
+        "activeCapture",
+        "pendingCaptures",
+        "errorCode",
+        "activeIssues",
+        "errorHistory"
+      ],
+      "properties": {
+        "sessionId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "sessionStatus": {
+          "enum": [
+            "not_started",
+            "starting",
+            "observing",
+            "ending",
+            "ended",
+            "recovering",
+            "blocked"
+          ]
+        },
+        "recorderReadinessStatus": {
+          "enum": [
+            "not_checked",
+            "requesting_permission",
+            "self_checking",
+            "ready",
+            "blocked",
+            "unavailable"
+          ]
+        },
+        "contextLockedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "startedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "endedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "endEligibility": {
+          "$ref": "#/$defs/endEligibility"
+        },
+        "activeCapture": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/activeCapture"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pendingCaptures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pendingCapture"
+          }
+        },
+        "errorCode": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/errorCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "activeIssues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/activeIssue"
+          }
+        },
+        "errorHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/errorEvent"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "#/$defs/errorConsistency"
+        },
+        {
+          "if": {
+            "properties": {
+              "sessionStatus": {
+                "enum": [
+                  "observing",
+                  "ending",
+                  "ended"
+                ]
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "startedAt": {
+                "$ref": "#/$defs/timestamp"
+              },
+              "contextLockedAt": {
+                "$ref": "#/$defs/timestamp"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "sessionStatus": {
+                "const": "ended"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "endedAt": {
+                "$ref": "#/$defs/timestamp"
+              },
+              "activeCapture": {
+                "type": "null"
+              },
+              "pendingCaptures": {
+                "maxItems": 0,
+                "type": "array"
+              },
+              "endEligibility": {
+                "properties": {
+                  "canEnd": {
+                    "const": true
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "sessionStatus": {
+                "enum": [
+                  "not_started",
+                  "starting",
+                  "observing"
+                ]
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "endedAt": {
+                "type": "null"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "endEligibility": {
+                "properties": {
+                  "canEnd": {
+                    "const": true
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "activeCapture": {
+                "type": "null"
+              },
+              "pendingCaptures": {
+                "maxItems": 0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "attemptHistory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attemptId",
+        "attemptSequence",
+        "outcome",
+        "temporaryAudioDisposition"
+      ],
+      "properties": {
+        "attemptId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "attemptSequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "outcome": {
+          "enum": [
+            "selected_as_source",
+            "selected_without_audio",
+            "superseded_after_rerecord"
+          ]
+        },
+        "temporaryAudioDisposition": {
+          "enum": [
+            "promoted_to_formal_audio",
+            "no_audio_created",
+            "deleted_after_formal_archive",
+            "retained_pending_cleanup"
+          ]
+        },
+        "endReason": {
+          "$ref": "#/$defs/endReason"
+        },
+        "audioIntegrity": {
+          "$ref": "#/$defs/audioIntegrity"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "selected_as_source"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "temporaryAudioDisposition": {
+                "const": "promoted_to_formal_audio"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "selected_without_audio"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "temporaryAudioDisposition": {
+                "const": "no_audio_created"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "revisionEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revisionId",
+        "action",
+        "occurredAt"
+      ],
+      "properties": {
+        "revisionId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "action": {
+          "enum": [
+            "edit",
+            "revoke",
+            "restore"
+          ]
+        },
+        "occurredAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "beforeText": {
+          "$ref": "#/$defs/nonblankText"
+        },
+        "afterText": {
+          "$ref": "#/$defs/nonblankText"
+        },
+        "previousRevoked": {
+          "type": "boolean"
+        },
+        "nextRevoked": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "action": {
+                "const": "edit"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "required": [
+              "beforeText",
+              "afterText"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "previousRevoked"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "required": [
+                    "nextRevoked"
+                  ],
+                  "type": "object"
+                }
+              ]
+            },
+            "type": "object"
+          },
+          "else": {
+            "required": [
+              "previousRevoked",
+              "nextRevoked"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "beforeText"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "required": [
+                    "afterText"
+                  ],
+                  "type": "object"
+                }
+              ]
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "action": {
+                "const": "revoke"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "previousRevoked": {
+                "const": false
+              },
+              "nextRevoked": {
+                "const": true
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "action": {
+                "const": "restore"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "previousRevoked": {
+                "const": true
+              },
+              "nextRevoked": {
+                "const": false
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recordId",
+        "finalizeId",
+        "sourceAttemptId",
+        "captureOrder",
+        "captureAttemptHistory",
+        "sequence",
+        "capturedAt",
+        "captureStatus",
+        "endReason",
+        "audioIntegrity",
+        "captureResolution",
+        "needsReview",
+        "reviewReasons",
+        "recordStorageStatus",
+        "audioStorageStatus",
+        "audioEvidenceStatus",
+        "transcriptionStatus",
+        "audioId",
+        "rawText",
+        "textSource",
+        "manualEntryReason",
+        "editedText",
+        "revisionHistory",
+        "revoked",
+        "errorCode",
+        "activeIssues",
+        "errorHistory"
+      ],
+      "properties": {
+        "recordId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "finalizeId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "sourceAttemptId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "captureOrder": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "capturedAt": {
+          "$ref": "#/$defs/timestamp",
+          "readOnly": true
+        },
+        "captureAttemptHistory": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/attemptHistory"
+          }
+        },
+        "captureStatus": {
+          "enum": [
+            "completed",
+            "interrupted",
+            "failed"
+          ]
+        },
+        "endReason": {
+          "$ref": "#/$defs/endReason"
+        },
+        "audioIntegrity": {
+          "enum": [
+            "complete",
+            "partial",
+            "missing",
+            "unplayable"
+          ]
+        },
+        "captureResolution": {
+          "enum": [
+            "not_required",
+            "manual_entry"
+          ]
+        },
+        "needsReview": {
+          "type": "boolean"
+        },
+        "reviewReasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "max_duration_reached",
+              "asr_low_confidence",
+              "asr_uncertain_segment",
+              "audio_evidence_missing",
+              "audio_unplayable"
+            ]
+          }
+        },
+        "recordStorageStatus": {
+          "const": "saved"
+        },
+        "audioStorageStatus": {
+          "enum": [
+            "saved",
+            "missing",
+            "deleted"
+          ]
+        },
+        "audioEvidenceStatus": {
+          "enum": [
+            "present_local",
+            "missing_from_capture",
+            "deleted_locally_after_export",
+            "present_unplayable"
+          ]
+        },
+        "transcriptionStatus": {
+          "enum": [
+            "completed",
+            "skipped_by_user",
+            "not_applicable"
+          ]
+        },
+        "audioId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "rawText": {
+          "$ref": "#/$defs/nonblankText",
+          "readOnly": true
+        },
+        "textSource": {
+          "enum": [
+            "asr",
+            "manual"
+          ],
+          "readOnly": true
+        },
+        "manualEntryReason": {
+          "$ref": "#/$defs/manualEntryReason",
+          "readOnly": true
+        },
+        "editedText": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/nonblankText"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revisionHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/revisionEvent"
+          }
+        },
+        "revoked": {
+          "type": "boolean"
+        },
+        "errorCode": {
+          "type": "null"
+        },
+        "activeIssues": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "errorHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/errorEvent"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "needsReview": {
+                "const": true
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "reviewReasons": {
+                "minItems": 1,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "reviewReasons": {
+                "maxItems": 0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "textSource": {
+                "const": "asr"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "transcriptionStatus": {
+                "const": "completed"
+              },
+              "manualEntryReason": {
+                "type": "null"
+              },
+              "captureResolution": {
+                "const": "not_required"
+              },
+              "captureStatus": {
+                "const": "completed"
+              },
+              "audioIntegrity": {
+                "const": "complete"
+              },
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "captureResolution": {
+                "const": "manual_entry"
+              },
+              "manualEntryReason": {
+                "enum": [
+                  "capture_interrupted",
+                  "audio_too_short",
+                  "audio_unavailable",
+                  "asr_unavailable",
+                  "max_duration_reached",
+                  "audio_unplayable"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "manualEntryReason": {
+                "const": "capture_interrupted"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "captureStatus": {
+                "const": "interrupted"
+              },
+              "transcriptionStatus": {
+                "const": "skipped_by_user"
+              },
+              "audioIntegrity": {
+                "enum": [
+                  "complete",
+                  "partial"
+                ]
+              },
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "manualEntryReason": {
+                "const": "audio_too_short"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "captureStatus": {
+                "const": "completed"
+              },
+              "endReason": {
+                "const": "released"
+              },
+              "transcriptionStatus": {
+                "const": "skipped_by_user"
+              },
+              "audioIntegrity": {
+                "const": "complete"
+              },
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "manualEntryReason": {
+                "const": "audio_unavailable"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioEvidenceStatus": {
+                "const": "missing_from_capture"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "captureStatus": {
+                "const": "completed"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "endReason": {
+                "enum": [
+                  "released",
+                  "max_duration_reached"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "captureStatus": {
+                "const": "interrupted"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "endReason": {
+                "not": {
+                  "enum": [
+                    "released",
+                    "max_duration_reached",
+                    "start_failed"
+                  ]
+                }
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "endReason": {
+                "const": "max_duration_reached"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "captureStatus": {
+                "const": "completed"
+              },
+              "audioIntegrity": {
+                "enum": [
+                  "complete",
+                  "unplayable"
+                ]
+              },
+              "needsReview": {
+                "const": true
+              },
+              "reviewReasons": {
+                "contains": {
+                  "const": "max_duration_reached"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "audioEvidenceStatus": {
+                "const": "present_local"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioStorageStatus": {
+                "const": "saved"
+              },
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              },
+              "audioIntegrity": {
+                "enum": [
+                  "complete",
+                  "partial"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "audioEvidenceStatus": {
+                "const": "deleted_locally_after_export"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioStorageStatus": {
+                "const": "deleted"
+              },
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              },
+              "audioIntegrity": {
+                "enum": [
+                  "complete",
+                  "partial"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "audioEvidenceStatus": {
+                "const": "missing_from_capture"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioStorageStatus": {
+                "const": "missing"
+              },
+              "audioId": {
+                "type": "null"
+              },
+              "audioIntegrity": {
+                "const": "missing"
+              },
+              "captureStatus": {
+                "const": "failed"
+              },
+              "captureResolution": {
+                "const": "manual_entry"
+              },
+              "textSource": {
+                "const": "manual"
+              },
+              "manualEntryReason": {
+                "const": "audio_unavailable"
+              },
+              "transcriptionStatus": {
+                "const": "not_applicable"
+              },
+              "needsReview": {
+                "const": true
+              },
+              "reviewReasons": {
+                "contains": {
+                  "const": "audio_evidence_missing"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "reviewReasons": {
+                "contains": {
+                  "const": "audio_evidence_missing"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioEvidenceStatus": {
+                "enum": [
+                  "missing_from_capture",
+                  "present_unplayable"
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "reviewReasons": {
+                "contains": {
+                  "const": "max_duration_reached"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "endReason": {
+                "const": "max_duration_reached"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "reviewReasons": {
+                "contains": {
+                  "enum": [
+                    "asr_low_confidence",
+                    "asr_uncertain_segment"
+                  ]
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "textSource": {
+                "const": "asr"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "manualEntryReason": {
+                "const": "asr_unavailable"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "textSource": {
+                "const": "manual"
+              },
+              "transcriptionStatus": {
+                "const": "skipped_by_user"
+              },
+              "captureStatus": {
+                "const": "completed"
+              },
+              "endReason": {
+                "const": "released"
+              },
+              "audioIntegrity": {
+                "const": "complete"
+              },
+              "audioEvidenceStatus": {
+                "const": "present_local"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "manualEntryReason": {
+                "const": "max_duration_reached"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "textSource": {
+                "const": "manual"
+              },
+              "transcriptionStatus": {
+                "const": "skipped_by_user"
+              },
+              "captureStatus": {
+                "const": "completed"
+              },
+              "endReason": {
+                "const": "max_duration_reached"
+              },
+              "audioIntegrity": {
+                "const": "complete"
+              },
+              "audioEvidenceStatus": {
+                "const": "present_local"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "manualEntryReason": {
+                "const": "audio_unplayable"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "textSource": {
+                "const": "manual"
+              },
+              "transcriptionStatus": {
+                "const": "skipped_by_user"
+              },
+              "audioIntegrity": {
+                "const": "unplayable"
+              },
+              "audioEvidenceStatus": {
+                "const": "present_unplayable"
+              },
+              "needsReview": {
+                "const": true
+              },
+              "reviewReasons": {
+                "type": "array",
+                "allOf": [
+                  {
+                    "contains": {
+                      "const": "audio_evidence_missing"
+                    }
+                  },
+                  {
+                    "contains": {
+                      "const": "audio_unplayable"
+                    }
+                  }
+                ]
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "audioEvidenceStatus": {
+                "const": "present_unplayable"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioIntegrity": {
+                "const": "unplayable"
+              },
+              "manualEntryReason": {
+                "const": "audio_unplayable"
+              },
+              "audioStorageStatus": {
+                "const": "saved"
+              },
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "audioAsset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audioId",
+        "recordId",
+        "sourceAttemptId",
+        "storageKey",
+        "localAvailability",
+        "deletedAt",
+        "deletionReason",
+        "mimeType",
+        "fileExtension",
+        "byteLength",
+        "durationMs",
+        "checksum"
+      ],
+      "properties": {
+        "audioId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "recordId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "sourceAttemptId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "storageKey": {
+          "$ref": "#/$defs/storageKey"
+        },
+        "localAvailability": {
+          "enum": [
+            "present",
+            "deleted"
+          ]
+        },
+        "deletedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "deletionReason": {
+          "enum": [
+            null,
+            "user_deleted_after_confirmed_export"
+          ]
+        },
+        "mimeType": {
+          "$ref": "#/$defs/mimeType"
+        },
+        "fileExtension": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9]+$"
+        },
+        "byteLength": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "durationMs": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "checksum": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/checksum"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exportedFileName": {
+          "$ref": "#/$defs/fileName"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "localAvailability": {
+                "const": "deleted"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "required": [
+              "exportedFileName"
+            ],
+            "properties": {
+              "deletedAt": {
+                "$ref": "#/$defs/timestamp"
+              },
+              "deletionReason": {
+                "const": "user_deleted_after_confirmed_export"
+              },
+              "checksum": {
+                "$ref": "#/$defs/checksum"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "deletedAt": {
+                "type": "null"
+              },
+              "deletionReason": {
+                "type": "null"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "audioInventoryItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recordId",
+        "audioId",
+        "expectedFileName",
+        "evidenceStatus"
+      ],
+      "properties": {
+        "recordId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "audioId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "expectedFileName": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/fileName"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceStatus": {
+          "enum": [
+            "present",
+            "missing_by_confirmed_exception"
+          ],
+          "description": "固定清单只区分曾取得应配原音与采集时缺失特例；present不声称原音当前仍在本机。"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "evidenceStatus": {
+                "const": "missing_by_confirmed_exception"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioId": {
+                "type": "null"
+              },
+              "expectedFileName": {
+                "type": "null"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "audioId": {
+                "$ref": "#/$defs/identifier"
+              },
+              "expectedFileName": {
+                "$ref": "#/$defs/fileName"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "exportManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exportSetId",
+        "ledgerSnapshotId",
+        "snapshotCreatedAt",
+        "audioInventory"
+      ],
+      "properties": {
+        "exportSetId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "ledgerSnapshotId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "snapshotCreatedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "audioInventory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/audioInventoryItem"
+          }
+        }
+      },
+      "description": "固定清单，包含无原音特例及撤销记录；不包含两阶段未来结果、本地删除进度或导出确认。"
+    },
+    "delivery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "deliveryStatus",
+        "fileName",
+        "contains",
+        "createdAt",
+        "deliveredAt"
+      ],
+      "properties": {
+        "deliveryStatus": {
+          "enum": [
+            "not_started",
+            "preparing",
+            "ready",
+            "handed_off",
+            "failed"
+          ]
+        },
+        "fileName": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/fileName"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contains": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "createdAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "deliveredAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "deliveryStatus": {
+                "const": "handed_off"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "fileName": {
+                "$ref": "#/$defs/fileName"
+              },
+              "createdAt": {
+                "$ref": "#/$defs/timestamp"
+              },
+              "deliveredAt": {
+                "$ref": "#/$defs/timestamp"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "deliveredAt": {
+                "type": "null"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "exportHistoryEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exportSetId",
+        "ledgerSnapshotId",
+        "ledgerDeliveredAt",
+        "audioDeliveredAt",
+        "userConfirmedAt"
+      ],
+      "properties": {
+        "exportSetId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "ledgerSnapshotId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "ledgerDeliveredAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "audioDeliveredAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "userConfirmedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        }
+      }
+    },
+    "exportRuntime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "localOnly",
+        "exportSetId",
+        "status",
+        "ledger",
+        "audio",
+        "history"
+      ],
+      "properties": {
+        "localOnly": {
+          "const": true
+        },
+        "exportSetId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "status": {
+          "enum": [
+            "not_started",
+            "ledger_preparing",
+            "ledger_exported",
+            "audio_preparing",
+            "completed",
+            "partial",
+            "failed"
+          ]
+        },
+        "ledger": {
+          "$ref": "#/$defs/delivery"
+        },
+        "audio": {
+          "$ref": "#/$defs/delivery"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exportHistoryEntry"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "completed"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "ledger": {
+                "properties": {
+                  "deliveryStatus": {
+                    "const": "handed_off"
+                  }
+                },
+                "type": "object"
+              },
+              "audio": {
+                "properties": {
+                  "deliveryStatus": {
+                    "const": "handed_off"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "ledger_exported",
+                  "audio_preparing",
+                  "partial"
+                ]
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "ledger": {
+                "properties": {
+                  "deliveryStatus": {
+                    "const": "handed_off"
+                  }
+                },
+                "type": "object"
+              },
+              "audio": {
+                "properties": {
+                  "deliveryStatus": {
+                    "not": {
+                      "const": "handed_off"
+                    }
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "not": {
+                  "const": "not_started"
+                }
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "exportSetId": {
+                "$ref": "#/$defs/identifier"
+              },
+              "history": {
+                "minItems": 1,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "audio": {
+                "properties": {
+                  "deliveryStatus": {
+                    "enum": [
+                      "preparing",
+                      "ready",
+                      "handed_off"
+                    ]
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "ledger": {
+                "properties": {
+                  "deliveryStatus": {
+                    "const": "handed_off"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ],
+      "description": "M006补齐交付时间与history，保留旧批次事实；handoff不代表用户已永久保存。不进入对外账本。"
+    },
+    "exportConfirmation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "exportSetId",
+        "confirmedAt",
+        "confirmationMethod"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_confirmed",
+            "confirmed"
+          ]
+        },
+        "exportSetId": {
+          "$ref": "#/$defs/nullableIdentifier"
+        },
+        "confirmedAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "confirmationMethod": {
+          "enum": [
+            null,
+            "user_confirmed_files_openable"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "confirmed"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "exportSetId": {
+                "$ref": "#/$defs/identifier"
+              },
+              "confirmedAt": {
+                "$ref": "#/$defs/timestamp"
+              },
+              "confirmationMethod": {
+                "const": "user_confirmed_files_openable"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "exportSetId": {
+                "type": "null"
+              },
+              "confirmedAt": {
+                "type": "null"
+              },
+              "confirmationMethod": {
+                "type": "null"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "audioDeletionEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "deletionId",
+        "deletedAt",
+        "method",
+        "exportSetId",
+        "userConfirmed",
+        "audioIds"
+      ],
+      "properties": {
+        "deletionId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "deletedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "method": {
+          "const": "user_delete_local_audio"
+        },
+        "exportSetId": {
+          "$ref": "#/$defs/identifier"
+        },
+        "userConfirmed": {
+          "const": true
+        },
+        "audioIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          }
+        }
+      },
+      "description": "一次整节课本机原音删除成功事件；记录时间、方式、批次及明确用户确认。失败事实进入session.errorHistory。"
+    },
+    "retentionRuntime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "localOnly",
+        "exportConfirmation",
+        "cleanupReminderAt",
+        "cleanupReminderStatus",
+        "cleanupReminderDelivery",
+        "localAudioDeletionStatus",
+        "audioDeletionHistory"
+      ],
+      "properties": {
+        "localOnly": {
+          "const": true
+        },
+        "exportConfirmation": {
+          "$ref": "#/$defs/exportConfirmation"
+        },
+        "cleanupReminderAt": {
+          "$ref": "#/$defs/nullableTimestamp"
+        },
+        "cleanupReminderStatus": {
+          "enum": [
+            "not_scheduled",
+            "not_due",
+            "due",
+            "dismissed",
+            "not_applicable"
+          ]
+        },
+        "cleanupReminderDelivery": {
+          "const": "in_app_on_next_open"
+        },
+        "localAudioDeletionStatus": {
+          "enum": [
+            "not_deleted",
+            "deleting",
+            "deleted",
+            "failed"
+          ]
+        },
+        "audioDeletionHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/audioDeletionEvent"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "exportConfirmation": {
+                "properties": {
+                  "status": {
+                    "const": "not_confirmed"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "cleanupReminderAt": {
+                "type": "null"
+              },
+              "cleanupReminderStatus": {
+                "const": "not_scheduled"
+              },
+              "localAudioDeletionStatus": {
+                "const": "not_deleted"
+              },
+              "audioDeletionHistory": {
+                "maxItems": 0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "else": {
+            "properties": {
+              "cleanupReminderAt": {
+                "$ref": "#/$defs/timestamp"
+              }
+            },
+            "type": "object"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "localAudioDeletionStatus": {
+                "const": "deleted"
+              }
+            },
+            "type": "object"
+          },
+          "then": {
+            "properties": {
+              "audioDeletionHistory": {
+                "minItems": 1,
+                "type": "array"
+              },
+              "exportConfirmation": {
+                "properties": {
+                  "status": {
+                    "const": "confirmed"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        }
+      ]
+    },
+    "manualEntryReason": {
+      "enum": [
+        null,
+        "capture_interrupted",
+        "audio_too_short",
+        "audio_unavailable",
+        "asr_unavailable",
+        "max_duration_reached",
+        "audio_unplayable"
+      ]
+    }
+  }
+}

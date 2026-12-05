@@ -1,0 +1,27 @@
+/* M027 phone cards. The pick screen supplies the surrounding classroom and GO control. */
+.kdl-pick-deck{width:100%;min-width:0;overflow-x:clip;overflow-y:visible}
+.kdl-pick-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}
+.kdl-pick-range{color:#6e7c70;font-size:12px;min-width:0}
+.kdl-pick-paging{display:flex;gap:8px}
+.kdl-pick-paging button{min-width:88px;min-height:44px;padding:8px 12px;border:1px solid #155eef30;border-radius:14px;background:#e8f2f7;color:#155eef;font:inherit;font-size:13px}
+.kdl-pick-paging button:disabled{opacity:.5}
+.kdl-pick-fan{position:relative;height:225px;perspective:900px;overflow:visible;transform-origin:50% 50%;transform-style:preserve-3d}
+.kdl-pick-fan .person-card.kdl-pick-card{position:absolute;display:block;box-sizing:border-box;width:100px;height:162px;left:var(--left);top:var(--top);z-index:var(--layer);transform:rotate(var(--angle)) translateY(var(--pull,0px));transform-origin:50% 90%;margin:0;padding:0;border:0;border-radius:16px;background:transparent;color:inherit;box-shadow:none;touch-action:manipulation;cursor:pointer;transform-style:preserve-3d;-webkit-tap-highlight-color:transparent;transition:none}
+.kdl-pick-turn{position:absolute;inset:0;display:block;transform-style:preserve-3d;transform-origin:50% 50%}
+.kdl-pick-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:12px;border:1px solid var(--accent);border-radius:16px;background:var(--soft);color:var(--accent);text-align:left;box-shadow:0 10px 24px #18232d15;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.kdl-pick-face[data-selected]{border-width:2px}
+.kdl-pick-face[data-side=back]{transform:rotateY(180deg)}
+.kdl-pick-face[data-tone=green]{--accent:#248641;--soft:#edf6ef}
+.kdl-pick-face[data-tone=blue]{--accent:#155eef;--soft:#e8f2f7}
+.kdl-pick-face[data-tone=red]{--accent:#c93430;--soft:#fff0ed}
+.kdl-pick-face small{display:block;margin:0;font-size:12px;line-height:1.5;font-weight:400;overflow-wrap:anywhere}
+.kdl-pick-face strong{display:block;max-width:100%;font-size:36px;line-height:1;font-weight:750;letter-spacing:-1px;overflow:hidden;text-overflow:ellipsis}
+.kdl-pick-face em{font-size:12px;line-height:1.5;font-style:normal;overflow-wrap:anywhere}
+.kdl-pick-card:focus-visible{outline:none}
+.kdl-pick-card:focus-visible .kdl-pick-face{outline:2px solid #155eef;outline-offset:2px}
+.kdl-pick-fan[data-flipping] .kdl-pick-card{pointer-events:none}
+@media(max-width:350px){
+  .kdl-pick-fan .person-card.kdl-pick-card{width:92px;height:154px}
+  .kdl-pick-face strong{font-size:34px}
+}
+@media(max-height:740px){.kdl-pick-fan{height:208px}}

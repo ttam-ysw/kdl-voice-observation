@@ -1,0 +1,50 @@
+[
+  {
+    "path": ".co-creation/workflow.json",
+    "sha256": "C3500E83BC7CD5B61E09FBFAA0C4168CA9018A6A2D4DE46CC1EAD49A38002DF5"
+  },
+  {
+    "path": ".co-creation/workflow.json.bak",
+    "sha256": "B6F9FBEE47DB33CEBE2729C41020A6E9C6CAF306825AAA1717538F2AE5EFDBFD"
+  },
+  {
+    "path": ".co-creation/ui-resources.json",
+    "sha256": "43A4F3CA319AD708A159AA90AAE3918BE104E6AABC9A353136453D85C841536F"
+  },
+  {
+    "path": "02_AI共创开发工具/UI资源库/基准/当前UI基准.json",
+    "sha256": "C34374E6D9D69F69FB8FCB458A48902A625BE9D10405F5AFF4F91A34AA2C380A"
+  },
+  {
+    "path": "02_AI共创开发工具/co-creation-mcp/dist/server.mjs",
+    "sha256": "F392A31BED9E87AF17649EE69C72517B58B10ED552714E12D89FBABB329A5F95"
+  },
+  {
+    "path": "02_AI共创开发工具/co-creation-mcp/package.json",
+    "sha256": "005140F10DF3AD74E96098A519AFB62F31EEC3133FA642F15BBFB09EBAE60639"
+  },
+  {
+    "path": "02_AI共创开发工具/co-creation-mcp/package-lock.json",
+    "sha256": "2DC8F703462EA2FDEBD62952942BD85E46062F028B078304A2D5B3AA6D42F51A"
+  },
+  {
+    "path": "02_AI共创开发工具/co-creation-mcp/.mcp.json",
+    "sha256": "D4B60AD7E394C3CC122D5184C7022DDE971193BA116B74250CE5C19A657F51D9"
+  },
+  {
+    "path": "01_KDL语音观察网页/app/package.json",
+    "sha256": "14405F37F4F9300D8772F5305048AF9CF2BB853C5C44680510A7493E45545B8E"
+  },
+  {
+    "path": "01_KDL语音观察网页/app/package-lock.json",
+    "sha256": "0535E90F7079AB31DDD5F8BCE87952C8EC6C322EFEDBB47135473F4EEDC0343F"
+  },
+  {
+    "path": "01_KDL语音观察网页/app/.node-version",
+    "sha256": "7E8A2FA94951112B894A3DBE3D05EFEF5E9263741FA49125F0A70F40FEDAB4CC"
+  },
+  {
+    "path": "01_KDL语音观察网页/app/dist-current-observation-nuxt/build-manifest.json",
+    "sha256": "CA163D8F5B6145759A90E9C64E35AA42019AA0E775420FCFE12311C45DBA4282"
+  }
+]

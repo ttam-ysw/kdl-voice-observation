@@ -1,0 +1,5 @@
+.demo-build/
+.output/
+.nuxt/
+node_modules/
+dist/

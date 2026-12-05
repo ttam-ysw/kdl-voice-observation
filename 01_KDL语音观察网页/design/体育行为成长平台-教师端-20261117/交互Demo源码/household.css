@@ -1,0 +1,55 @@
+.household-portal .catalog,.household-portal .stage-label{display:none}
+.household-portal .stage{justify-content:center}
+.house-screen{background:var(--white)}
+.house-screen .topbar{min-height:80px;padding-top:20px;padding-bottom:15px}
+.house-screen .heading h1{font-size:22px;letter-spacing:-.02em}
+.house-screen .heading p{font-size:13px}
+.house-screen .topbar .logo{width:42px}
+.house-screen .tabs,.house-screen .foot{background:var(--white)}
+.house-lead,.house-detail-head{border-top:1px solid var(--line);padding:24px 0 8px}
+.house-kicker,.house-row small,.house-count,.house-empty,.house-lead>small{color:var(--muted);font-size:13px;font-weight:400}
+.house-lead h2,.house-detail-head h2{font-size:clamp(25px,7vw,30px);font-weight:650;line-height:1.35;letter-spacing:-.025em;margin:6px 0 0;overflow-wrap:anywhere}
+.house-lead-copy{font-size:17px;line-height:1.75;margin:14px 0 4px;white-space:pre-line;overflow-wrap:anywhere}
+.house-lead .lesson-entry{margin-top:23px}
+.house-line,.house-edit{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;border-block:1px solid var(--line);font-size:15px;font-weight:600}
+.house-line svg,.house-row>svg{color:var(--muted)}
+.house-edit{color:var(--blue-dark);border-bottom:0}
+.house-excerpt{padding-top:8px}
+.house-excerpt h2{font-size:18px;font-weight:650;margin-bottom:2px}
+.house-row{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);min-height:48px}
+.house-row>div{min-width:0}
+.house-row strong{display:block;margin-top:3px;font-size:16px;font-weight:650;line-height:1.48;overflow-wrap:anywhere}
+.house-row p{font-size:14px;line-height:1.55;margin-top:4px;color:var(--muted);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.house-count,.house-empty{padding:10px 0 3px}
+.house-screen .archive-entries .house-empty{padding:12px 0}
+.house-screen .archive-entries .house-row{padding:10px 14px}
+.house-screen .archive-entries .house-row:last-child{border-bottom:0}
+.house-detail-head{padding-bottom:5px}
+.house-facts,.house-file{min-width:0}
+.house-fact{padding:11px 0;border-bottom:1px solid var(--line)}
+.house-fact h3,.house-file h3{font-size:13px;color:var(--muted);font-weight:600}
+.house-fact p,.house-file p{font-size:16px;line-height:1.65;overflow-wrap:anywhere;white-space:pre-wrap}
+.house-file{border-bottom:1px solid var(--line);padding:12px 0}
+.house-file small{color:var(--muted);font-size:12px}
+.house-file img{max-height:240px;max-width:100%;object-fit:contain;object-position:left;margin:8px 0;border-radius:var(--kdl-ui-control-radius)}
+.house-file a{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+.house-form.stack{gap:17px;padding:6px 0 8px}
+.house-form [hidden]{display:none!important}
+.house-form .two{gap:12px}
+.house-form .field,.house-week>label{font-size:14px}
+.house-form :is(input,textarea,select){font-size:16px;max-width:100%}
+.house-form textarea{resize:vertical}
+.house-form .house-upload+.note{margin-top:-12px}
+.house-upload input[type=file]{padding:7px 8px;font-size:14px}
+.house-upload input::file-selector-button{border:0;background:var(--b);color:var(--blue-dark);border-radius:8px;font:inherit;padding:6px 10px;margin-right:7px;cursor:pointer}
+.house-dimensions>.note{margin-bottom:6px}
+.house-dimension{border-bottom:1px solid var(--line)}
+.house-dimension summary{min-height:49px;list-style:none;display:flex;align-items:center;justify-content:space-between}
+.house-dimension summary::-webkit-details-marker{display:none}
+.house-dimension summary svg{color:var(--muted)}
+.house-dimension[open] summary svg{transform:rotate(90deg);color:var(--blue-dark)}
+.house-dimension .stack{gap:12px;padding:3px 0 16px}
+.house-week-range{font-size:19px;font-weight:650}
+.house-error{padding:10px 12px;background:var(--r);color:var(--red-dark);border-radius:var(--kdl-ui-control-radius)}
+.house-journal-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:7px 0 17px}
+@media(max-width:350px){.house-form .two{gap:7px}.house-screen .topbar{min-height:72px}.house-lead-copy{font-size:16px}}

@@ -1,0 +1,574 @@
+{
+  "createdNodeIds": [
+    "13:156",
+    "13:157",
+    "13:158",
+    "13:159",
+    "13:160",
+    "13:161",
+    "13:162",
+    "13:163",
+    "13:164",
+    "13:165",
+    "13:166",
+    "13:167",
+    "13:168",
+    "13:169",
+    "13:170",
+    "13:171",
+    "13:172",
+    "13:173",
+    "13:174",
+    "13:175",
+    "13:176",
+    "13:177",
+    "13:178",
+    "13:179",
+    "13:180",
+    "13:181",
+    "13:182",
+    "13:183",
+    "13:435",
+    "13:436",
+    "13:437",
+    "13:438",
+    "13:439",
+    "13:440",
+    "13:441",
+    "13:442",
+    "13:443",
+    "13:444",
+    "13:445",
+    "13:446",
+    "13:447",
+    "13:448",
+    "13:449",
+    "13:450",
+    "13:451",
+    "13:452",
+    "13:453",
+    "13:454",
+    "13:455",
+    "13:456",
+    "13:457",
+    "13:458",
+    "13:459",
+    "13:460",
+    "13:461",
+    "13:462",
+    "13:463",
+    "13:613",
+    "13:614",
+    "13:615",
+    "13:616",
+    "13:617",
+    "13:618",
+    "13:619",
+    "13:620",
+    "13:621",
+    "13:622",
+    "13:623",
+    "13:624",
+    "13:625",
+    "13:626",
+    "13:627",
+    "13:628",
+    "13:629",
+    "13:630",
+    "13:631",
+    "13:632",
+    "13:633",
+    "13:634",
+    "13:635",
+    "13:636",
+    "13:651",
+    "13:652",
+    "13:653",
+    "13:654",
+    "13:655",
+    "13:656",
+    "13:657",
+    "13:658",
+    "13:659",
+    "13:660",
+    "13:661",
+    "13:662",
+    "13:663",
+    "13:664",
+    "13:665",
+    "13:666",
+    "13:667",
+    "13:668",
+    "13:669",
+    "13:670",
+    "13:671",
+    "13:672",
+    "13:673",
+    "13:674",
+    "13:675",
+    "13:676",
+    "13:677",
+    "13:678",
+    "13:700",
+    "I13:700;7:50",
+    "I13:700;7:51",
+    "I13:700;7:52",
+    "13:729",
+    "13:730",
+    "13:731",
+    "13:732",
+    "13:733",
+    "13:734",
+    "13:735",
+    "13:736",
+    "13:737",
+    "13:738",
+    "13:739",
+    "13:740",
+    "13:741",
+    "13:742",
+    "13:743",
+    "13:744",
+    "13:745",
+    "13:746",
+    "13:747",
+    "13:748",
+    "13:749",
+    "13:750",
+    "13:751",
+    "13:752",
+    "13:753",
+    "13:754",
+    "13:755",
+    "13:756",
+    "13:757",
+    "13:758",
+    "13:771"
+  ],
+  "mutatedNodeIds": [
+    "5:58",
+    "13:158",
+    "13:159",
+    "13:163",
+    "13:164",
+    "13:170",
+    "13:173",
+    "13:175",
+    "13:176",
+    "13:177",
+    "13:178",
+    "13:179",
+    "13:181",
+    "13:182",
+    "13:183",
+    "13:168",
+    "13:167",
+    "13:166",
+    "13:156",
+    "13:455",
+    "13:456",
+    "13:457",
+    "13:458",
+    "13:459",
+    "13:437",
+    "13:442",
+    "13:445",
+    "13:449",
+    "13:460",
+    "13:613",
+    "13:435",
+    "13:652",
+    "13:700",
+    "13:729",
+    "13:651"
+  ],
+  "frames": {
+    "entry": "13:156",
+    "go": "13:435",
+    "flip": "13:651"
+  },
+  "inventory": [
+    {
+      "id": "13:158",
+      "name": "原版 KDL Logo",
+      "purpose": "百叶窗入场 0.00–0.48",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:159",
+      "name": "标题",
+      "purpose": "百叶窗入场 0.04–0.52",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:163",
+      "name": "＋ 创建",
+      "purpose": "百叶窗入场 0.12–0.60",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:164",
+      "name": "对象",
+      "purpose": "百叶窗入场 0.17–0.65",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:170",
+      "name": "标题行",
+      "purpose": "百叶窗入场 0.24–0.72",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:173",
+      "name": "选择本节课要观察的对象",
+      "purpose": "百叶窗入场 0.28–0.76",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:175",
+      "name": "Blue02",
+      "purpose": "百叶窗入场 0.36–0.84",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:176",
+      "name": "Red01",
+      "purpose": "百叶窗入场 0.42–0.90",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:177",
+      "name": "Blue07",
+      "purpose": "百叶窗入场 0.48–0.96",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:178",
+      "name": "Red03",
+      "purpose": "百叶窗入场 0.54–1.02",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:179",
+      "name": "Blue09",
+      "purpose": "百叶窗入场 0.60–1.08",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:181",
+      "name": "轻点卡牌，选中后向外抽出",
+      "purpose": "百叶窗入场 0.66–1.14",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:182",
+      "name": "GO",
+      "purpose": "百叶窗入场 0.70–1.18",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:183",
+      "name": "选择对象后开始观察",
+      "purpose": "百叶窗入场 0.74–1.22",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:168",
+      "name": "Classroom 2",
+      "purpose": "课堂卡右至左进入",
+      "fields": [
+        "TRANSLATION_X",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:167",
+      "name": "Classroom 1",
+      "purpose": "课堂卡右至左进入",
+      "fields": [
+        "TRANSLATION_X",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:166",
+      "name": "Classroom 0",
+      "purpose": "课堂卡右至左进入",
+      "fields": [
+        "TRANSLATION_X",
+        "OPACITY",
+        "ROTATION"
+      ]
+    },
+    {
+      "id": "13:455",
+      "name": "Blue02",
+      "purpose": "未选牌折叠退场",
+      "fields": [
+        "TRANSLATION_X",
+        "SCALE_X",
+        "SCALE_Y",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:456",
+      "name": "Red01",
+      "purpose": "未选牌折叠退场",
+      "fields": [
+        "TRANSLATION_X",
+        "SCALE_X",
+        "SCALE_Y",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:457",
+      "name": "Blue09",
+      "purpose": "未选牌折叠退场",
+      "fields": [
+        "TRANSLATION_X",
+        "SCALE_X",
+        "SCALE_Y",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:458",
+      "name": "Blue07",
+      "purpose": "选中牌翻转缩小的二维投影",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_X",
+        "SCALE_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:459",
+      "name": "Red03",
+      "purpose": "选中牌翻转缩小的二维投影",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_X",
+        "SCALE_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:437",
+      "name": "01 / Brand",
+      "purpose": "其余元素依次上移退出",
+      "fields": [
+        "TRANSLATION_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:442",
+      "name": "02 / Actions",
+      "purpose": "其余元素依次上移退出",
+      "fields": [
+        "TRANSLATION_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:445",
+      "name": "03 / Classroom switcher",
+      "purpose": "其余元素依次上移退出",
+      "fields": [
+        "TRANSLATION_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:449",
+      "name": "04 / Classroom title",
+      "purpose": "其余元素依次上移退出",
+      "fields": [
+        "TRANSLATION_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:460",
+      "name": "06 / Start observing",
+      "purpose": "其余元素依次上移退出",
+      "fields": [
+        "TRANSLATION_Y",
+        "ROTATION",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:613",
+      "name": "观察页进入",
+      "purpose": "观察页进入",
+      "fields": [
+        "TRANSLATION_Y",
+        "SCALE_Y",
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:652",
+      "name": "课堂回看",
+      "purpose": "回看背景退后",
+      "fields": [
+        "OPACITY"
+      ]
+    },
+    {
+      "id": "13:700",
+      "name": "蓝07 · 三圈水平翻转的二维投影",
+      "purpose": "三圈节拍+向前放大；真实透视待网页",
+      "fields": [
+        "SCALE_X",
+        "SCALE_Y",
+        "TRANSLATION_X",
+        "TRANSLATION_Y"
+      ]
+    },
+    {
+      "id": "13:729",
+      "name": "对象记录显现",
+      "purpose": "展开后的对象记录",
+      "fields": [
+        "OPACITY",
+        "TRANSLATION_Y"
+      ]
+    }
+  ],
+  "sequence": {
+    "lastBodySettled": 1.22,
+    "firstClassroomStart": 1.28,
+    "tabTiming": [
+      {
+        "id": "13:168",
+        "order": 1,
+        "start": 1.28,
+        "settled": 1.8599999999999999
+      },
+      {
+        "id": "13:167",
+        "order": 2,
+        "start": 1.4,
+        "settled": 1.98
+      },
+      {
+        "id": "13:166",
+        "order": 3,
+        "start": 1.52,
+        "settled": 2.1
+      }
+    ]
+  },
+  "timelines": [
+    {
+      "id": "13:156",
+      "timelines": [
+        {
+          "id": "13:156",
+          "duration": 2.3
+        }
+      ]
+    },
+    {
+      "id": "13:435",
+      "timelines": [
+        {
+          "id": "13:435",
+          "duration": 2.2
+        }
+      ]
+    },
+    {
+      "id": "13:651",
+      "timelines": [
+        {
+          "id": "13:651",
+          "duration": 2.3
+        }
+      ]
+    }
+  ]
+}

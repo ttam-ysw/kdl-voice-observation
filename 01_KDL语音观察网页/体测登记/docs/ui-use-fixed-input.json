@@ -1,0 +1,27 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/recorder-bridge.js",
+    "public/microphone.js",
+    "public/library-ui.css",
+    "public/index.html",
+    "public/app.js",
+    "public/fixed-screen.css",
+    "public/fixed-screen.js",
+    "public/wheel-picker.js"
+  ],
+  "adjustments": [
+    "冻结M027录音按钮、颜料画布及材质卡原样复用。",
+    "固定屏幕三种录入方式；原tokens及230ms动效节奏适配分页。",
+    "按用户截图新增独立变换式双列数字滚轮、惯性吸附；不移动页面；滚轮不是资源库原生组件。",
+    "语音确定性解析后原音/事件同事务保存，期间禁录；原主音频流持续保持。"
+  ],
+  "verificationRefs": [
+    "evidence/local/verification.json",
+    "evidence/fixed-screen/verification.json",
+    "evidence/wheels/verification.json",
+    "evidence/wheels/jump.png",
+    "evidence/one-shot/after.json",
+    "evidence/live-v5/verification.json"
+  ]
+}

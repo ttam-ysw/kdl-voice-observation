@@ -1,0 +1,6 @@
+@import "./m017.css";
+.m018-confirmation { margin-top: 16px; }
+.m018-confirmation button { min-height: 48px; white-space: normal; }
+.m018-confirmation p { overflow-wrap: anywhere; }
+.m018-reminder { margin: 12px; padding: 12px; background: #fff4d3; color: #59451a; border-radius: 12px; font-size: .875rem; }
+.m018-reminder[hidden] { display: none; }

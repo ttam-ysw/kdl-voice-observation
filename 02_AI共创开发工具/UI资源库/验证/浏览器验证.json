@@ -1,0 +1,245 @@
+{
+  "checkedAt": "2026-09-26T11:42:03.041Z",
+  "baseline": "f10d1d3b0c3712fdee0c2bf26a3b8ef98bf50d76e101b9e3adc83822e4f6e806",
+  "checks": [
+    {
+      "name": "two category buttons",
+      "pass": true
+    },
+    {
+      "name": "static category has three entries",
+      "pass": true
+    },
+    {
+      "name": "real HD logo",
+      "pass": true
+    },
+    {
+      "name": "motion category has five entries",
+      "pass": true
+    },
+    {
+      "name": "reset reloads selected sample",
+      "pass": true
+    },
+    {
+      "name": "gallery no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "gallery no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "gallery no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "gallery no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample foundation no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample home no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample cards no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample intro no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample transition no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample paint no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample dialog no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample exit no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "sample foundation no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample home no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample cards no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample intro no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample transition no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample paint no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample dialog no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample exit no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "sample foundation no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample home no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample cards no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample intro no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample transition no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample paint no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample dialog no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample exit no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "sample foundation no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample home no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample cards no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample intro no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample transition no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample paint no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample dialog no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "sample exit no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "intro completes with fields usable",
+      "pass": true
+    },
+    {
+      "name": "original page transition reaches observation sample",
+      "pass": true
+    },
+    {
+      "name": "original pigment recording state",
+      "pass": true
+    },
+    {
+      "name": "pigment card uses captured original splash",
+      "pass": true
+    },
+    {
+      "name": "paint reveals fictional record",
+      "pass": true
+    },
+    {
+      "name": "recorder returns to ready",
+      "pass": true
+    },
+    {
+      "name": "short press cancels without extra record",
+      "pass": true
+    },
+    {
+      "name": "original dialog opens",
+      "pass": true
+    },
+    {
+      "name": "dialog closes and returns focus",
+      "pass": true
+    },
+    {
+      "name": "update reveal retains card",
+      "pass": true
+    },
+    {
+      "name": "exit hides only first sample",
+      "pass": true
+    },
+    {
+      "name": "reduced motion dialog usable",
+      "pass": true
+    },
+    {
+      "name": "reduced motion still produces sample card",
+      "pass": true
+    },
+    {
+      "name": "no browser errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no external requests",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no microphone, storage or business API calls",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "forbidden": [],
+  "limitations": [
+    "桌面 Chromium 及尺寸模拟，不是真机测试。",
+    "资源预览，不验证录音、语音识别、存储或产品功能。"
+  ],
+  "browser": "153.0.8010.54"
+}

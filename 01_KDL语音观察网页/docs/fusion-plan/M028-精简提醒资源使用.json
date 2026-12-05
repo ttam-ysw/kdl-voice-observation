@@ -1,0 +1,20 @@
+{
+  "goalId": "M028",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-observation-cue.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.js",
+    "01_KDL语音观察网页/app/frontend/fusion-coverage-panel.js",
+    "01_KDL语音观察网页/app/frontend/fusion-coverage.css",
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js"
+  ],
+  "adjustments": [
+    "继续复用当前手机卡牌v1的整体工作台、颜色、圆角与原录音组件；提示区改为单条、两行左右的条件式建议。",
+    "提醒选项继续调用已有createFusionDialog及返回原触发点的动效，录音主流程不领取或确认完成任务。",
+    "工作台的覆盖入口改为观察回顾，保留来源复核返回和充分依据；冻结基准与原颜料录音动画不改。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m028-simple-guidance-20261004/browser-report.json",
+    "01_KDL语音观察网页/app/evidence/m028-simple-guidance-20261004/simple-cue-390.png",
+    "01_KDL语音观察网页/app/evidence/m028-simple-guidance-20261004/runtime-report.json"
+  ]
+}

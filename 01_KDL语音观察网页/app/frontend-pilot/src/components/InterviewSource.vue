@@ -1,0 +1,23 @@
+<script setup lang="ts">
+import { KdlTaskTabs } from '../ui/index.ts';
+import { KdlBackButton } from '../ui/index.ts';
+
+import { computed,ref } from 'vue';
+import { useClassroomStore } from '../stores/classroom.ts';
+import type { Classroom } from '../contracts.ts';
+import type { FullInterview, InterviewBatch, InterviewIdentity, InterviewTurn } from '../interview-types.ts';
+import type { EvidenceUnit } from '../evidence.ts';
+import InterviewAudio from './InterviewAudio.vue';
+const props=defineProps<{interview:FullInterview;turn:InterviewTurn;classroom:Classroom;batch?:InterviewBatch|null;unit?:EvidenceUnit|null}>(),emit=defineEmits<{back:[]}>(),classes=useClassroomStore(),face=ref('source');
+const source=computed(()=>props.batch?.source??props.turn.source),identity=computed(()=>!props.batch?props.turn.identity:Object.hasOwn(props.batch,'identity')?props.batch.identity??null:props.batch.identityVersion===props.turn.identityVersion?props.turn.identity:props.turn.history.find(h=>h.identityVersion===props.batch?.identityVersion)?.identity??null);
+function name(value:InterviewIdentity){return !value?'身份待确认':value.kind==='unrelated'?'无关人员':value.kind==='student'?props.classroom.students.find(s=>s.id===value.id)?.name??value.id:classes.memberName(value.id);}
+const marked=computed(()=>{const text=[...source.value.text],refs=props.unit?.source_refs.filter(r=>r.record_id===source.value.materialId&&r.raw_revision===source.value.version&&r.text_sha256===source.value.sha256&&r.offset_unit==='unicode_code_points'&&r.start>=0&&r.end>r.start&&r.end<=text.length&&text.slice(r.start,r.end).join('')===r.quote)??[],sorted=[...refs].sort((a,b)=>a.start-b.start),parts:{text:string;mark:boolean}[]=[];let cursor=0;for(const ref of sorted){if(ref.start<cursor)continue;if(ref.start>cursor)parts.push({text:text.slice(cursor,ref.start).join(''),mark:false});parts.push({text:ref.quote,mark:true});cursor=ref.end;}if(cursor<text.length)parts.push({text:text.slice(cursor).join(''),mark:false});return parts;});
+const context=computed(()=>{const index=props.interview.turns.findIndex(t=>t.id===props.turn.id);return props.interview.turns.slice(Math.max(0,index-1),index+2).filter(t=>t.id!==props.turn.id);});
+</script>
+<template><section data-pilot-surface="interview-source" class="pilot-interview-page" data-testid="pilot-interview-source"><header><KdlBackButton  label="返回访谈" data-testid="online-interview-back" @click="emit('back')"></KdlBackButton><h3>{{batch?'分类时发言人':'当前发言人'}}：{{name(identity)}}</h3></header><KdlTaskTabs v-model="face" label="访谈来源" :items="[{id:'source',label:'引用原文',tone:'green'},{id:'history',label:'首次与修订',tone:'blue'},{id:'audio',label:'回听原音',tone:'green'}]"/><div class="pilot-scroll pilot-text"><template v-if="face==='source'"><small>文字版本{{source.version}} · {{turn.firstFinal?'首次转写':'人工补录原话'}}<span v-if="batch?.stale"> · 来源已变化</span></small><p data-testid="online-interview-source-text"><template v-for="(part,index) in marked" :key="index"><mark v-if="part.mark" data-testid="online-interview-source-mark">{{part.text}}</mark><span v-else>{{part.text}}</span></template></p><p v-if="unit" class="online-caption">证据对象：{{unit.subjectIds.map(id=>classroom.students.find(s=>s.id===id)?.name??id).join('、')||'待定'}} · 指标：{{unit.indicatorIds.join('、')||'待定'}}</p><article v-for="t in context" :key="t.id"><small>相邻发言 · {{name(t.identity)}} · 仅供上下文核对</small><p>{{t.effectiveText}}</p></article></template><template v-else-if="face==='history'"><small>{{turn.firstFinal?'首次转写':'人工首次原话'}}</small><p>{{turn.firstFinal?.text??turn.manualOriginal?.text??'尚无首次文字'}}</p><article v-for="(history,index) in turn.history" :key="index"><small>{{classes.memberName(history.actor)}} · {{new Date(history.at).toLocaleString('zh-CN')}} · {{history.action==='bindSpeaker'?'发言人修订':history.action==='reviseTurn'?'文字修订':history.action||history.type}} · {{history.version!=null?'文字版本'+history.version:''}}</small><p v-if="history.text">{{history.text}}</p><p v-if="history.identity!==undefined">原发言人：{{name(history.identity)}}</p></article></template><InterviewAudio v-else :interview="interview" :range="unit?.audio??turn.audio"/></div></section></template>
+<style scoped>
+.pilot-interview-page{display:flex;flex:1;min-height:0;flex-direction:column;gap:8px;overflow:hidden;--task-color:#248641;--task-soft:#edf6ef}
+/* The legacy embedded tool hides its own back control. Vue owns this header. */
+.pilot-interview-page[data-pilot-surface]>header>.online-back{display:inline-flex;align-items:center;justify-content:center}
+header{display:flex;align-items:center;gap:8px;flex:none}h3{margin:0;font-size:15px}.kdl-task-tabs{flex:none}mark{background:#ffdf9d;color:inherit}
+</style>

@@ -1,0 +1,571 @@
+{
+  "schema": "ui-design-maintenance-preservation/v1",
+  "projectRoot": "D:\\codexproject\\KDL_Intelligent_Observation_Clean",
+  "recordedAt": "2026-10-12T04:15:40.2280862Z",
+  "workflowRevision": 979,
+  "backupRef": ".co-creation/maintenance-backups/ui-design-20261012",
+  "beforeFiles": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "9a27c991e1a15008c2df2af885ccf82cd8eb8689b45162b7f8b0d362edf86717"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/AGENTS.md",
+      "sha256": "8e8ab33795c45eace638e2ac4aec5fadd5ac4d45499f4b528bcc513d6e324e07"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/README.md",
+      "sha256": "eb7f90dae91ea4d27a60bd0372472042f160cb68fffc140d029ab9733c872099"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "sha256": "fa7ffd764136fc687e3abb898e08400a8e46ca12b6fd522ffb4280f7c24cde2b"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "sha256": "c5c67f664194775a63dba09ce19195e93e5cc15420067af4978c71f0d576d360"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/ui-resources.md",
+      "sha256": "6ce2920a0601e6ea05a06dc567ef81c8af6260bb881f2e05bab05a23f20f30d0"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/v4-workflow.md",
+      "sha256": "9122da4f136a27c9c7a64cc00866274302a96a8fdaf91cd287ddbd737863d3e7"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/scripts/ui-resources.mjs",
+      "sha256": "c1478e1cea80859ddb9ea4b5f43eb9189788654835064f898419dd7629701286"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/test/ui-resources.test.mjs",
+      "sha256": "f52b612a7ccad62f89be5f49cf0534d97216de0656c207da6e8d12551fa6e630"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/.codex-plugin/plugin.json",
+      "sha256": "b07cc0e01843bc1ff7126d26527de57882bb828d586464214af4b8b9c9769b3d"
+    },
+    {
+      "path": ".co-creation/ui-resources.json",
+      "sha256": "2901c6f7e9491d57b15cce78970ae5e31bf1c9e341d114c2c9855740633545d4"
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/brand-asset.js",
+      "sha256": "fc631111ab702d105f31d7c72c8f0a3cfc7695f82edb1c09d487c38cde29100b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/compact-dialog.js",
+      "sha256": "2c8e89b74a8b9e00fefc40eee1ddfbd76cae415025f9cb83ebe6de331e34d3a4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/components.js",
+      "sha256": "d276e4b61ebcdac1542ef83e628ed830fc1e5ffab6a5a4110180c8697646d95c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/export.css",
+      "sha256": "b4c022c3328afe1b9202cfd5d81ee8a2a064194932c3e4daf86c81f775052eea"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/fixed-layout.css",
+      "sha256": "1e6982d40c59676c9d08a402f8f5dd22a8d448ec9f6e27db502b35a7fd04bdb6"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/home-page.js",
+      "sha256": "7ba522fe10c62749226ce06ff8b8dcc4622d6f8cb661464843167ad637f3726c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/interaction.css",
+      "sha256": "cb3dff45dabd3239094ccc7e1c38fd0b2a9e3a111b43943ef33760473a7b614f"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m011.css",
+      "sha256": "3c3da85a0764b9ba3d66080010464e1b882744d25d5756120a7cd11de1c89a36"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m012.css",
+      "sha256": "9211aa49bdc4fe58a9699d848aae6f6e4fdb46a9b9a209f25b54512a94c2fa06"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m014.css",
+      "sha256": "a83164c0cc33219c23fbf7655bb040f387c47a74757cdb8e38040c4a5417733c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m015.css",
+      "sha256": "a93a29ab0b6b1bc0e14c5f8619949a58e1f12ed5011fa1c2a43f9d4e5d2f3d32"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m016.css",
+      "sha256": "4582e4b418879b6d208c941fe129d29c4198d85beb63d6ba5d9cee5ac8e6266c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m017.css",
+      "sha256": "6379d0cea4d6c658407bb5a28e2f6db63b4626c28f4b2aafd7e377f4c3e5239c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m018.css",
+      "sha256": "5d621cc482750410e806aec2cacc3d1188a668ac2ec00f9426b35b387bb856e9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m019.css",
+      "sha256": "acab4032d619ffae52ab0b0d5b2781772897c211b9f622007aa78dce61737e9c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m021-dialog.js",
+      "sha256": "d93d7e798deb68ac76785c5b21e3c8a48b8b7db268b576e2f9c93486de03232b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m021-workspace.js",
+      "sha256": "813a4b74e48befb3dd417d295391d1fa938aeef2ec9578a7ea1b8ded3dd7e06b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/m021.css",
+      "sha256": "c4cceb2fa92729d135ce793e8e5f3837a27aeab388b173c86d91d5e9cde3525e"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/observation.css",
+      "sha256": "4c651b35f0dffcd716bf99a99d25cf2d7b3d50ae1bd335ce4de5337bcb4cd030"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/styles.css",
+      "sha256": "398055edc102923e27bf14c42b3cffa2ace1d4b2fe39f7c8d1b99aacd3bf6f4b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/tokens.css",
+      "sha256": "a6827007e9a46ee14be0f01d585bdc2807bcc969f8619a545b4b96435dee69c7"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/assets/kdl-logo-hd.png",
+      "sha256": "f57fc31fcf679b99a9b37c910464397ae98568a9d5a87c01551455721943adad"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/index.html",
+      "sha256": "4ed783e0085ec2aef2bf8c4a999cc647bfeb9752f4facbd79e27bc725e484de6"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/original-recorder.css",
+      "sha256": "d7560cb572f0db1eb3b9ef8d8dfd557f55a5cb6c8659948e05ea4b859e3067c7"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/original-recorder.html",
+      "sha256": "fa0559fbe7cef67eaa3c9d83f47f031e0c71f3c4618111df1f1cb03f3613e4ac"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/prototype.css",
+      "sha256": "2a83d4581c796c24619b456240f9563027c7d2a2dc96f19cf8f1e28a69584c94"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/slider-preview.css",
+      "sha256": "e013e8db033c341df012dcb25a582544b8a7d14152b596056ea3a29b9550a865"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/slider-preview.html",
+      "sha256": "3622daadb0fcb68f0572b8814d37b218e370cc3a5c073158cbcbdc65eb95762a"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/brand-asset.js",
+      "sha256": "fc631111ab702d105f31d7c72c8f0a3cfc7695f82edb1c09d487c38cde29100b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/compact-dialog.js",
+      "sha256": "2c8e89b74a8b9e00fefc40eee1ddfbd76cae415025f9cb83ebe6de331e34d3a4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/components.js",
+      "sha256": "d276e4b61ebcdac1542ef83e628ed830fc1e5ffab6a5a4110180c8697646d95c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/fixed-layout.css",
+      "sha256": "1e6982d40c59676c9d08a402f8f5dd22a8d448ec9f6e27db502b35a7fd04bdb6"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/interaction.css",
+      "sha256": "cb3dff45dabd3239094ccc7e1c38fd0b2a9e3a111b43943ef33760473a7b614f"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m011.css",
+      "sha256": "3c3da85a0764b9ba3d66080010464e1b882744d25d5756120a7cd11de1c89a36"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m012.css",
+      "sha256": "9211aa49bdc4fe58a9699d848aae6f6e4fdb46a9b9a209f25b54512a94c2fa06"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m014.css",
+      "sha256": "a83164c0cc33219c23fbf7655bb040f387c47a74757cdb8e38040c4a5417733c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m015.css",
+      "sha256": "a93a29ab0b6b1bc0e14c5f8619949a58e1f12ed5011fa1c2a43f9d4e5d2f3d32"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m016.css",
+      "sha256": "4582e4b418879b6d208c941fe129d29c4198d85beb63d6ba5d9cee5ac8e6266c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m017.css",
+      "sha256": "6379d0cea4d6c658407bb5a28e2f6db63b4626c28f4b2aafd7e377f4c3e5239c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m018.css",
+      "sha256": "5d621cc482750410e806aec2cacc3d1188a668ac2ec00f9426b35b387bb856e9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m019.css",
+      "sha256": "acab4032d619ffae52ab0b0d5b2781772897c211b9f622007aa78dce61737e9c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m021-dialog.js",
+      "sha256": "d93d7e798deb68ac76785c5b21e3c8a48b8b7db268b576e2f9c93486de03232b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m021-workspace.js",
+      "sha256": "813a4b74e48befb3dd417d295391d1fa938aeef2ec9578a7ea1b8ded3dd7e06b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/m021.css",
+      "sha256": "c4cceb2fa92729d135ce793e8e5f3837a27aeab388b173c86d91d5e9cde3525e"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/observation.css",
+      "sha256": "4c651b35f0dffcd716bf99a99d25cf2d7b3d50ae1bd335ce4de5337bcb4cd030"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/styles.css",
+      "sha256": "398055edc102923e27bf14c42b3cffa2ace1d4b2fe39f7c8d1b99aacd3bf6f4b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/tokens.css",
+      "sha256": "a6827007e9a46ee14be0f01d585bdc2807bcc969f8619a545b4b96435dee69c7"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/静态UI/智能观察/M027-手机卡牌-v1/_source/assets/kdl-logo-hd.png",
+      "sha256": "f57fc31fcf679b99a9b37c910464397ae98568a9d5a87c01551455721943adad"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/history-popover-motion.js",
+      "sha256": "2567f7e0752ed1f41412c31b7fcb7ee3c0939ef35f64ae806d93e39fe87ac431"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/home-intro.js",
+      "sha256": "250a10f43d54381baec0306b43b56b457d4b144ab09cb047ba30a0a058f6a02a"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/interaction-motion.js",
+      "sha256": "40ce9f20d88845a52310e696d0b5134fd1e1c993f0516e4b40dd57ac64142883"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/interaction-tokens.js",
+      "sha256": "f04fab9f54a0c2ad827a1184ef82f1078a0967b4edc3189bace4a92f888cefdf"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/letter-flight.js",
+      "sha256": "013d2beaf8c143431a552a570cce7d5097804e68a0926f5265fbf538ee2569a9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-capture-rules.js",
+      "sha256": "76579f3d1859ce42009f47b49f2f49673eadf8f9a393144fc5742d3251ec19d3"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-edit-reveal.js",
+      "sha256": "3bc94b139358330d95273f2bb0b98f1b96fe6c8ced07e08a81ad33dc66479ce9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-paint-card.js",
+      "sha256": "7ebfd3e99eb4a8993e87d7d9ca432b2a7c65534edf302588a8824a935823ce26"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-paint.js",
+      "sha256": "3772bcbd733836c49139f4076bbbe1fa4f79682d3725e0c3f905b821a7dc472a"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-pigment-mesh.js",
+      "sha256": "51da96409cbbffc3dda1e58afd5ab5d3272b29d17a6e702ba380a93fd6874408"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-record-exit.js",
+      "sha256": "491b3fc0689af9920742cd48bc6a846e83c3aedc5ca519c6619cea11798560b0"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/m021-recorder.js",
+      "sha256": "d38ee7ee8776fac6f4a73ddf009cd0bfc9109efbe08f943a8bb99e8eaf9c61e4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/motion-tokens.js",
+      "sha256": "be170a193d8d5985a52a5c196fcb2a153e5f228991be9c9db63e1676ac64e5f2"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/prototype.js",
+      "sha256": "e89c3a4a44491e76496444c6c47be67050b617fa6561e03bb6cc8bd19ce30d60"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/slider-preview.js",
+      "sha256": "2b7096d957f0ff14cabb7fecc7da3bbb6f8811c38ff061384bd91968cb843303"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/history-popover-motion.js",
+      "sha256": "2567f7e0752ed1f41412c31b7fcb7ee3c0939ef35f64ae806d93e39fe87ac431"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/interaction-tokens.js",
+      "sha256": "f04fab9f54a0c2ad827a1184ef82f1078a0967b4edc3189bace4a92f888cefdf"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-capture-rules.js",
+      "sha256": "76579f3d1859ce42009f47b49f2f49673eadf8f9a393144fc5742d3251ec19d3"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-edit-reveal.js",
+      "sha256": "3bc94b139358330d95273f2bb0b98f1b96fe6c8ced07e08a81ad33dc66479ce9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-paint-card.js",
+      "sha256": "7ebfd3e99eb4a8993e87d7d9ca432b2a7c65534edf302588a8824a935823ce26"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-paint.js",
+      "sha256": "3772bcbd733836c49139f4076bbbe1fa4f79682d3725e0c3f905b821a7dc472a"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-pigment-mesh.js",
+      "sha256": "51da96409cbbffc3dda1e58afd5ab5d3272b29d17a6e702ba380a93fd6874408"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-record-exit.js",
+      "sha256": "491b3fc0689af9920742cd48bc6a846e83c3aedc5ca519c6619cea11798560b0"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/动态效果/智能观察/M027-手机卡牌-v1/_source/m021-recorder.js",
+      "sha256": "d38ee7ee8776fac6f4a73ddf009cd0bfc9109efbe08f943a8bb99e8eaf9c61e4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/当前UI基准.json",
+      "sha256": "c34374e6d9d69f69fb8fcb458a48902a625be9d10405f5aff4f91a34aa2c380a"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/来源清单.json",
+      "sha256": "883bf79690208748afe412104eff1141e57b20d296c0885d57f10b6631e50183"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/入库与验证.md",
+      "sha256": "acee8b793da614e123a134314b8f8e9d0d3d87b340940261a31c56e65d69c739"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/资源索引.json",
+      "sha256": "0c9f00c133317ec2838212b09194a3e6bb6138534f68fd6103f5d68711379e5b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+      "sha256": "da933cb6ec4e2a8bab8745abf75da64416730179b447003e5bd3472c2b1816e5"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/入库验证.json",
+      "sha256": "8fafefb9788a204fdbac14a284bb7d86393bf53f27afe07e9f49a4ece420d8ce"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/原资源回归.json",
+      "sha256": "9b63a41fa58d11c9bd2c7f22ecf67c389903857914fa302ea5e36ec6df554a8d"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/资源库-新基准.png",
+      "sha256": "69b9c79c9652ada1b4449d13650d5e753e0dedd5a0ed660256dd813c343232c9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/preview-runtime.err.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/preview-runtime.out.log",
+      "sha256": "64203c37a1469472ff3e1fcd856a49045e730642f20ef710969a0abcd0ef8b16"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/candidate-delete-320.png",
+      "sha256": "4286f582f31404117add37dfd84df9850276aa596d84197587acc8e945b61a70"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/candidate-delete-390.png",
+      "sha256": "de64de82f5beb0ae1a43843c9e310062e3fbc71a489b19f1a2b2d7262d401881"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/candidates-second-320.png",
+      "sha256": "77b2975d63065d300e30609c3bea373465646b884e9c08bf1dff5d8ef7248976"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/candidates-second-390.png",
+      "sha256": "80a0e2f7d10064f9d0014d8b370cdf888d7c7f54f8f3a50b82c4c1a2b62a0a3f"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-backs-320.png",
+      "sha256": "310f021f431cae0e7c65d728eb254cb547ef364a4d155e1ba8a112dec062a4c2"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-backs-390.png",
+      "sha256": "788be213621c78395481cf4a16e39c312131b23ea73b114a1eb612e6f652dcf4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-deal-moving-320.png",
+      "sha256": "3e946c61a4f5cecefbb32cd08cb478659c522b3f2f10641f3935772d4a56d85e"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-deal-moving-390.png",
+      "sha256": "12e2722f3a7f0c6b8de446ab139c9c35ea3ff462fb356dea7c5e785329dd0d3f"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-flip-moving-320.png",
+      "sha256": "5ebbd9484c6ee267c460e327b7a6dd6ef612c26da2b5035f13d1c513e55d51bb"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-flip-moving-390.png",
+      "sha256": "6b1eda095c1a6b2152cf4e61abe2575bf084566e16d41124b6d2dc255a3567bb"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-motion-r2-verification.json",
+      "sha256": "d335ed00886bfc1b6a2b5b9dbe574a4fec7e38a8e34dd3c5e454e1c129910b75"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/card-selection-verification.json",
+      "sha256": "58900984bb3bfd790a712dbc17b5f380096d4671f00136ffac6fca47e3b3ffa2"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/cards-fixed.png",
+      "sha256": "fcf3c248013080041f4b7150c4445b876f69033c040c9f11ff9f90a8935728fb"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/create-no-level.png",
+      "sha256": "0dea020829e82b3cca2beabbf921e7ccdd3bdf6323802f00ddb0861c41ba791f"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/flip-popover-verification.json",
+      "sha256": "27923300089c220c580ebdf24cdb5b84c59f98959375af8338f596f21c0750c4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/floating-review-320.png",
+      "sha256": "347e8948649bfcbc87d67487bf0c600209f6665b0c868aa756bab749005df802"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/floating-review-390.png",
+      "sha256": "9a369b6dbf7d183971973237534961e3e3d3e52cf02a595af2337c24933684d9"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/judgment.png",
+      "sha256": "831043a297830fc481e578ed71001a3610f9a8bd64f0ca8af8f7ac1db3eecc05"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/local-updates-r3-verification.json",
+      "sha256": "206d91946aaa4fc529041d514ac78ff4b366346d376bcfc30f2144cc56d4ebbd"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/original-card.png",
+      "sha256": "57118c61ae2e5ffa369a6f4c710c92e6523dff89de31e89bdad0392bfd304bdb"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/original-recording.png",
+      "sha256": "b41cf424faca5c487d255b8912dd110358aae92c744950f501ea5624def505c6"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/phone-320.png",
+      "sha256": "abdf948d6139241e4f8612a6b32274362cb771ef19004f80ff2f61c07645be44"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/phone-390.png",
+      "sha256": "3da232ecb773b60ffcf8cacfba2f851766b56c3b180a99e0b8a45b7c26d2e2ca"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/slider-held.png",
+      "sha256": "9db9ccf79275cb53b98f5619d3c8560ffbf0ea4ca7d90249a1f942a70215300b"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/slider-tick-jump.png",
+      "sha256": "a6b1183100b75891a091cb85fbab02f6db569d3eb4444a4a2da83ee82fd98654"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/subject-back-floating-320.png",
+      "sha256": "18d257d9681755d24af2f74989bda3e36a8b54cc4b44c583ebdc559583715795"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/subject-back-floating-390.png",
+      "sha256": "82c94598278f2ef0e2be9722d9c6c627a5a4e6908e70d47b36e76bc41261cc5c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/verification.json",
+      "sha256": "e88e9af5e0fd7ceafdcb6437f091beea9e52e9cbd524253e4e839d9589a01cf4"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/browser/workbench.png",
+      "sha256": "3cdeb08f8e6d93f7555f19ef09a8478073408122624ee012fb7dd1f26e1dd519"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/approval-server.mjs",
+      "sha256": "86d2a65c231e0f314e41a51fecd150f5532a42e9231279c618812c675eef9ea9"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/contracts.mjs",
+      "sha256": "930fa21e54baab7bf50c33f907341522ea00843b118af942769bf765a70d37d8"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/decision-records.mjs",
+      "sha256": "11e41af7992f145d3cb7afeaed9e87f5665fe0c6602ea153184e2bd9fbbfd4ea"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/mcp-presenter.mjs",
+      "sha256": "71fe18a93e374b2f7d3512d21f7b7beb94046ccf1e3a8cafc67d665bc103ca24"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/mcp-tools.mjs",
+      "sha256": "259457d1c2b4527d38693cae30b84f85ed1dfefa2208b29325a6d754d108d423"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/project-location.mjs",
+      "sha256": "696c7a05159ebda1b045f05558548e48c15d5c2e6c93d3a7b5dc114ab13ce85b"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/project-router.mjs",
+      "sha256": "566a585160d3f757a4bf3e8f6c5701fe4794f0debd5ef201f2e86a982ae54564"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/server.mjs",
+      "sha256": "3f9e3c4243507530c41c1f5749f50ae3d9216084ee7df989219504f795074f61"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/store.mjs",
+      "sha256": "daaf74612104c0886457dacc28920d8df85d1df863f9f73cab247d46128f9f19"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/version-snapshots.mjs",
+      "sha256": "8ee663083b5d8d9686d0bdebf92d9a0c33a6d64c7822f438aa843c1998638787"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/workflow-reads.mjs",
+      "sha256": "1db00a8424b9f61e9f548fcd6fd0f30b4e29cebe7b13ec0ab5aa314e4836fb33"
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/src/workflow-service.mjs",
+      "sha256": "f9de28ca6acad34d801abcd9cecc52f498108b6a10f05f83d1bf124d5cbdc6eb"
+    },
+    {
+      "path": ".co-creation/workflow.json",
+      "sha256": "69f9d70534ea8f3a1f8ec019105d177b031ac715052e2cf1eebbbb511d28b609"
+    },
+    {
+      "path": ".co-creation/workflow.json.bak",
+      "sha256": "e32e2e5231eb536d0c43176db4599d7128d947edd786d88e7710e76c8b47978c"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/来源清单.json",
+      "sha256": "f17ef38aba1064274f29e3911ee74ab8b9d7dbc87a13e2ab06ac64057c5d7bd0"
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/资源索引.json",
+      "sha256": "810e4161c56107f103cd432226719fe4fcd40d43623866ee7637a8c2c584fc30"
+    },
+    {
+      "path": "01_KDL语音观察网页/app/frontend/online-classroom.js",
+      "sha256": "3e915b78c9897c4e1a7f7fdbda5a4243f73261c241bb7cbf8cb9ad575483799b"
+    },
+    {
+      "path": "01_KDL语音观察网页/app/frontend/online-classroom.css",
+      "sha256": "50098a07eb400c4eb303b7b08b0321b38974ba4b870fee24d4ceb2755bf25203"
+    }
+  ]
+}

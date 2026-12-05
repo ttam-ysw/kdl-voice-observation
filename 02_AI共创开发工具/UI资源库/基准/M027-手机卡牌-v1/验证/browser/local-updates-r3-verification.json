@@ -1,0 +1,383 @@
+{
+  "checks": [
+    {
+      "name": "390: classroom entrance overlaps body entrance",
+      "pass": true,
+      "detail": {
+        "mode": "full",
+        "started": 70.29999999701977,
+        "body": [
+          535.7000000029802,
+          572.9000000059605,
+          611.0999999940395,
+          652.4000000059605,
+          690.5999999940395,
+          731.7000000029802,
+          772.9000000059605,
+          790.5999999940395,
+          811.0999999940395,
+          852.2000000029802,
+          861,
+          893.4000000059605,
+          931.5999999940395,
+          931.5999999940395,
+          1002.2000000029802,
+          1072.7999999970198
+        ],
+        "tabs": [
+          {
+            "start": 252.5
+          },
+          {
+            "start": 332.5
+          },
+          {
+            "start": 412.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "390: create keeps existing workbench nodes",
+      "pass": true
+    },
+    {
+      "name": "390: create replays only candidate cards",
+      "pass": true
+    },
+    {
+      "name": "390: card entrance is faster and starts immediately",
+      "pass": true,
+      "detail": [
+        {
+          "delay": 280,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 210,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 140,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 70,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      ]
+    },
+    {
+      "name": "390: switching same candidate set preserves cards without re-entry",
+      "pass": true
+    },
+    {
+      "name": "390: changed classroom heading animates",
+      "pass": true
+    },
+    {
+      "name": "390: unchanged brand stays still on switch",
+      "pass": true
+    },
+    {
+      "name": "390: equal object cards stay still across classroom switch",
+      "pass": true
+    },
+    {
+      "name": "390: every candidate has a delete button",
+      "pass": true
+    },
+    {
+      "name": "390: delete frees a candidate slot and exposes add controls",
+      "pass": true
+    },
+    {
+      "name": "390: deleting a candidate retains historical object records",
+      "pass": true
+    },
+    {
+      "name": "390: incomplete second group contains no duplicate placeholder object",
+      "pass": true,
+      "detail": [
+        "blue04",
+        "red06",
+        "green08",
+        "red10"
+      ]
+    },
+    {
+      "name": "390: removing all candidates leaves a usable empty state",
+      "pass": true
+    },
+    {
+      "name": "390: candidate can be added again after clearing",
+      "pass": true
+    },
+    {
+      "name": "320: classroom entrance overlaps body entrance",
+      "pass": true,
+      "detail": {
+        "mode": "full",
+        "started": 37.79999999701977,
+        "body": [
+          484.29999999701977,
+          525.4000000059605,
+          563.7000000029802,
+          604.7999999970198,
+          643.0999999940395,
+          684.2000000029802,
+          725.4000000059605,
+          743.0999999940395,
+          763.5,
+          804.7000000029802,
+          813.5999999940395,
+          845.9000000059605,
+          884.0999999940395,
+          884.0999999940395,
+          954.7000000029802,
+          1025.2999999970198
+        ],
+        "tabs": [
+          {
+            "start": 219.5
+          },
+          {
+            "start": 299.5
+          },
+          {
+            "start": 379.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "320: create keeps existing workbench nodes",
+      "pass": true
+    },
+    {
+      "name": "320: create replays only candidate cards",
+      "pass": true
+    },
+    {
+      "name": "320: card entrance is faster and starts immediately",
+      "pass": true,
+      "detail": [
+        {
+          "delay": 280,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 210,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 140,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 70,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        },
+        {
+          "delay": 0,
+          "direction": "normal",
+          "duration": 560,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "both",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      ]
+    },
+    {
+      "name": "320: switching same candidate set preserves cards without re-entry",
+      "pass": true
+    },
+    {
+      "name": "320: changed classroom heading animates",
+      "pass": true
+    },
+    {
+      "name": "320: unchanged brand stays still on switch",
+      "pass": true
+    },
+    {
+      "name": "320: equal object cards stay still across classroom switch",
+      "pass": true
+    },
+    {
+      "name": "320: every candidate has a delete button",
+      "pass": true
+    },
+    {
+      "name": "320: delete frees a candidate slot and exposes add controls",
+      "pass": true
+    },
+    {
+      "name": "320: deleting a candidate retains historical object records",
+      "pass": true
+    },
+    {
+      "name": "320: incomplete second group contains no duplicate placeholder object",
+      "pass": true,
+      "detail": [
+        "blue04",
+        "red06",
+        "green08",
+        "red10"
+      ]
+    },
+    {
+      "name": "320: removing all candidates leaves a usable empty state",
+      "pass": true
+    },
+    {
+      "name": "320: candidate can be added again after clearing",
+      "pass": true
+    },
+    {
+      "name": "GO uses original 260ms enlarge-and-fade",
+      "pass": true,
+      "detail": [
+        {
+          "duration": 260,
+          "easing": "cubic-bezier(0.4, 0, 0.18, 1)",
+          "frames": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "transform": "scale(1)",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "transform": "scale(1.24)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GO enlarges in place while fading",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 102,
+          "y": 686,
+          "width": 116,
+          "height": 116
+        },
+        "goState": {
+          "centerX": 160,
+          "centerY": 744,
+          "scale": 1.17193,
+          "opacity": 0.283635
+        }
+      }
+    },
+    {
+      "name": "crossing neutral triggers a visible small jump",
+      "pass": true,
+      "detail": "-2.850"
+    },
+    {
+      "name": "left endpoint also jumps",
+      "pass": true
+    },
+    {
+      "name": "all crossed detents are counted in either direction",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "small pointer jitter does not repeatedly bounce",
+      "pass": true
+    },
+    {
+      "name": "slider settles to its original business value and size",
+      "pass": true
+    },
+    {
+      "name": "other indicator remains independent",
+      "pass": true
+    },
+    {
+      "name": "reduced motion changes value without jump",
+      "pass": true
+    },
+    {
+      "name": "no browser errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Chrome with simulated mobile widths; local fictional preview only."
+  ]
+}

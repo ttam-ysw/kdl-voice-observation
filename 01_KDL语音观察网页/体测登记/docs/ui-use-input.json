@@ -1,0 +1,6 @@
+{
+  "goalId":"T001",
+  "targets":["public/recorder-bridge.js","public/microphone.js","public/library-ui.css","public/index.html","public/app.js"],
+  "adjustments":["直接复用冻结M027手机卡牌v1录音按钮、颜料画布及材质卡；vendor文件不改写。","将原版adapter替换为真实短录音、IndexedDB持久保存及上海豆包转写。","通过保持主音频流和逐条克隆录音流提前准备并复用麦克风，使用实际track状态更新可录音状态。","使用资源库tokens、表单及卡片圆角，对体测双项目表单进行局部布局适配。"],
+  "verificationRefs":["evidence/local/verification.json","evidence/local/mobile.png","evidence/live/verification.json"]
+}

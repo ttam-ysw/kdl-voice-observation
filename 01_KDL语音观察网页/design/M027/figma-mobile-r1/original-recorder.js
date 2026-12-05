@@ -1,0 +1,11 @@
+import {createM021Workspace} from '/_source/m021-workspace.js';
+import {createM021Mock} from '/_source/m021-mock.js';
+const controller=createM021Mock({scenario:'empty',context:{observer:'虚构观察员',target:'已选对象'},paintFlow:true});
+const workspace=createM021Workspace({controller,paint:true,onNewClass:()=>{}});
+document.querySelector('#original').append(workspace.element);workspace.recorder.setPrepared();
+const post=data=>parent.postMessage({source:'kdl-r1-recorder',...data},location.origin);
+controller.subscribe(s=>post({type:'records',records:s.records.map(r=>({id:r.id,sequence:r.sequence,rawText:r.rawText,revoked:r.revoked}))}));
+let phase='';setInterval(()=>{const s=workspace.recorder.getState();if(phase!==s.phase){phase=s.phase;post({type:'phase',phase});}},80);
+document.addEventListener('click',event=>{const b=event.target.closest('button[data-testid^="details-"]');if(!b)return;event.preventDefault();event.stopImmediatePropagation();const id=b.dataset.testid.slice('details-'.length);const record=controller.snapshot().records.find(r=>r.id===id);if(record)post({type:'review',record:{id,sequence:record.sequence,rawText:record.rawText}});},true);
+window.addEventListener('message',event=>{if(event.source!==parent||event.origin!==location.origin)return;if(event.data?.type==='prepare-recorder')workspace.recorder.setPrepared();});
+window.addEventListener('beforeunload',()=>{workspace.destroy();controller.destroy();});

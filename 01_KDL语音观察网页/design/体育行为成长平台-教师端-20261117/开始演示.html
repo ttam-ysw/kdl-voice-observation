@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>体育行为成长平台 · 三端演示</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.65 "PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif; color: #18232d; background: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 38rem; margin: 0 auto; padding: clamp(28px,7vw,56px) 22px; }
+    h1 { font-size: clamp(26px,5vw,34px); line-height: 1.3; margin: 0 0 6px; }
+    p { margin: 0; }
+    header p, footer { color: #52606d; font-size: 14px; }
+    nav { margin: 26px 0 20px; border-block: 1px solid #dce1e5; }
+    nav a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 4px; text-decoration: none; color: inherit; }
+    nav a + a { border-top: 1px solid #dce1e5; }
+    nav a::after { content: ""; width: 8px; height: 8px; margin-right: 6px; border: solid #155eef; border-width: 2px 2px 0 0; transform: rotate(45deg); }
+    strong, small { display: block; }
+    nav strong { font-size: 18px; }
+    small { color: #52606d; font-size: 14px; }
+    :is(a,summary):focus-visible { outline: 2px solid #155eef; outline-offset: 2px; border-radius: 8px; }
+    a:hover strong { color: #1547ac; }
+    summary { cursor: pointer; font-weight: 600; padding: 9px 0; }
+    ol { padding-left: 1.6em; margin: 8px 0 16px; }
+    li + li { margin-top: 7px; }
+    footer { margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>体育行为成长档案</h1>
+      <p>七年级（1）班 · 篮球 · 16 号方予禾</p>
+    </header>
+    <nav aria-label="选择演示角色">
+      <a href="教师端交互Demo.html" target="_blank" rel="noopener"><span><strong>教师端</strong><small>准备篮球课、记录课堂表现、查看成长档案</small></span></a>
+      <a href="家长端交互Demo.html" target="_blank" rel="noopener"><span><strong>家长端</strong><small>看孩子在学校和家里的表现，补充自己的观察</small></span></a>
+      <a href="学生端交互Demo.html" target="_blank" rel="noopener"><span><strong>学生端</strong><small>记一次锻炼，写下反思和自评</small></span></a>
+    </nav>
+    <details>
+      <summary>试一次三端联动</summary>
+      <ol>
+        <li>在学生端点「记一次锻炼」，填「左手上篮」、18 分钟。展开「练习结果」，选择「命中与尝试」，填命中 7 次、尝试 12 次，保存。</li>
+        <li>在家长端点「锻炼」，打开刚才的「左手上篮」，点「补充这次表现」。选「我亲眼看到」，在「体育锻炼」下写一句观察，保存评价。</li>
+        <li>在教师端首页打开待看记录，可以分别读到学生的锻炼结果和家长的原话。回到家长端的「周回顾」，同一次锻炼只计一次。</li>
+      </ol>
+    </details>
+    <footer>
+      完整解压后，在同一台电脑、同一个浏览器中打开三个角色。记录和附件保存在这台电脑上。课堂语音转写和动作识别使用模拟结果。
+    </footer>
+  </main>
+</body>
+</html>

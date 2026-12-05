@@ -1,0 +1,26 @@
+.m016-notice { flex-wrap: wrap; }
+.m016-demo-boundary { width: 100%; margin: 0; color: var(--kdl-text-secondary); font-size: .72rem; }
+.m016-export .export-panel { overflow: visible; }
+.m016-export .m016-step-detail { margin: 10px 2px 0; color: var(--kdl-text-secondary); font-size: .8125rem; line-height: 1.6; overflow-wrap: anywhere; }
+.m016-export .m016-step-actions { display: flex; margin-top: 10px; }
+.m016-export .m016-step-actions:empty { display: none; }
+.m016-export .m016-step-actions .export-button { min-height: 48px; }
+.m016-export .m016-audio-lock { background: var(--kdl-surface-muted); }
+.m016-export .m016-lock-state { display: flex; align-items: center; justify-content: center; min-height: 48px; margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--kdl-border); border-radius: var(--kdl-action-radius); color: var(--kdl-text-secondary); background: var(--kdl-disabled-bg); font-weight: 600; }
+.m016-export .m016-boundary { padding: 10px 12px; border-radius: 14px; background: var(--kdl-primary-soft); color: var(--kdl-primary-pressed); }
+.m016-export[data-state='failed'] .m016-ledger { border-color: color-mix(in srgb, var(--kdl-danger), transparent 60%); }
+.m016-export[data-state='unknown'] .m016-ledger,
+.m016-export[data-state='conflict'] .m016-ledger { border-color: color-mix(in srgb, var(--kdl-warning), transparent 55%); }
+.m016-export[data-state='frozen'] .export-step__action-slot { background: var(--kdl-primary-soft); color: var(--kdl-primary-pressed); }
+.m016-export[data-state='handed-off'] .m016-ledger,
+.m016-export[data-state='recovered'] .m016-ledger { background: var(--kdl-success-soft); }
+.m016-export[data-state='handed-off'] .export-step__action-slot,
+.m016-export[data-state='recovered'] .export-step__action-slot { background: var(--kdl-surface); color: var(--kdl-success); border: 1px solid color-mix(in srgb, var(--kdl-success), transparent 65%); }
+.m016-export[data-state='unknown'] .export-step__status,
+.m016-export[data-state='conflict'] .export-step__status { background: var(--kdl-warning-soft); color: var(--kdl-warning); }
+@media (max-width: 359px) {
+  .m016-export .m016-step-actions .export-button { padding-inline: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m016-export *, .m016-export *::before, .m016-export *::after { animation: none !important; transition: none !important; }
+}

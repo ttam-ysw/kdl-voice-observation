@@ -1,0 +1,21 @@
+{
+  "schema": "kdl.tgmd.demo30.verification.v1",
+  "passed": true,
+  "checks": 30,
+  "origin": "https://127.0.0.1:52638",
+  "certificateVerified": true,
+  "onlyTwoTgmdMutations": [
+    "/api/tgmd/commands",
+    "/api/tgmd/collaboration/commands"
+  ],
+  "secondRunMutations": 0,
+  "newRosterId": "tgmd-roster-15b6920f-c816-4e83-bca1-2c47c98d9d72",
+  "newAssessmentId": "tgmd-assessment-b3350125-ecd2-4586-84cc-8b15160145fe",
+  "studentCount": 30,
+  "allIdsFresh": true,
+  "oldSnapshotsUnchanged": true,
+  "classroomObservationUnchanged": true,
+  "accountsUnchanged": true,
+  "invitesSent": 0,
+  "realProviderCalls": 0
+}

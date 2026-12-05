@@ -1,0 +1,353 @@
+{
+  "kind": "static-design-only",
+  "layoutPreview": true,
+  "headerRevision": 1,
+  "exportRevision": 1,
+  "headerLayouts": [
+    {
+      "width": 320,
+      "historyWidth": 96,
+      "endWidth": 56,
+      "endX": 248,
+      "historyX": 144,
+      "logoWidth": 40,
+      "titleSize": 16,
+      "titleX": 64,
+      "hitBoxes": [
+        {
+          "action": "undo",
+          "x": 144,
+          "y": 16,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "action": "redo",
+          "x": 192,
+          "y": 16,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "action": "end",
+          "x": 248,
+          "y": 16,
+          "w": 56,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "historyWidth": 108,
+      "endWidth": 64,
+      "endX": 280,
+      "historyX": 164,
+      "logoWidth": 44,
+      "titleSize": 18,
+      "titleX": 68,
+      "hitBoxes": [
+        {
+          "action": "undo",
+          "x": 167,
+          "y": 16,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "action": "redo",
+          "x": 221,
+          "y": 16,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "action": "end",
+          "x": 280,
+          "y": 16,
+          "w": 64,
+          "h": 48
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "historyWidth": 108,
+      "endWidth": 64,
+      "endX": 310,
+      "historyX": 194,
+      "logoWidth": 56,
+      "titleSize": 20,
+      "titleX": 80,
+      "hitBoxes": [
+        {
+          "action": "undo",
+          "x": 197,
+          "y": 16,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "action": "redo",
+          "x": 251,
+          "y": 16,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "action": "end",
+          "x": 310,
+          "y": 16,
+          "w": 64,
+          "h": 48
+        }
+      ]
+    }
+  ],
+  "logoRepairPending": true,
+  "artifacts": [
+    {
+      "file": "v4-export-preview\\M008-v4-首页两状态.png",
+      "width": 2240,
+      "height": 2272,
+      "sha256": "c1acc8b72a1626b60d51c3550475e9a940233971c1d6124c74e0f33f03d16bed",
+      "svgSha256": "f8dd24e55bd72bbeeb0cbcf36acfeecc69fc2c16aa45f1777bfe45b193cf39be"
+    },
+    {
+      "file": "v4-export-preview\\M008-v4-观察页两状态.png",
+      "width": 2240,
+      "height": 2272,
+      "sha256": "efc734ad4b91cee17543c9513b4dc13df79717c6c6eda8a68c03059d099aeabd",
+      "svgSha256": "5da22cadd6da2a69e12f10d35a6942b375c8def497d94972cede21448e40bde7"
+    },
+    {
+      "file": "v4-export-preview\\M008-v4-导出界面.png",
+      "width": 2240,
+      "height": 2272,
+      "sha256": "0df77219f4b5465374edc231c2082a2d4e431335dd8056aa5dcc114bd6818399",
+      "svgSha256": "328c552a84f78a8fa98c6428c87b6227d2fe2af037519a200e5ebb339138899c"
+    }
+  ],
+  "checks": [
+    {
+      "name": "placeholder",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "name": "fieldText",
+      "ratio": 13.55,
+      "pass": true
+    },
+    {
+      "name": "caption",
+      "ratio": 17.73,
+      "pass": true
+    },
+    {
+      "name": "disabledGO",
+      "ratio": 5.35,
+      "pass": true
+    },
+    {
+      "name": "GOmid",
+      "ratio": 5.41,
+      "pass": true
+    },
+    {
+      "name": "GOactualGradientTextRegion",
+      "ratio": 4.65,
+      "pass": true
+    },
+    {
+      "name": "activeHeaderIconContrast",
+      "ratio": 15.72,
+      "pass": true
+    },
+    {
+      "name": "endLabelContrast",
+      "ratio": 15.72,
+      "pass": true
+    },
+    {
+      "name": "circlePlayButtons",
+      "count": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "largeRoundedRecords",
+      "count": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "largeRoundedPendingCards",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "removedObservationHeading",
+      "count": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "removedIdleHelper",
+      "count": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "compactHeaderCount",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "sharedHistoryCapsules",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "separateEndCapsules",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "undoActions",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "redoActions",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "endActions",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "redoMirrored",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "redoDisabled",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "oldControlRowRemoved",
+      "count": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "headerFits320",
+      "pass": true
+    },
+    {
+      "name": "headerFits360",
+      "pass": true
+    },
+    {
+      "name": "headerFits390",
+      "pass": true
+    },
+    {
+      "name": "unchanged_M008-v4-首页两状态.png",
+      "pass": true
+    },
+    {
+      "name": "unchanged_M008-v4-观察页两状态.png",
+      "pass": true
+    },
+    {
+      "name": "largeExportCards",
+      "count": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "largeExportActionAndStatusAreas",
+      "count": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "name": "largeExportPanels",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "closeCapsules",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "closeNamedActions",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "closeCenteredBlackLabels",
+      "count": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "oldCloseRemoved",
+      "count": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "exportAllTextUnchanged",
+      "pass": true
+    },
+    {
+      "name": "exportStateColorsUnchanged",
+      "pass": true
+    },
+    {
+      "name": "closeMatchesEndSurface",
+      "pass": true
+    }
+  ],
+  "logo": {
+    "file": "source/R004-KDL团队Logo-透明背景.png",
+    "width": 324,
+    "height": 144,
+    "hasAlpha": true,
+    "isOpaque": false,
+    "sha256": "225e09df683ae42b6065b7171125ab48dce2f756c4b81a4956ef52efa4a7c095"
+  },
+  "frozenSources": {
+    "KDL-DESIGN-v2.md": "1a312659252fee75950bf9ae669e44c84d0f7582b395967ccfaa4dac596020d1",
+    "KDL-DESIGN-v3.md": "813eae254daeb81a599a8afe4666d6ccf772284a4e99a819917f418cceb48500",
+    "M008-界面设计方案-v3.md": "140486d6218d3f8bc5d6b743a19486aa918abf84962fcc37bc2d0a9005812256",
+    "M008-v3-主要界面.svg": "87231d00078eae6f55cc6e60dcb0764da2fc3872236616fb6223a1a6052993a3",
+    "M008-v3-录音按钮两状态.svg": "18c84bcc603d909ff68dc1d1088aa30c2457cc2111badfec4e0785c0414df646",
+    "M008-v3-导出界面.svg": "da7facca3af602815ec4359f258244f90765b8e9a7ca0fcd7621449cac3b6aa2",
+    "source/R004-KDL团队Logo-透明背景.png": "225e09df683ae42b6065b7171125ab48dce2f756c4b81a4956ef52efa4a7c095",
+    "v4-header-preview/M008-v4-首页两状态.png": "c1acc8b72a1626b60d51c3550475e9a940233971c1d6124c74e0f33f03d16bed",
+    "v4-header-preview/M008-v4-观察页两状态.png": "efc734ad4b91cee17543c9513b4dc13df79717c6c6eda8a68c03059d099aeabd",
+    "v4-header-preview/M008-v4-导出界面.png": "ac19ea0a492024c335bdcd7766144cb6c33ac2c0dbf4413d852d251c9c881350"
+  },
+  "originalSourceUnchanged": true,
+  "productImplemented": false
+}

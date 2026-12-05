@@ -1,0 +1,18 @@
+{
+  "schema": "co-creation-ui-index/v1",
+  "title": "智能观察 M025 UI 资源",
+  "buildSha256": "f10d1d3b0c3712fdee0c2bf26a3b8ef98bf50d76e101b9e3adc83822e4f6e806",
+  "styles": ["tokens.css", "styles.css", "observation.css", "export.css", "interaction.css", "m011.css", "fixed-layout.css", "m012.css", "m014.css", "m015.css", "m019.css", "m021.css"],
+  "brandFiles": ["assets/kdl-logo-hd.png", "brand-asset.js"],
+  "resources": [
+    {"id":"kdl-m025-foundation","category":"static","title":"品牌与基础样式","summary":"M025 原版 Logo、基础变量与 M021 作用域覆盖；原生 DOM/CSS。","tags":["Logo","配色","字体","按钮","表单","图标","基础","静态UI"],"brand":"KDL","files":["brand-asset.js","components.js","m021-dialog.js"],"dependencies":[]},
+    {"id":"kdl-m025-home","category":"static","title":"准备课堂页面","summary":"原版首页布局与胶囊输入框；需要自行注入 onStart，不创建真实课堂。","tags":["首页","准备","课堂","输入","布局","GO"],"brand":"KDL","files":["home-page.js"],"dependencies":[]},
+    {"id":"kdl-m025-cards","category":"static","title":"观察记录卡与工作区","summary":"原版记录卡及观察工作区；完整组件依赖业务 controller，静态示例不能替代业务。","tags":["卡片","记录卡","记录","待处理","工作区","状态"],"brand":"KDL","files":["m021-workspace.js"],"dependencies":[]},
+    {"id":"kdl-m025-dialog","category":"static","title":"图标按钮与弹窗结构","summary":"原版 glyph/action/createM021Dialog；弹窗带原动画依赖与焦点恢复。","tags":["图标","按钮","弹窗","对话框"],"brand":"KDL","files":["m021-dialog.js"],"dependencies":[]},
+    {"id":"kdl-m025-intro","category":"motion","title":"品牌入场与 GO 激活","summary":"首页入场、回弹和激活反馈，复用原首页结构。","tags":["入场","GO","回弹","飞溅","激活","动态效果"],"brand":"KDL","files":["home-page.js","home-intro.js","motion-tokens.js","interaction-motion.js"],"dependencies":[]},
+    {"id":"kdl-m025-transition","category":"motion","title":"字母飞行与页面转场","summary":"KDL 原 Logo 裁切飞行与页面进入；不创建真实业务。","tags":["转场","字母","飞行","页面","动态效果"],"brand":"KDL","files":["interaction-motion.js","letter-flight.js"],"dependencies":[]},
+    {"id":"kdl-m025-paint","category":"motion","title":"颜料喷射与融合成卡","summary":"原版 Canvas 粒子快照、取消回收、融合及显字；必须另接录音 adapter。","tags":["颜料","喷射","融合","成卡","显字","录音","动态效果"],"files":["m021-recorder.js","m021-paint.js","m021-paint-card.js","m021-pigment-mesh.js"],"dependencies":[]},
+    {"id":"kdl-m025-modal-motion","category":"motion","title":"弹窗展开与收起","summary":"原版按钮变形、弹窗运动、关闭与焦点恢复。","tags":["弹窗","展开","收起","变形","焦点"],"files":["m021-dialog.js","history-popover-motion.js"],"dependencies":[]},
+    {"id":"kdl-m025-card-motion","category":"motion","title":"卡片更新与退出","summary":"更新显字、退出收拢与位移，只影响视觉，不修改或删除数据。","tags":["卡片","退出","收拢","位移","更新","显字"],"files":["m021-edit-reveal.js","m021-record-exit.js"],"dependencies":[]}
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "goalId": "M013",
+  "version": 1,
+  "status": "THREE_LIVE_REQUESTS_COMPLETED_FORMAT_GAPS_REMAIN",
+  "provider": "aliyun",
+  "model": "qwen-audio-3.0-asr-flash",
+  "region": "cn-beijing",
+  "accountAlias": "user-configured-local-session",
+  "workspaceId": null,
+  "authorization": {
+    "date": "2026-09-09",
+    "source": "User authorized Beijing, three supplied fictional test clips, maximum 3 requests, 20 seconds, 20 CNY; no automatic retries",
+    "maximumRequests": 3,
+    "maximumTotalAudioSeconds": 20
+  },
+  "budgetCny": 20,
+  "proposedMaximumRequests": 3,
+  "proposedMaximumTotalAudioSeconds": 20,
+  "automaticRetry": false,
+  "automaticFormatFallback": false,
+  "source": "../m007/asr-selection-cases.json",
+  "samples": [
+    {
+      "id": "M007-C05",
+      "text": "黄三第一次没有接到球。",
+      "check": [
+        "黄三",
+        "第一次",
+        "没有"
+      ],
+      "preferredTestContainer": "WebM/Opus",
+      "authorizedAudioPath": null,
+      "sourceSha256": null,
+      "durationMs": null
+    },
+    {
+      "id": "M007-C11",
+      "text": "不是黄三失误，是蓝三没有接稳。",
+      "check": [
+        "不是",
+        "黄三",
+        "蓝三",
+        "没有"
+      ],
+      "preferredTestContainer": "Ogg/Opus",
+      "authorizedAudioPath": null,
+      "sourceSha256": null,
+      "durationMs": null
+    },
+    {
+      "id": "M007-C13",
+      "text": "黄三没有传球，不对，是蓝三没有传球。",
+      "check": [
+        "黄三",
+        "不对",
+        "蓝三",
+        "没有"
+      ],
+      "preferredTestContainer": "MP4/M4A-AAC",
+      "authorizedAudioPath": null,
+      "sourceSha256": null,
+      "durationMs": null
+    }
+  ],
+  "requiredEvidence": [
+    "authorized sample hash and measured duration",
+    "provider request ID",
+    "exact final transcript checked against fictional script",
+    "actual direct or converted upload format",
+    "latency and status",
+    "available usage and billing limitations"
+  ],
+  "note": "Three requests succeeded and all transcripts exactly match proposed fictional scripts. Original hashes unchanged. Prepared MP4/AAC derivatives only; original M4A pipe decoding and other live formats remain gaps. Authorized request count consumed; no automatic retry.",
+  "authorizedSamples": [
+    {
+      "id": "sample-01",
+      "originalSha256": "41bf765a4a2d8fcb79c37d0a05f4c7fda41ef34f425f6e8c6f61c589677dfdc5",
+      "preparedSha256": "bafd5ae896280c64e00d7c8f433ba174b9255373805ca553d6e080cd4736b30a",
+      "measuredDurationMs": 5737.3125,
+      "format": "mp4/AAC",
+      "preparation": "local lossless remux with faststart and metadata removal; originals unchanged"
+    },
+    {
+      "id": "sample-02",
+      "originalSha256": "d1e1fd5883f12a83ba7eafd295d3358a5b2af82ff8d4667385506ff33812b80a",
+      "preparedSha256": "7929b779737bab4d121b9139dd8f0111dda588d9ba742199080013c9b23a1b62",
+      "measuredDurationMs": 5908,
+      "format": "mp4/AAC",
+      "preparation": "local lossless remux with faststart and metadata removal; originals unchanged"
+    },
+    {
+      "id": "sample-03",
+      "originalSha256": "3f2b11c8c3a1a09713764d763de2d6f77cb6b5cb043badb0cbd9adde4753d02a",
+      "preparedSha256": "19ba5dc0626e98d945ff3f1273600e42ced7356575ffcee99672741aa3421934",
+      "measuredDurationMs": 5822.6875,
+      "format": "mp4/AAC",
+      "preparation": "local lossless remux with faststart and metadata removal; originals unchanged"
+    }
+  ],
+  "realResultsRef": "../../app/evidence/m013-r1/live-pilot-reviewed.json"
+}

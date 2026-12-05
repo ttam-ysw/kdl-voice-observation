@@ -1,0 +1,11 @@
+import { createRequire } from 'node:module';
+const {chromium} = createRequire(import.meta.url)('C:/Users/30878/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const p=await b.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'}); p.on('pageerror',e=>console.log(e.stack));
+await p.goto('http://127.0.0.1:4209/');
+await p.screenshot({path:'evidence/m021-r1/initial.png'});
+console.log(await p.locator('body').innerText());
+await p.getByTestId('edit-r2').click();
+await p.screenshot({path:'evidence/m021-r1/edit.png'});
+console.log(await p.getByTestId('m021-dialog').innerText());
+await b.close();

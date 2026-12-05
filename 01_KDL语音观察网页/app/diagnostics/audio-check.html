@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KDL 本机声音检查</title><link rel="stylesheet" href="/audio-check.css"><script type="module" src="/audio-check.js"></script></head>
+<body><main><h1>本机声音检查</h1><p>在出现无声的内置浏览器里进行检查。检查只在本机进行；原有录音保持不变。</p>
+<section><h2>1 · 检查播放声音</h2><button id="tone">播放测试声</button><p>正常会听到两声短音。</p></section>
+<section><h2>2 · 检查已保存原音</h2><button id="inspect">检查最近一段录音</button><p id="signal" role="status">点击后，读取当前浏览器当前课堂中最近保存的原音。</p><button id="original" disabled>播放这段原音</button></section>
+<section><h2>3 · 选择并检查麦克风</h2><p>选择实际使用的麦克风，可先测试8秒。测试只检查音量，不录音、不写入课堂。</p><button id="refresh-inputs">刷新设备列表</button><label for="microphone-device">麦克风设备</label><select id="microphone-device"><option value="">浏览器默认麦克风</option></select><button id="mic">检查麦克风（8秒）</button><p id="microphone-result" role="status">测试时允许使用麦克风，持续说“一二三，这是麦克风测试”。8秒后自动关闭。</p><label for="mic-level">当前输入音量</label><meter id="mic-level" min="0" max="1" value="0"></meter><p>选好后点击下面的按钮，正式录音页会使用所选设备。选择仅保存在当前浏览器中。</p><button id="apply-input">用所选麦克风录音</button><p id="input-setting" role="status"></p></section>
+<audio id="player" hidden></audio><button id="stop">停止播放</button><p id="status" role="status" aria-live="polite">等待开始。</p>
+<p>请反馈对应检查的结果文字。</p><a href="/">返回录音页面</a></main></body></html>

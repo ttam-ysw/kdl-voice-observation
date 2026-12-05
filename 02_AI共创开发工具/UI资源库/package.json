@@ -1,0 +1,11 @@
+{
+  "name": "kdl-ui-library",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test scripts/library.test.mjs",
+    "test:browser": "node scripts/verify-browser.mjs",
+    "verify:online": "node scripts/verify-online.mjs"
+  }
+}

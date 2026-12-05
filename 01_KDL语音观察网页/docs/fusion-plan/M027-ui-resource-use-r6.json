@@ -1,0 +1,23 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-motion.js",
+    "01_KDL语音观察网页/app/frontend/fusion-demo-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.js",
+    "01_KDL语音观察网页/app/frontend/fusion-direction.js",
+    "01_KDL语音观察网页/app/frontend/fusion-mobile.css",
+    "01_KDL语音观察网页/app/frontend/m027.html"
+  ],
+  "adjustments": [
+    "继续复用固定M025素材的弹窗展开收回、installPressMotion按钮回弹与revealEditedCard定位；不修改素材库及原颜料链。",
+    "将详情顶部容器通过适配层提供给融合页面；顶部原版垃圾桶与关闭叉对称，并沿用素材按压及关闭生命周期。",
+    "新增方向滑条按用户Codex截图编写，非素材库滑条。仅反向、中性、正向三档，无法评价为独立选项，勾选变暗禁用；适配层焦点遍历跳过禁用控件。",
+    "新增手机竖屏壳层及短屏、大字号布局；保留减少动态和原弹窗尺寸逻辑。transition条目仍仅采用按压，没有使用字母飞行。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m027-demo-r6/verification.json",
+    "01_KDL语音观察网页/app/evidence/m027-demo-r6-motion/verification.json",
+    "01_KDL语音观察网页/app/evidence/m027-demo-r6-controls/verification.json",
+    "01_KDL语音观察网页/app/evidence/m027-demo-r6/runtime/verification.json"
+  ]
+}

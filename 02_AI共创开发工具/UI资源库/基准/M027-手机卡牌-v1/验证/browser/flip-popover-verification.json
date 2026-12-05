@@ -1,0 +1,322 @@
+{
+  "checks": [
+    {
+      "name": "390: first group contains exactly five",
+      "pass": true,
+      "details": [
+        "blue02",
+        "red01",
+        "blue07",
+        "red03",
+        "blue09"
+      ]
+    },
+    {
+      "name": "390: flipping disables repeated requests",
+      "pass": true
+    },
+    {
+      "name": "390: flip reveals five different candidates, ten total",
+      "pass": true,
+      "details": {
+        "first": [
+          "blue02",
+          "red01",
+          "blue07",
+          "red03",
+          "blue09"
+        ],
+        "second": [
+          "green01",
+          "blue04",
+          "red06",
+          "green08",
+          "red10"
+        ]
+      }
+    },
+    {
+      "name": "390: first selection and original stack survive round trip",
+      "pass": true,
+      "details": {
+        "before": {
+          "selected": "true",
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        },
+        "after": {
+          "selected": "true",
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        }
+      }
+    },
+    {
+      "name": "390: selection count includes hidden group",
+      "pass": true
+    },
+    {
+      "name": "390: second group also retains selection",
+      "pass": true
+    },
+    {
+      "name": "390: other five retain green blue red palette",
+      "pass": true,
+      "details": [
+        "rgb(237, 246, 239)",
+        "rgb(232, 242, 247)",
+        "rgb(255, 240, 237)",
+        "rgb(237, 246, 239)",
+        "rgb(255, 240, 237)"
+      ]
+    },
+    {
+      "name": "390: object manager caps candidates at ten",
+      "pass": true
+    },
+    {
+      "name": "320: first group contains exactly five",
+      "pass": true,
+      "details": [
+        "blue02",
+        "red01",
+        "blue07",
+        "red03",
+        "blue09"
+      ]
+    },
+    {
+      "name": "320: flipping disables repeated requests",
+      "pass": true
+    },
+    {
+      "name": "320: flip reveals five different candidates, ten total",
+      "pass": true,
+      "details": {
+        "first": [
+          "blue02",
+          "red01",
+          "blue07",
+          "red03",
+          "blue09"
+        ],
+        "second": [
+          "green01",
+          "blue04",
+          "red06",
+          "green08",
+          "red10"
+        ]
+      }
+    },
+    {
+      "name": "320: first selection and original stack survive round trip",
+      "pass": true,
+      "details": {
+        "before": {
+          "selected": "true",
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        },
+        "after": {
+          "selected": "true",
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        }
+      }
+    },
+    {
+      "name": "320: selection count includes hidden group",
+      "pass": true
+    },
+    {
+      "name": "320: second group also retains selection",
+      "pass": true
+    },
+    {
+      "name": "320: other five retain green blue red palette",
+      "pass": true,
+      "details": [
+        "rgb(237, 246, 239)",
+        "rgb(232, 242, 247)",
+        "rgb(255, 240, 237)",
+        "rgb(237, 246, 239)",
+        "rgb(255, 240, 237)"
+      ]
+    },
+    {
+      "name": "320: object manager caps candidates at ten",
+      "pass": true
+    },
+    {
+      "name": "three-dot panel uses original sampled spring outline",
+      "pass": true,
+      "details": [
+        {
+          "duration": 460,
+          "frames": 63
+        }
+      ]
+    },
+    {
+      "name": "observation remains active under the panel",
+      "pass": true
+    },
+    {
+      "name": "original motion module loaded directly",
+      "pass": true
+    },
+    {
+      "name": "390: floating panel leaves visible space on all sides",
+      "pass": true,
+      "details": {
+        "left": 16,
+        "right": 16,
+        "top": 66,
+        "bottom": 66,
+        "width": 358,
+        "height": 680,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "filter": "none"
+      }
+    },
+    {
+      "name": "390: background stays clear",
+      "pass": true,
+      "details": {
+        "left": 16,
+        "right": 16,
+        "top": 66,
+        "bottom": 66,
+        "width": 358,
+        "height": 680,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "filter": "none"
+      }
+    },
+    {
+      "name": "390: confirm stays inside the panel",
+      "pass": true,
+      "details": {
+        "footer": {
+          "x": 32,
+          "y": 689,
+          "width": 326,
+          "height": 52
+        },
+        "dialog": {
+          "x": 16,
+          "y": 98,
+          "width": 358,
+          "height": 680
+        }
+      }
+    },
+    {
+      "name": "390: detail has no horizontal overflow",
+      "pass": true,
+      "details": {
+        "width": 358,
+        "scroll": 358
+      }
+    },
+    {
+      "name": "320: floating panel leaves visible space on all sides",
+      "pass": true,
+      "details": {
+        "left": 16,
+        "right": 16,
+        "top": 66,
+        "bottom": 66,
+        "width": 288,
+        "height": 680,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "filter": "none"
+      }
+    },
+    {
+      "name": "320: background stays clear",
+      "pass": true,
+      "details": {
+        "left": 16,
+        "right": 16,
+        "top": 66,
+        "bottom": 66,
+        "width": 288,
+        "height": 680,
+        "backdrop": "rgba(0, 0, 0, 0)",
+        "filter": "none"
+      }
+    },
+    {
+      "name": "320: confirm stays inside the panel",
+      "pass": true,
+      "details": {
+        "footer": {
+          "x": 32,
+          "y": 689,
+          "width": 256,
+          "height": 52
+        },
+        "dialog": {
+          "x": 16,
+          "y": 98,
+          "width": 288,
+          "height": 680
+        }
+      }
+    },
+    {
+      "name": "320: detail has no horizontal overflow",
+      "pass": true,
+      "details": {
+        "width": 288,
+        "scroll": 288
+      }
+    },
+    {
+      "name": "slider still responds in bounded panel",
+      "pass": true
+    },
+    {
+      "name": "close plays original return motion before dismissal",
+      "pass": true,
+      "details": {
+        "open": true,
+        "state": "closing"
+      }
+    },
+    {
+      "name": "dismissal keeps original observation card",
+      "pass": true
+    },
+    {
+      "name": "Escape dismisses from inside iframe",
+      "pass": true
+    },
+    {
+      "name": "confirmation returns to the same observation",
+      "pass": true
+    },
+    {
+      "name": "reduced motion flips to other five without animation",
+      "pass": true
+    },
+    {
+      "name": "no browser errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "no external requests",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "limits": [
+    "Desktop Chrome with simulated mobile viewport; no physical phone, microphone, model or backend."
+  ],
+  "sourceHash": "2567f7e0752ed1f41412c31b7fcb7ee3c0939ef35f64ae806d93e39fe87ac431"
+}

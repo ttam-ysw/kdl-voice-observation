@@ -1,0 +1,547 @@
+{
+  "scope": "LOCAL_FICTIONAL_DEMO",
+  "url": "http://127.0.0.1:57789/",
+  "results": [
+    {
+      "name": "chromium: Demo banner visible on phone",
+      "pass": true
+    },
+    {
+      "name": "chromium: live text and timer advance without mic",
+      "pass": true
+    },
+    {
+      "name": "chromium: first two same-speaker statements share a bubble",
+      "pass": true
+    },
+    {
+      "name": "chromium: pause freezes clock",
+      "pass": true
+    },
+    {
+      "name": "chromium: another same speaker preserves group count",
+      "pass": true
+    },
+    {
+      "name": "chromium: speaker change opens one group",
+      "pass": true
+    },
+    {
+      "name": "chromium: edit affects only selected utterance",
+      "pass": true
+    },
+    {
+      "name": "chromium: user text is escaped",
+      "pass": true
+    },
+    {
+      "name": "chromium: playback pauses capture and preserves editor",
+      "pass": true
+    },
+    {
+      "name": "chromium: closing playback keeps capture paused",
+      "pass": true
+    },
+    {
+      "name": "chromium: sample audio has actual playback and seeking",
+      "pass": false
+    },
+    {
+      "name": "chromium: text export contains edited fictional text",
+      "pass": true
+    },
+    {
+      "name": "chromium: zip export starts with ZIP header",
+      "pass": true
+    },
+    {
+      "name": "chromium: ended demo remains in the session list",
+      "pass": true
+    },
+    {
+      "name": "chromium: offline capture continues but captions stop",
+      "pass": true
+    },
+    {
+      "name": "chromium: recovery stays paused without auto resume",
+      "pass": true
+    },
+    {
+      "name": "chromium: unknown state requires explicit retry",
+      "pass": true
+    },
+    {
+      "name": "chromium: mock retry completes without backend",
+      "pass": true
+    },
+    {
+      "name": "chromium: readonly hides edit and capture actions",
+      "pass": true
+    },
+    {
+      "name": "chromium: admin opens materials without start action",
+      "pass": true
+    },
+    {
+      "name": "chromium: ticking does not remount the recorder controls",
+      "pass": true
+    },
+    {
+      "name": "chromium: mobile fixed actions fit all tested screens",
+      "pass": true
+    },
+    {
+      "name": "chromium: no microphone/network stream/storage API invoked",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "chromium: reload resets fictional changes",
+      "pass": true
+    },
+    {
+      "name": "webkit: Demo banner visible on phone",
+      "pass": true
+    },
+    {
+      "name": "webkit: live text and timer advance without mic",
+      "pass": true
+    },
+    {
+      "name": "webkit: first two same-speaker statements share a bubble",
+      "pass": true
+    },
+    {
+      "name": "webkit: pause freezes clock",
+      "pass": true
+    },
+    {
+      "name": "webkit: another same speaker preserves group count",
+      "pass": true
+    },
+    {
+      "name": "webkit: speaker change opens one group",
+      "pass": true
+    },
+    {
+      "name": "webkit: edit affects only selected utterance",
+      "pass": true
+    },
+    {
+      "name": "webkit: user text is escaped",
+      "pass": true
+    },
+    {
+      "name": "webkit: playback pauses capture and preserves editor",
+      "pass": true
+    },
+    {
+      "name": "webkit: closing playback keeps capture paused",
+      "pass": true
+    },
+    {
+      "name": "webkit: sample audio has actual playback and seeking",
+      "pass": false
+    },
+    {
+      "name": "webkit: text export contains edited fictional text",
+      "pass": true
+    },
+    {
+      "name": "webkit: zip export starts with ZIP header",
+      "pass": true
+    },
+    {
+      "name": "webkit: ended demo remains in the session list",
+      "pass": true
+    },
+    {
+      "name": "webkit: offline capture continues but captions stop",
+      "pass": true
+    },
+    {
+      "name": "webkit: recovery stays paused without auto resume",
+      "pass": true
+    },
+    {
+      "name": "webkit: unknown state requires explicit retry",
+      "pass": true
+    },
+    {
+      "name": "webkit: mock retry completes without backend",
+      "pass": true
+    },
+    {
+      "name": "webkit: readonly hides edit and capture actions",
+      "pass": true
+    },
+    {
+      "name": "webkit: admin opens materials without start action",
+      "pass": true
+    },
+    {
+      "name": "webkit: ticking does not remount the recorder controls",
+      "pass": true
+    },
+    {
+      "name": "webkit: mobile fixed actions fit all tested screens",
+      "pass": true
+    },
+    {
+      "name": "webkit: no microphone/network stream/storage API invoked",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "webkit: reload resets fictional changes",
+      "pass": true
+    },
+    {
+      "name": "No unexpected requests or script errors",
+      "pass": true,
+      "detail": {
+        "forbidden": [],
+        "errors": []
+      }
+    },
+    {
+      "name": "Production interview component fingerprints unchanged",
+      "pass": true
+    }
+  ],
+  "layouts": [
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "capture",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "edit",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "archive",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "recovery",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "menu",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "capture",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "edit",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "archive",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "recovery",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "menu",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "capture",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "edit",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "archive",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "recovery",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "chromium",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "menu",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "capture",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "edit",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "archive",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "recovery",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 320,
+        "height": 568
+      },
+      "screen": "menu",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "capture",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "edit",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "archive",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "recovery",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "screen": "menu",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "capture",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "edit",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "archive",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "recovery",
+      "outerOverflow": false,
+      "footerVisible": true
+    },
+    {
+      "engine": "webkit",
+      "size": {
+        "width": 430,
+        "height": 932
+      },
+      "screen": "menu",
+      "outerOverflow": false,
+      "footerVisible": true
+    }
+  ],
+  "requests": [
+    "http://127.0.0.1:57789/",
+    "http://127.0.0.1:57789/base.css",
+    "http://127.0.0.1:57789/demo.css",
+    "http://127.0.0.1:57789/icons.js",
+    "http://127.0.0.1:57789/demo.js",
+    "http://127.0.0.1:57789/kdl-logo.png",
+    "http://127.0.0.1:57789/sample.wav",
+    "http://127.0.0.1:57789/sample.wav",
+    "http://127.0.0.1:57789/",
+    "http://127.0.0.1:57789/base.css",
+    "http://127.0.0.1:57789/demo.css",
+    "http://127.0.0.1:57789/icons.js",
+    "http://127.0.0.1:57789/demo.js",
+    "http://127.0.0.1:57789/kdl-logo.png",
+    "http://127.0.0.1:57789/",
+    "http://127.0.0.1:57789/base.css",
+    "http://127.0.0.1:57789/demo.css",
+    "http://127.0.0.1:57789/icons.js",
+    "http://127.0.0.1:57789/demo.js",
+    "http://127.0.0.1:57789/kdl-logo.png",
+    "http://127.0.0.1:57789/sample.wav",
+    "http://127.0.0.1:57789/kdl-logo.png",
+    "http://127.0.0.1:57789/",
+    "http://127.0.0.1:57789/base.css",
+    "http://127.0.0.1:57789/demo.css",
+    "http://127.0.0.1:57789/icons.js",
+    "http://127.0.0.1:57789/demo.js",
+    "http://127.0.0.1:57789/kdl-logo.png"
+  ],
+  "forbidden": [],
+  "errors": [],
+  "physicalPhoneTest": false
+}

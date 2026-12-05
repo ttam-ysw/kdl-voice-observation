@@ -1,0 +1,129 @@
+{
+  "url": "https://preview.kdl-observe.cn/design/interview-20261026-6f7c92a1/",
+  "checks": [
+    {
+      "name": "Public gallery opens over valid HTTPS without login",
+      "pass": true
+    },
+    {
+      "name": "15 public assets match uploaded SHA256",
+      "pass": true
+    },
+    {
+      "name": "14 pictures have PNG content type",
+      "pass": true
+    },
+    {
+      "name": "All 11 mobile-sized pictures decode",
+      "pass": true
+    },
+    {
+      "name": "Phone gallery has no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Existing app entry remains available",
+      "pass": true
+    },
+    {
+      "name": "No script errors or unrelated requests",
+      "pass": true
+    }
+  ],
+  "assets": [
+    {
+      "name": "index.html",
+      "status": 200,
+      "contentType": "text/html",
+      "match": true
+    },
+    {
+      "name": "01-main-flow.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "02-materials-flow.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "03-exception-states.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-01-recording.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-02-paused.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-03-edit.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-04-list.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-05-ended.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-06-archive.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-07-offline.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-08-recovery.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-09-admin.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-10-transcript.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    },
+    {
+      "name": "screen-11-leave.png",
+      "status": 200,
+      "contentType": "image/png",
+      "match": true
+    }
+  ],
+  "errors": [],
+  "unexpected": [],
+  "physicalPhoneTest": false,
+  "applicationDeployed": false
+}

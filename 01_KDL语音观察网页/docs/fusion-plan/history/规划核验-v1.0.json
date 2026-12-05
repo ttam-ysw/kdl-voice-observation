@@ -1,0 +1,173 @@
+{
+  "type": "PLANNING_ARTIFACT_VERIFICATION",
+  "goalId": "M026",
+  "checkedAt": "2026-09-20T15:37:10.966345+00:00",
+  "passed": true,
+  "checksPassed": 17,
+  "checksTotal": 17,
+  "checks": [
+    {
+      "name": "现行规则版本与指纹",
+      "passed": true,
+      "details": {
+        "rulesPath": "D:/codexproject/KDL_Postclass_Analysis/assets/rules.json",
+        "rulesVersion": "0.4.0",
+        "rulesFileSha256": "5101f45ee1046803a6ec0d24e1c3dd8c619829b33e21525a8a04a766d230abb0",
+        "originalWorkbookSha256": "67fed55f8f36de150a82637b3f475d29fada205d85902274ecba28ab8632aea9",
+        "scope": "仅提取指标ID/名称/领域/维度作为提醒规划索引；不复制分析源码或真实材料。"
+      }
+    },
+    {
+      "name": "完整覆盖35项且不重复",
+      "passed": true,
+      "details": {
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "name": "名称领域维度对应原来源",
+      "passed": true,
+      "details": "逐项与分析端当前规则核对"
+    },
+    {
+      "name": "3领域10维度与停用项排除",
+      "passed": true,
+      "details": {
+        "retiredExcluded": [
+          "U012",
+          "U016",
+          "U032"
+        ]
+      }
+    },
+    {
+      "name": "7阶段21模板及跳转完整",
+      "passed": true,
+      "details": {
+        "phases": 7,
+        "tasks": 21
+      }
+    },
+    {
+      "name": "每项阶段任务机会有定义",
+      "passed": true,
+      "details": "检查配置完整性，不执行提醒算法"
+    },
+    {
+      "name": "任务指标双向引用一致",
+      "passed": true,
+      "details": "检查遗漏和错误引用"
+    },
+    {
+      "name": "任务阶段与指标阶段可相交",
+      "passed": true,
+      "details": "最终提示仍需同时满足对象、适用性和机会"
+    },
+    {
+      "name": "证据来源类型引用有效",
+      "passed": true,
+      "details": [
+        "direct_observation",
+        "observer_paraphrase",
+        "student_quote",
+        "teacher_evaluation"
+      ]
+    },
+    {
+      "name": "非运行草案与用户确认一致",
+      "passed": true,
+      "details": "核验设计声明，不代表线上控制已实现"
+    },
+    {
+      "name": "提醒配置与未来场景声明",
+      "passed": true,
+      "details": "14项是待实现的验收场景，不是已通过测试"
+    },
+    {
+      "name": "交付文档本地链接可解析",
+      "passed": true,
+      "details": {
+        "checked": 21,
+        "broken": []
+      }
+    },
+    {
+      "name": "法律链接均为官方来源",
+      "passed": true,
+      "details": {
+        "sources": [
+          "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+          "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+          "https://www.cac.gov.cn/2024-09/30/c_1729384452307680.htm",
+          "https://www.cac.gov.cn/2025-10/29/c_1763461514706581.htm",
+          "https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm",
+          "https://www.cac.gov.cn/2026-01/30/c_1771505108953002.htm",
+          "https://www.cac.gov.cn/2026-09/11/c_1790876549989064.htm",
+          "https://www.digitalpolicy.gov.hk/sc/our_work/digital_infrastructure/mainland/gbacbdf/",
+          "https://www.pcpd.org.hk/sc_chi/data_privacy_law/ordinance_at_a_Glance/ordinance.html"
+        ],
+        "method": "域名及已查阅来源核对，非持续网站可用性监控"
+      }
+    },
+    {
+      "name": "教师可读表覆盖所有项和模板",
+      "passed": true,
+      "details": "与结构化草案同源核对"
+    },
+    {
+      "name": "旧M025验收与v3策略保持",
+      "passed": true,
+      "details": {
+        "stage": "ACCEPTED",
+        "gatePolicyVersion": 3,
+        "decision": "ACCEPT",
+        "decidedAt": "2026-09-18T16:23:21.118Z"
+      }
+    },
+    {
+      "name": "新版M026与路线图已登记",
+      "passed": true,
+      "details": {
+        "revisionAtCheck": 726,
+        "gatePolicyVersion": 4,
+        "milestones": [
+          "M026",
+          "M027",
+          "M028",
+          "M029",
+          "M030"
+        ]
+      }
+    },
+    {
+      "name": "未启动后续目标",
+      "passed": true,
+      "details": "路线图与已执行目标分离"
+    }
+  ],
+  "files": [
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\阶段规则与任务库草案.json",
+      "sha256": "d5a86d1ce7cc005e522e2f2e28898504562c1b51470c6552cbe819bc44688217"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\总体项目计划.md",
+      "sha256": "17670029d3106e383a5d6908b50a098f6202369dcd3fd09bc39a9b4e261e47d7"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\数据流与合规核验.md",
+      "sha256": "7782a4121ed5c96f7035b16574d5e2691cd0e10031f78b1fb719d1b98b99137f"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\指标观察时机表.md",
+      "sha256": "41bcfe17663c16c929b15eeaa8c9e65ff4d30732d4b65f3d31c574f7d923c043"
+    }
+  ],
+  "limits": [
+    "仅检查规划结构、来源一致性和本地链接，不证明模型准确性或线上功能。",
+    "14项未来场景未运行；本轮无真机、录音、服务器容量、收费模型或真实数据传输验证。",
+    "法律分析基于官方公开资料和用户说明，不等同于具体主体的正式合规意见。",
+    "共创检查为技术交付前快照，后续交付事件不会覆盖此证据。"
+  ]
+}

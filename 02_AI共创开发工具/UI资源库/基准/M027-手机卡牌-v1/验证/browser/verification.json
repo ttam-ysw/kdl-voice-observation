@@ -1,0 +1,161 @@
+{
+  "checks": [
+    {
+      "name": "classroom cards begin before body arrivals finish",
+      "pass": true,
+      "details": {
+        "mode": "full",
+        "started": 87.59999999403954,
+        "body": [
+          540.3999999910593,
+          581.5,
+          622.5999999940395,
+          660.7999999970198,
+          702,
+          740.1999999880791,
+          781.3999999910593,
+          802.0999999940395,
+          822.6999999880791,
+          860.7999999970198,
+          872.5999999940395,
+          902,
+          940.2999999970198,
+          940.2999999970198,
+          1010.7999999970198,
+          1081.3999999910593
+        ],
+        "tabs": [
+          {
+            "start": 270.3999999910593
+          },
+          {
+            "start": 350.3999999910593
+          },
+          {
+            "start": 430.3999999910593
+          }
+        ]
+      }
+    },
+    {
+      "name": "classroom cards use chromatic colors rather than black",
+      "pass": true,
+      "details": [
+        "rgb(36, 134, 65)",
+        "rgb(232, 242, 247)",
+        "rgb(255, 240, 237)"
+      ]
+    },
+    {
+      "name": "GO disabled without selected subject",
+      "pass": true
+    },
+    {
+      "name": "multiple subjects selected",
+      "pass": true
+    },
+    {
+      "name": "hold enlarges the thumb",
+      "pass": true,
+      "details": "1.1536"
+    },
+    {
+      "name": "color changes continuously between anchors",
+      "pass": true,
+      "details": {
+        "colorQuarter": "111,73,144",
+        "colorThreeQuarter": "29,114,152"
+      }
+    },
+    {
+      "name": "release commits reverse and springs back",
+      "pass": true
+    },
+    {
+      "name": "other indicator retains its own state",
+      "pass": true
+    },
+    {
+      "name": "unable to judge disables only its own slider",
+      "pass": true
+    },
+    {
+      "name": "keyboard supports positive endpoint",
+      "pass": true
+    },
+    {
+      "name": "original pigment canvas is used",
+      "pass": true
+    },
+    {
+      "name": "original pigment splash actually starts",
+      "pass": true
+    },
+    {
+      "name": "same original pigment transfers into a card",
+      "pass": true
+    },
+    {
+      "name": "original recording flow reveals a saved mock record",
+      "pass": true
+    },
+    {
+      "name": "ending classroom returns to review and retains record count",
+      "pass": true
+    },
+    {
+      "name": "object card opens related observations on its 180 degree floating back",
+      "pass": true
+    },
+    {
+      "name": "judgment returns to record back",
+      "pass": true
+    },
+    {
+      "name": "creating a class returns to unselected preparation",
+      "pass": true
+    },
+    {
+      "name": "no horizontal overflow at 320",
+      "pass": true,
+      "details": {
+        "width": 320,
+        "scroll": 320
+      }
+    },
+    {
+      "name": "no horizontal overflow at 390",
+      "pass": true,
+      "details": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "reduced motion retains slider interaction",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "no external requests",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "sourceHashes": {
+    "m021-recorder.js": "d38ee7ee8776fac6f4a73ddf009cd0bfc9109efbe08f943a8bb99e8eaf9c61e4",
+    "m021-paint.js": "3772bcbd733836c49139f4076bbbe1fa4f79682d3725e0c3f905b821a7dc472a",
+    "m021-pigment-mesh.js": "51da96409cbbffc3dda1e58afd5ab5d3272b29d17a6e702ba380a93fd6874408",
+    "m021-paint-card.js": "7ebfd3e99eb4a8993e87d7d9ca432b2a7c65534edf302588a8824a935823ce26"
+  },
+  "limits": [
+    "Desktop Chrome and simulated mobile viewport only; no real phone or microphone.",
+    "Figma recording replacement, slider update and remaining links are pending quota."
+  ]
+}

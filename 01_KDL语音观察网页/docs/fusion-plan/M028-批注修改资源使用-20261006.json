@@ -1,0 +1,21 @@
+{
+  "goalId": "M028",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-record-detail.js",
+    "01_KDL语音观察网页/app/frontend/fusion-motion.js",
+    "01_KDL语音观察网页/app/frontend/fusion-touch.css",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.css",
+    "01_KDL语音观察网页/app/frontend/fusion-class-settings.js"
+  ],
+  "adjustments": [
+    "沿用手机卡牌v1的颜色、扇形选择、32px抽出、原录音及弹层入口；按用户圈画改为实际边界居中与短屏留白。",
+    "按钮沿用基准圆角和三色；对象标签横向化、对象区留白。",
+    "复核弹层内新增220ms平移，原展开/关闭原语保持；页面切换清除按压视觉副本并释放旧滑块。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/docs/fusion-plan/M028-批注界面修改-20261006.md",
+    "01_KDL语音观察网页/app/evidence/m028-ui-annotations-20261006/browser-report.json",
+    "01_KDL语音观察网页/app/evidence/m028-ui-annotations-20261006/runtime-report.json"
+  ]
+}

@@ -1,0 +1,32 @@
+import { TGMD_RULE_VERSION, type TgmdStudent, type TgmdAssessmentStudent, type TgmdAssessment, type TgmdCursor } from '../../../contracts/tgmd-contracts.ts';
+export { TGMD_RULE_VERSION };
+export interface TgmdSkill { id:string; name:string; category:'locomotor'|'ball'; equipment:string; criteria:readonly string[]; offset:number; max:number; sourcePage:number }
+// Text transcribed from the supplied two-page TGMD-3 record, not inferred from skill names.
+const definitions:readonly Omit<TgmdSkill,'offset'|'max'>[] = [
+ {id:'run',name:'跑步',category:'locomotor',sourcePage:1,equipment:'跑步场地18.5米；2个标志筒或其他标志物',criteria:['自然屈臂，手臂摆动方向与腿的动作方向相反','双脚短时间内同时离地','前脚掌或者后脚跟先着地（不是整个脚掌）','摆动腿弯曲近90度，脚跟尽力靠近臀部']},
+ {id:'gallop',name:'马步跑',category:'locomotor',sourcePage:1,equipment:'场地7.6米；2个标志筒或其他标志物',criteria:['自然屈臂，朝前摆动','前脚向前迈出一步，后脚紧随着向前迈一步至前脚脚边或脚后（不能在前脚脚前）','双脚短时间内同时离地','连续有节奏地马步跑4次']},
+ {id:'hop',name:'单脚跳',category:'locomotor',sourcePage:1,equipment:'场地至少5米；2个标志筒或其他标志物',criteria:['摆动腿用力向前摆动','摆动腿始终在起跳腿之后','双臂弯曲朝前摆动，产生带动力','单脚连续跳4次']},
+ {id:'skip',name:'跑跳步',category:'locomotor',sourcePage:1,equipment:'场地至少9米；2个标志筒或其他标志物',criteria:['一脚先垫步、跳，紧接着另一脚垫步、跳，双脚交替','自然屈臂，手臂摆动方向与腿的动作方向相反','连续交替垫步跑4次']},
+ {id:'jump',name:'立定跳远',category:'locomotor',sourcePage:1,equipment:'场地至少3米；胶带或其他标志物',criteria:['屈膝，双臂后摆','屈臂，用力往前上方摆动，不低于下巴','两脚同时离地同时落地','落地时两臂自然下摆']},
+ {id:'slide',name:'侧滑步',category:'locomotor',sourcePage:2,equipment:'场地至少7.5米；划一条直线；2个标志筒或其他标志物',criteria:['侧身，双肩与标志线平行','惯用脚滑步，非惯用脚迅速跟进，双脚瞬间同时离地','向左连续滑行4次','向右连续滑行4次']},
+ {id:'strike',name:'双手击固定球',category:'ball',sourcePage:2,equipment:'1个10厘米左右塑料球，塑料棒，击球座或其他固定球的器械',criteria:['惯用手在非惯用手上方，抓住球棒','正面朝向击球座','击球时转体，朝向击球方向','非惯用脚向前跨一步','前挥击到球']},
+ {id:'forehand',name:'正手击抛落球',category:'ball',sourcePage:2,equipment:'一颗网球，轻塑料拍，一面墙',criteria:['球落地反弹，向后引拍','非惯用脚向前跨一步','朝墙面击球','挥拍过肩（异侧肩膀）']},
+ {id:'dribble',name:'原地单手拍球',category:'ball',sourcePage:2,equipment:'1个适用于3—5岁的20—25厘米操场球，1个适用于6—10岁的篮球，一块平地',criteria:['单手于腰部触球','五指触球（手掌不要拍球）','原地不动，连续拍球4次']},
+ {id:'catch',name:'双手接球',category:'ball',sourcePage:2,equipment:'1个10厘米塑料球，5米空地，2个标志筒或其他标志物',criteria:['双臂曲臂于胸前，五指自然张开','伸臂迎球','双手接住球']},
+ {id:'kick',name:'踢固定球',category:'ball',sourcePage:2,equipment:'1个20—25厘米塑料球、操场球或足球；胶带或其他标志物；一面墙；一块空地',criteria:['快速、不间断地跑向球','踢球前提腿跨步','支撑脚站在球后侧方','脚内侧或脚背踢球']},
+ {id:'overhand',name:'上手投球',category:'ball',sourcePage:2,equipment:'一颗网球，一面墙，6米场地',criteria:['手臂后摆，准备投球','后摆时转体，非投球一侧朝墙','非惯用脚向前跨一步','投球后，投球手放至异侧']},
+ {id:'underhand',name:'低手抛球',category:'ball',sourcePage:2,equipment:'一颗网球，胶带，一面墙，4.5米场地',criteria:['惯用手后摆','异侧腿向前跨一步','朝墙抛球，触墙前球不能触地','抛球后手臂跟随至体前（胸部位置）']},
+];
+let offset=0;
+export const TGMD_SKILLS:readonly TgmdSkill[] = definitions.map(item=>{const skill={...item,offset,max:item.criteria.length*2};offset+=skill.max;return Object.freeze(skill);});
+export function scoreIndex(skill:number,criterion:number,trial:0|1):number { const item=TGMD_SKILLS[skill];if(!item||!Number.isInteger(criterion)||criterion<0||criterion>=item.criteria.length)throw Error('评分位置无效');return item.offset+criterion*2+trial; }
+export function newAssessmentStudent(student:TgmdStudent):TgmdAssessmentStudent {return {...student,scores:Array.from({length:100},()=>null),attendance:'present',note:'',cursor:{skill:0,trial:0}};}
+export interface TgmdPartSummary {score:number;max:number;filled:number;missing:number;complete:boolean}
+export interface TgmdStudentSummary {skills:TgmdPartSummary[];locomotor:TgmdPartSummary;ball:TgmdPartSummary;total:TgmdPartSummary;complete:boolean}
+function part(scores:readonly unknown[],max:number):TgmdPartSummary {const filled=scores.filter(value=>value===0||value===1).length;return {score:scores.reduce<number>((sum,value)=>sum+(value===1?1:0),0),max,filled,missing:max-filled,complete:filled===max};}
+export function summarizeStudent(student:Pick<TgmdAssessmentStudent,'scores'|'attendance'>):TgmdStudentSummary {const skills=TGMD_SKILLS.map(s=>part(student.scores.slice(s.offset,s.offset+s.max),s.max));const locomotor=part(student.scores.slice(0,46),46),ball=part(student.scores.slice(46,100),54),total=part(student.scores.slice(0,100),100);return {skills,locomotor,ball,total,complete:total.complete&&student.attendance==='present'};}
+export interface TgmdClassSummary {expected:number;complete:number;partial:number;unstarted:number;absent:number;unable:number;n:number;skills:number[];locomotor:number;ball:number;total:number}
+export function summarizeClass(assessment:TgmdAssessment):TgmdClassSummary {const complete=assessment.students.filter(s=>summarizeStudent(s).complete),n=complete.length;const sums=complete.map(s=>summarizeStudent(s));const mean=(values:number[])=>n?values.reduce((a,b)=>a+b,0)/n:0;return {expected:assessment.students.length,complete:n,partial:assessment.students.filter(s=>s.attendance==='present'&&summarizeStudent(s).total.filled>0&&!summarizeStudent(s).complete).length,unstarted:assessment.students.filter(s=>s.attendance==='present'&&summarizeStudent(s).total.filled===0).length,absent:assessment.students.filter(s=>s.attendance==='absent').length,unable:assessment.students.filter(s=>s.attendance==='unable').length,n,skills:TGMD_SKILLS.map((_,i)=>mean(sums.map(s=>s.skills[i]!.score))),locomotor:mean(sums.map(s=>s.locomotor.score)),ball:mean(sums.map(s=>s.ball.score)),total:mean(sums.map(s=>s.total.score))};}
+export function nextUnfilled(student:TgmdAssessmentStudent,cursor:TgmdCursor=student.cursor):{skill:number;trial:0|1;criterion:number}|null {for(let pass=0;pass<13;pass++){const skill=(cursor.skill+pass)%13;for(let step=0;step<2;step++){const trial=(((pass===0?cursor.trial:0)+step)%2) as 0|1;const definition=TGMD_SKILLS[skill]!;for(let criterion=0;criterion<definition.criteria.length;criterion++)if(student.scores[scoreIndex(skill,criterion,trial)]===null)return {skill,trial,criterion};}}return null;}
+export function validDate(value:string):boolean {if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;const date=new Date(value+'T00:00:00Z');return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===value;}
+export function actualAge(birthDate:string,date:string):string {if(!validDate(birthDate)||!validDate(date)||birthDate>date)return '未填写';const birth=new Date(birthDate+'T00:00:00Z'),at=new Date(date+'T00:00:00Z');let months=(at.getUTCFullYear()-birth.getUTCFullYear())*12+at.getUTCMonth()-birth.getUTCMonth();if(at.getUTCDate()<birth.getUTCDate())months--;return `${Math.floor(months/12)}岁${months%12}个月`;}

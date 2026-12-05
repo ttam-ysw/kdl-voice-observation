@@ -1,0 +1,22 @@
+.online-student-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}
+.online-student-toolbar .candidate-range{font-size:12px;flex:1;min-width:0}
+.online-student-toolbar .online-button{flex:none;padding:8px;font-size:12px;min-height:44px;color:var(--online-blue,#155eef);background:transparent;border:0}
+.online-student-toolbar .flip-candidates{min-width:88px;padding:8px 12px;border:1px solid #155eef30;border-radius:14px;background:#e8f2f7;font-size:14px}
+.online-student-fan{position:relative;min-height:225px;perspective:900px;overflow:visible;transform-origin:50% 50%;transform-style:preserve-3d}
+.online-classroom-hub .online-student-deck .online-student-fan{height:225px;min-height:225px;flex:none;container-type:normal;contain:none;isolation:auto;transform-style:preserve-3d}
+.online-student-deck .candidate-card{position:absolute;box-sizing:border-box;width:100px;height:162px;left:var(--left);top:var(--top);transform:rotate(var(--angle)) translateY(var(--pull,0px));transform-origin:50% 90%;padding:0;border:0;border-radius:16px;background:transparent;box-shadow:none;color:inherit;transition:transform .5s cubic-bezier(.2,1.35,.3,1),left .5s cubic-bezier(.16,1,.3,1),top .5s cubic-bezier(.16,1,.3,1);transform-style:preserve-3d;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.online-classroom-hub .online-student-deck .candidate-card{width:100px;height:162px;transform-style:preserve-3d}
+.online-classroom-hub .online-student-deck .card-corner{font-size:12px;line-height:1.5;font-weight:400;white-space:normal;overflow-wrap:anywhere}
+.online-classroom-hub .online-student-deck .card-face{padding:12px}
+.online-classroom-hub .online-student-deck .card-face strong{font-size:36px}
+.online-student-deck .card-turn{position:absolute;inset:0;display:block;transform-style:preserve-3d;transform-origin:50% 50%}
+.online-student-deck .card-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;text-align:left;padding:12px;border:1px solid var(--accent);border-radius:16px;background:var(--soft);color:var(--accent);box-shadow:0 10px 24px #18232d15;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.online-student-deck .card-face.selected{border-width:2px}
+.online-student-deck .tone-green{--accent:#248641;--soft:#edf6ef}.online-student-deck .tone-blue{--accent:#155eef;--soft:#e8f2f7}.online-student-deck .tone-red{--accent:#c93430;--soft:#fff0ed}
+.online-student-deck .face-front{transform:rotateY(0deg)}.online-student-deck .face-back{transform:rotateY(180deg)}
+.online-student-deck .card-corner{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.online-student-deck strong{font-size:36px;line-height:1;font-weight:750;letter-spacing:-1px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.online-student-deck em{font-style:normal;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.online-student-fan[data-flipping=true] .candidate-card{transition:none}
+@media(max-width:350px){.online-classroom-hub .online-student-deck .candidate-card{width:92px;height:154px}.online-classroom-hub .online-student-deck .card-face strong{font-size:34px}}
+@media(prefers-reduced-motion:reduce){.online-student-deck *{transition:none!important;animation:none!important}}

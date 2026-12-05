@@ -1,0 +1,103 @@
+/* Mobile app viewport: only named content areas scroll. */
+html:has(.fusion-card-body) { height:100%; overflow:hidden; overscroll-behavior:none; }
+.fusion-card-body { position:fixed; inset:0; height:100%; overflow:hidden; overscroll-behavior:none; touch-action:pan-x pan-y; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+.fusion-card-body #app { height:100%; min-height:0; overflow:hidden; }
+.fusion-card-body .m027-card-portal { height:100dvh; min-height:0; display:flex; flex-direction:column; overflow:hidden; }
+.fusion-card-body .service-notice { flex:0 0 auto; min-height:30px; padding:7px 12px; line-height:16px; }
+.fusion-card-body .phone-shell { flex:1 1 0; min-height:0; height:auto; }
+.fusion-card-body .view[data-view="workbench"] { overflow:hidden; touch-action:pan-x; padding:14px 18px max(12px,env(safe-area-inset-bottom)); gap:10px; }
+.fusion-card-body .work-actions,.fusion-card-body .classrooms { flex-shrink:0; }
+.fusion-card-body .classrooms,.fusion-card-body .review-deck { touch-action:pan-x; overscroll-behavior:contain; }
+.fusion-card-body .brand { height:46px; }
+.fusion-card-body .class-card { height:64px; }
+.fusion-card-body .class-card strong { margin:0 0 3px; line-height:16px; }
+.fusion-card-body .class-card small { display:block; line-height:14px; white-space:nowrap; }
+.fusion-card-body .class-heading h2 { font-size:22px; margin-bottom:5px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.fusion-card-body .class-heading>div { min-width:0; }
+.fusion-card-body .class-heading span { white-space:nowrap; }
+.fusion-card-body .candidate-toolbar { margin:0; }
+.fusion-card-body .deck { flex:1 1 0; min-height:0; container-type:size; transform-style:flat; isolation:isolate; }
+.fusion-card-body .candidate-card { height:clamp(110px,75cqh,170px); width:clamp(78px,28cqw,108px); }
+.fusion-card-body .start-area { height:148px; gap:6px; }
+.fusion-card-body .go { width:102px; height:102px; font-size:34px; flex-shrink:0; }
+.fusion-card-body .review-deck { min-height:0; flex:1 1 0; }
+.fusion-card-body .empty-candidates { min-height:0; }
+.fusion-card-body .card-face { padding:12px 10px; }
+.fusion-card-body .subject-card .card-corner { align-self:flex-start; max-width:100%; font-size:11px; line-height:15px; font-weight:650; letter-spacing:0; white-space:nowrap; }
+.fusion-card-body .record-list,.fusion-card-body .fusion-record-list,.fusion-card-body .panel-content,.fusion-card-body dialog,.fusion-card-body .fusion-export-screen { overscroll-behavior:contain; touch-action:pan-y; }
+/* 16px input text avoids focus magnification; no transform-based font shrinking. */
+.fusion-card-body input:not([type="checkbox"]):not([type="radio"]),.fusion-card-body textarea,.fusion-card-body select,.fusion-card-body [contenteditable="true"] { font-size:16px!important; }
+.fusion-card-body button,.fusion-card-body a,.fusion-card-body input,.fusion-card-body textarea,.fusion-card-body select,.fusion-card-body summary { -webkit-tap-highlight-color:transparent; }
+.fusion-card-body button,.fusion-card-body a,.fusion-card-body summary { touch-action:manipulation; }
+.fusion-card-body button:focus,.fusion-card-body button:focus-visible { outline:none!important; }
+.fusion-card-body[data-input-mode="keyboard"] button:focus-visible { outline:2px solid #52606d!important; outline-offset:3px; }
+.fusion-card-body input:focus-visible,.fusion-card-body textarea:focus-visible,.fusion-card-body select:focus-visible { outline:2px solid #72847c; outline-offset:2px; }
+@media(max-height:700px) {
+ .fusion-card-body .view[data-view="workbench"] { padding:8px 16px max(8px,env(safe-area-inset-bottom)); gap:7px; }
+ .fusion-card-body .brand { height:36px; }
+ .fusion-card-body .brand h1 { font-size:18px; }
+ .fusion-card-body .brand p { display:none; }
+ .fusion-card-body .work-actions .standard { height:42px; min-height:42px; padding:8px 16px; }
+ .fusion-card-body .class-card { height:50px; padding:8px 12px; }
+ .fusion-card-body .class-heading h2 { font-size:20px; margin:0; }
+ .fusion-card-body .class-heading p { font-size:12px; }
+ .fusion-card-body .start-area { height:118px; gap:4px; }
+ .fusion-card-body .go { width:78px; height:78px; font-size:28px; border-width:6px; }
+ .fusion-card-body .card-face strong { font-size:32px; }
+}
+@media(max-height:600px) {
+ .fusion-card-body .view[data-view="workbench"] { padding:6px 14px max(6px,env(safe-area-inset-bottom)); gap:5px; }
+ .fusion-card-body .brand { height:30px; }
+ .fusion-card-body .brand img { height:28px; }
+ .fusion-card-body .work-actions .standard { height:36px; min-height:36px; padding:5px 12px; }
+ .fusion-card-body .class-card { height:42px; padding:4px 10px; }
+ .fusion-card-body .class-card strong { margin-bottom:1px; }
+ .fusion-card-body .class-heading p { display:none; }
+ .fusion-card-body .flip-candidates { min-height:34px; padding:4px 10px; }
+ .fusion-card-body .start-area { height:100px; gap:3px; }
+ .fusion-card-body .start-area p { font-size:12px; }
+ .fusion-card-body .start-area small { font-size:10px; }
+ .fusion-card-body .go { width:64px; height:64px; font-size:25px; }
+ .fusion-card-body .card-face { padding:10px 8px; }
+ .fusion-card-body .card-face strong { font-size:29px; }
+}
+
+.fusion-check-field{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:15px}.fusion-check-field input{width:20px;height:20px}.fusion-split-unit{border:1px solid #dce4e3;border-radius:12px;padding:10px;margin:10px 0}.fusion-split-unit select,.fusion-split-unit textarea,[data-testid="split-kind"]{display:block;box-sizing:border-box;width:100%;font:16px system-ui;margin:8px 0;padding:8px;border:1px solid #cbd5d4;border-radius:8px}.fusion-split-units textarea{min-height:80px;resize:vertical}
+
+/* 2026-10-06: controls identified in the user's annotated atlas. */
+.m027-card-portal .coverage-entry-row { gap:10px; }
+.m027-card-portal .coverage-entry-row>button {
+ min-height:46px; margin:0; padding:10px 8px; border:1px solid #bdcbd4;
+ border-radius:14px; background:white; color:#344b5b; font-size:13px; line-height:1.4;
+}
+.fusion-settings-actions { display:flex; flex-direction:column; gap:12px; }
+.fusion-settings-actions>.fusion-caption { margin:0; }
+.fusion-settings-actions>.fusion-caption:empty { display:none; }
+.fusion-settings-actions>.m021-action,.observation-cue-options>.m021-action {
+ width:100%; min-height:48px; margin:0!important; padding:12px 16px;
+ border:1px solid #bdcbd4; border-radius:14px; background:#f7f8f6; color:#18232d;
+}
+.fusion-settings-actions>.m021-primary { background:#155eef; border-color:#155eef; color:white; }
+.m027-card-portal .object-items>span {
+ display:inline-flex; align-items:center; justify-content:space-between; gap:8px;
+ min-width:88px; max-width:100%; height:44px; padding:0 0 0 16px; border-radius:14px;
+ border:1px solid color-mix(in srgb,var(--accent) 24%,transparent); font-weight:600;
+}
+.m027-card-portal .object-items .remove-candidate { flex:0 0 44px; height:44px; padding:0; border-radius:13px; }
+.m027-card-portal #panel .field input {
+ -webkit-appearance:none; appearance:none; background:#f7f8f6;
+ outline:none; box-shadow:none; caret-color:#155eef;
+}
+.m027-card-portal #panel .field input:focus {
+ outline:none; outline-offset:0; border-color:#155eef; box-shadow:inset 0 0 0 1px #155eef;
+}
+.fusion-card-body .candidate-card { height:clamp(90px,calc(100cqh - 80px),170px); }
+.fusion-dialog .fusion-subject-field {
+ display:flex; align-items:center; justify-content:space-between; gap:16px;
+ margin:0 0 14px; white-space:nowrap;
+}
+.fusion-dialog .fusion-subject-field select { flex:1; min-width:0; max-width:calc(100% - 48px); margin:0; }
+.fusion-record-pages { position:relative; flex:1; min-height:0; overflow:hidden; }
+.fusion-record-page { position:absolute; inset:0; display:flex; flex-direction:column; overflow:hidden; }
+.fusion-record-page>.fusion-review-body { flex:1; min-height:0; }
+.fusion-record-page [data-testid='open-parent-record'] { margin:0 0 10px; }

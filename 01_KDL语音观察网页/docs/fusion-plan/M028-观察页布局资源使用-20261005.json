@@ -1,0 +1,22 @@
+{
+  "goalId": "M028",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.css",
+    "01_KDL语音观察网页/app/frontend/fusion-player-transition.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.js",
+    "01_KDL语音观察网页/app/frontend/fusion-class-settings.js",
+    "01_KDL语音观察网页/app/frontend/fusion-live-portal.js"
+  ],
+  "adjustments": [
+    "依据用户圈画图删除观察页说明，标题右侧展示本课球员小卡；保留卡牌v1配色与号码。",
+    "工作台已选卡面使用既有glide曲线，720ms平移缩小至小卡；无需先翻走再出现，减少动态直接切换。",
+    "撤销折叠移至全局菜单，继续使用原记录恢复与createFusionDialog；不改冻结基准和原录音动画。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m028-observation-layout-20261005/browser-report.json",
+    "01_KDL语音观察网页/app/evidence/m028-observation-layout-20261005/runtime-report.json",
+    "01_KDL语音观察网页/app/evidence/m028-observation-layout-20261005/simple-cue-390.png",
+    "01_KDL语音观察网页/app/evidence/m028-observation-layout-20261005/player-transition-midpoint.png"
+  ]
+}

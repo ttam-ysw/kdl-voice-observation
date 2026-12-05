@@ -1,0 +1,21 @@
+{
+  "schema": "kdl-ui-current-baseline/v1",
+  "id": "M027-手机卡牌-v1",
+  "libraryId": "intelligent-observation-m027-mobile-v1",
+  "defaultResourceId": "kdl-m027-mobile-v1-preview",
+  "baselineRef": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+  "baselineSha256": "da933cb6ec4e2a8bab8745abf75da64416730179b447003e5bd3472c2b1816e5",
+  "manifestRef": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/来源清单.json",
+  "buildSha256": "a87881a48c56292aa8cd7122880061f5dd2cd680e2f251c2d8f41ae71b16cb38",
+  "selectedAt": "2026-09-29T11:17:18.212Z",
+  "selection": {
+    "kind": "explicit-user-request",
+    "userMessage": "把这个添加进UI资源库，作为新的UI基准"
+  },
+  "scope": "手机UI外观和交互动效；不表示M027完整功能验收或部署",
+  "previous": {
+    "reference": "01_KDL语音观察网页/design/M009/KDL-MOTION-v3-accepted-demo.md",
+    "library": "intelligent-observation-m025",
+    "policy": "保留旧审批记录和M025冻结文件"
+  }
+}

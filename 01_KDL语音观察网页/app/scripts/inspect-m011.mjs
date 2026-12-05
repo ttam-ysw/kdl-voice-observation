@@ -1,0 +1,30 @@
+import { createRequire } from 'node:module';
+import { mkdir } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { createFrontendServer } from './serve.mjs';
+import { appRoot } from './files.mjs';
+const require = createRequire(import.meta.url);
+const { chromium } = require('C:/Users/30878/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const server = await createFrontendServer();
+await new Promise(done => server.listen(0, '127.0.0.1', done));
+const browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+page.on('pageerror', error => console.error(error));
+const output = resolve(appRoot, 'evidence/m011/development'); await mkdir(output, { recursive: true });
+try {
+  await page.goto(`http://127.0.0.1:${server.address().port}/m011.html?scenario=editor`);
+  await page.getByTestId('edit-1').click();
+  await page.waitForTimeout(100);
+  await page.screenshot({ path: resolve(output, 'editor.png') });
+  console.log(await page.locator('dialog').evaluate(node => ({ text: node.innerText, rect: node.getBoundingClientRect().toJSON(), textarea: node.querySelector('textarea')?.getBoundingClientRect().toJSON(), save: node.querySelector('button')?.getBoundingClientRect().toJSON(), panel: node.firstElementChild.getBoundingClientRect().toJSON(), font: getComputedStyle(node.firstElementChild).fontSize })));
+  await page.keyboard.press('Escape'); await page.getByTestId('details-1').click();
+  await page.screenshot({ path: resolve(output, 'details.png') });
+  await page.keyboard.press('Escape');
+  await page.getByTestId('m011-open-session').click();
+  await page.waitForTimeout(250);
+  await page.getByTestId('observer-input').fill('虚构观察者'); await page.getByTestId('target-input').fill('虚构蓝3');
+  await page.getByTestId('start-button').click();
+  await page.waitForTimeout(800);
+  await page.screenshot({ path: resolve(output, 'observing.png') });
+  console.log(await page.getByTestId('page-viewport').innerText());
+} finally { await browser.close(); await new Promise(done => server.close(done)); }

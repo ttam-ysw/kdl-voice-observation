@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.log
+.m013-private/
+.m014-private/
+.m023-private/
+evidence/m023/**/chrome-profile/
+release-m023/
+release-m024/

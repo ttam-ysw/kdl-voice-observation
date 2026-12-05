@@ -1,0 +1,19 @@
+/* The phone stays centered; the explanatory sidebar does not shift it. */
+.complete-demo.demo-layout { position: relative; gap: 0; }
+.complete-demo .demo-guide { position: absolute; right: calc(50% + 245px); width: 280px; }
+.complete-demo .demo-ribbon { padding-inline: 16px; min-height: 44px; }
+.complete-demo .demo-ribbon .kdl-button { min-height: 44px !important; font-size: 12px; }
+.complete-demo .demo-child { min-width: 0; }
+.complete-demo .demo-toast { bottom: 80px; font-size: 13px; }
+.complete-demo .change-item p { font-size: 13px; }
+.complete-demo .change-item small { font-size: 11px; }
+.complete-demo .switch-row { font-size: 13px; padding: 12px; }
+.complete-demo :is(button,input,textarea,select,summary):focus-visible { outline: none; }
+.complete-demo :is(button,summary):focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.complete-demo :is(input,textarea,select):focus-visible { border-color: #155eef; background-color: #f4f7ff; }
+@media (max-width: 1100px) { .complete-demo .demo-guide { display: none; } }
+@media (min-width: 501px) and (max-width: 800px) {
+  .complete-demo.demo-layout { padding: 20px; }
+  .complete-demo .demo-phone { width: 390px; height: min(844px,calc(100dvh - 40px)); border: 1px solid #d4d9d2; border-radius: 32px; box-shadow: 0 24px 64px #1b332521; }
+}
+@media (max-width: 350px) { .complete-demo .demo-ribbon { padding-inline: 12px; } }

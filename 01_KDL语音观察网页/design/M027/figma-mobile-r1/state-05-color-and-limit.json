@@ -1,0 +1,15 @@
+{
+  "fileKey": "BFh27QBQBkEEL1rUOJceIa",
+  "lastSuccessfulMutation": {
+    "mutatedNodeIds": ["7:42", "7:45", "7:81"],
+    "classroomActiveFill": "VariableID:5:17",
+    "classroomInactiveFill": "VariableID:5:23",
+    "neutralDirectionFill": "VariableID:5:17"
+  },
+  "nextCall": {
+    "script": "05-recorder-original.js",
+    "executed": false,
+    "response": "You've reached the Figma MCP tool call limit on the Starter plan. Upgrade your plan for more tool calls: https://www.figma.com/files/team/1686656334771336871/all-projects?upgrade=mcp_rate_limit_paywall"
+  },
+  "continuation": "User explicitly chose a local clickable preview while retaining the Figma update draft. No upgrade, purchase or retry loop was performed."
+}

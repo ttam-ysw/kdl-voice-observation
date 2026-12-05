@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>M003 跨浏览器录音验证</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; }
+    #hold { width: 100%; min-height: 120px; font-size: 24px; touch-action: none; user-select: none; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f4f4f4; padding: 12px; }
+  </style>
+</head>
+<body>
+  <h1>同一套录音代码验证页</h1>
+  <button id="hold">按住录音，松开结束</button>
+  <button id="export">导出测试账本</button>
+  <pre id="result"></pre>
+  <script>
+    const result = {
+      secureContext: window.isSecureContext,
+      pointerEvent: 'PointerEvent' in window,
+      indexedDB: 'indexedDB' in window,
+      mediaRecorder: 'MediaRecorder' in window,
+      getUserMedia: Boolean(navigator.mediaDevices?.getUserMedia),
+      pointerLog: [],
+      recording: null,
+      storage: null,
+      storageBaseline: null,
+      storageText: null,
+      storageLog: [],
+      error: null,
+    };
+
+    const candidates = [
+      'audio/webm;codecs=opus',
+      'audio/mp4;codecs=mp4a.40.2',
+      'audio/mp4',
+      'audio/webm',
+      'audio/ogg;codecs=opus',
+    ];
+
+    result.mimeSupport = Object.fromEntries(candidates.map(type => [
+      type,
+      Boolean(window.MediaRecorder?.isTypeSupported?.(type)),
+    ]));
+
+    const render = () => {
+      document.querySelector('#result').textContent = JSON.stringify(result, null, 2);
+    };
+
+    function chooseMimeType() {
+      if (!window.MediaRecorder) return '';
+      if (!MediaRecorder.isTypeSupported) return '';
+      return candidates.find(type => MediaRecorder.isTypeSupported(type)) || '';
+    }
+
+    function putAndGetBlob(blob) {
+      return new Promise((resolve, reject) => {
+        result.storageLog.push('open');
+        const open = indexedDB.open('m003-compatibility', 1);
+        open.onblocked = () => { result.storageLog.push('blocked'); render(); };
+        open.onupgradeneeded = () => {
+          result.storageLog.push('upgrade');
+          open.result.createObjectStore('records');
+        };
+        open.onerror = () => { result.storageLog.push(`open-error:${open.error?.name}`); reject(open.error); };
+        open.onsuccess = () => {
+          result.storageLog.push('open-success');
+          const db = open.result;
+          const write = db.transaction('records', 'readwrite');
+          write.objectStore('records').put({ id: 1, rawText: '测试原文', audio: blob }, 1);
+          write.onerror = () => { result.storageLog.push(`write-error:${write.error?.name}`); reject(write.error); };
+          write.oncomplete = () => {
+            result.storageLog.push('write-complete');
+            const read = db.transaction('records', 'readonly').objectStore('records').get(1);
+            read.onerror = () => { result.storageLog.push(`read-error:${read.error?.name}`); reject(read.error); };
+            read.onsuccess = () => {
+              result.storageLog.push('read-success');
+              const saved = read.result;
+              resolve({
+                rawText: saved.rawText,
+                blobSize: saved.audio.size,
+                blobType: saved.audio.type,
+              });
+              db.close();
+            };
+          };
+        };
+      });
+    }
+
+    function putAndGetText() {
+      return new Promise((resolve, reject) => {
+        const open = indexedDB.open('m003-text-compatibility', 1);
+        open.onupgradeneeded = () => open.result.createObjectStore('records');
+        open.onerror = () => reject(open.error || new Error('text open failed'));
+        open.onsuccess = () => {
+          const db = open.result;
+          const write = db.transaction('records', 'readwrite');
+          write.objectStore('records').put('测试原文', 1);
+          write.onerror = () => reject(write.error || new Error('text write failed'));
+          write.oncomplete = () => {
+            const read = db.transaction('records', 'readonly').objectStore('records').get(1);
+            read.onerror = () => reject(read.error || new Error('text read failed'));
+            read.onsuccess = () => { resolve(read.result); db.close(); };
+          };
+        };
+      });
+    }
+
+    let active = null;
+
+    async function beginRecording() {
+      if (!window.MediaRecorder) throw new Error('MediaRecorder unavailable');
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+
+      const mimeType = chooseMimeType();
+      const recorder = mimeType
+        ? new MediaRecorder(stream, { mimeType })
+        : new MediaRecorder(stream);
+      const chunks = [];
+      recorder.ondataavailable = event => {
+        if (event.data?.size) chunks.push(event.data);
+      };
+      const stopped = new Promise((resolve, reject) => {
+        recorder.onerror = event => reject(event.error || new Error('recording failed'));
+        recorder.onstop = async () => {
+          try {
+            stream.getTracks().forEach(track => track.stop());
+            const actualType = recorder.mimeType || chunks[0]?.type || mimeType;
+            const blob = new Blob(chunks, { type: actualType });
+            result.recording = { blobSize: blob.size, blobType: blob.type, chunks: chunks.length };
+            result.storage = await putAndGetBlob(blob);
+            render();
+            resolve(result.recording);
+          } catch (error) {
+            reject(error);
+          }
+        };
+      });
+      recorder.start();
+      active = { recorder, stopped };
+    }
+
+    async function finishRecording(reason) {
+      if (!active || active.recorder.state === 'inactive') return;
+      active.recorder.stop();
+      const current = active;
+      active = null;
+      await current.stopped;
+    }
+
+    const hold = document.querySelector('#hold');
+    hold.addEventListener('pointerdown', async event => {
+      if (!event.isPrimary || active) return;
+      result.pointerLog.push(`pointerdown:${event.pointerType}`);
+      try {
+        hold.setPointerCapture(event.pointerId);
+        await beginRecording();
+      } catch (error) {
+        result.error = `${error.name}: ${error.message}`;
+        render();
+      }
+    });
+    hold.addEventListener('pointerup', event => {
+      result.pointerLog.push(`pointerup:${event.pointerType}`);
+      finishRecording('pointerup');
+    });
+    hold.addEventListener('pointercancel', event => {
+      result.pointerLog.push(`pointercancel:${event.pointerType}`);
+      finishRecording('pointercancel');
+    });
+    hold.addEventListener('lostpointercapture', () => {
+      result.pointerLog.push('lostpointercapture');
+      finishRecording('lostpointercapture');
+    });
+
+    document.querySelector('#export').addEventListener('click', () => {
+      const ledger = {
+        exportedAt: new Date().toISOString(),
+        records: [{ id: 1, rawText: '测试原文', audioType: result.recording?.blobType }],
+      };
+      const url = URL.createObjectURL(new Blob([JSON.stringify(ledger, null, 2)], { type: 'application/json' }));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'm003-test-ledger.json';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+
+    window.m003 = { result, beginRecording, finishRecording, putAndGetBlob, putAndGetText };
+    putAndGetText()
+      .then(saved => { result.storageText = saved; render(); })
+      .catch(error => { result.storageText = { error: `${error.name}: ${error.message}` }; render(); })
+      .then(() => putAndGetBlob(new Blob(['baseline'], { type: 'audio/test' })))
+      .then(saved => { result.storageBaseline = saved; render(); })
+      .catch(error => { result.storageBaseline = { error: `${error.name}: ${error.message}` }; render(); });
+    render();
+  </script>
+</body>
+</html>

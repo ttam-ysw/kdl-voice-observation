@@ -1,0 +1,22 @@
+[
+  {
+    "file": ".codex-plugin/plugin.json",
+    "sha256": "F8B909C003E801A5316DEB966C13DC7173CC771B3ED25EFF26B4F32075CA9F07"
+  },
+  {
+    "file": "README.md",
+    "sha256": "48A8C1808A5FE371A7DBDB0056BF111436F4ACA29E4EC58F0DA9717AB11691AF"
+  },
+  {
+    "file": "skills/co-creation-workflow/SKILL.md",
+    "sha256": "88202246476BF1AC0E042FDA24196E56CC79C89359DB0FEAE838B2AB44115142"
+  },
+  {
+    "file": "skills/co-creation-workflow/references/records.md",
+    "sha256": "77CF5C06E1E0F585C4BC19D7D9D004C1B8887382CBD2150A7C1E5482D13C7EC8"
+  },
+  {
+    "file": "skills/co-creation-workflow/references/ui-design.md",
+    "sha256": "C8098E5878D849B2C51EB1B48D67F38AC5EFA34B30CC8E8E95E42BE0EBE8276D"
+  }
+]

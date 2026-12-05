@@ -1,0 +1,15 @@
+{
+  "adjustments": [
+    "沿用手机卡牌v1浮层及方向滑块，在工作稿增加语法检查、子记录导航和多指标复核，冻结基准不变"
+  ],
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-record-detail.js",
+    "01_KDL语音观察网页/app/frontend/fusion-record-checks.js",
+    "01_KDL语音观察网页/app/frontend/fusion-live-controller.js"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m027-grammar-all35-20261002/browser-report.json",
+    "01_KDL语音观察网页/app/evidence/m027-u031-result-view-20261002/browser-report.json"
+  ],
+  "goalId": "M027"
+}

@@ -1,0 +1,46 @@
+/* Derived from the frozen mobile-card v1 and the user's red/blue/green rules.
+   These variables belong to KDL components; legacy pages keep their own tokens. */
+:root {
+  --kdl-ui-red: #c93430;
+  --kdl-ui-red-soft: #fff0ed;
+  --kdl-ui-blue: #155eef;
+  --kdl-ui-blue-soft: #e8f2fb;
+  --kdl-ui-green: #248641;
+  --kdl-ui-green-soft: #edf6ef;
+  --kdl-ui-canvas: #f7f8f6;
+  --kdl-ui-surface: #fff;
+  --kdl-ui-muted-surface: #eef1f2;
+  --kdl-ui-ink: #18232d;
+  --kdl-ui-muted: #52606d;
+  --kdl-ui-line: #dce1e5;
+  --kdl-ui-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --kdl-ui-text-xs: 12px;
+  --kdl-ui-text-sm: 13px;
+  --kdl-ui-text-md: 14px;
+  --kdl-ui-text-input: 16px;
+  --kdl-ui-title-sm: 17px;
+  --kdl-ui-title-md: 20px;
+  --kdl-ui-line-height: 1.5;
+  --kdl-ui-space-1: 4px;
+  --kdl-ui-space-2: 8px;
+  --kdl-ui-space-3: 12px;
+  --kdl-ui-space-4: 16px;
+  --kdl-ui-space-5: 20px;
+  --kdl-ui-space-6: 24px;
+  --kdl-ui-page-inset: 20px;
+  --kdl-ui-panel-inset: 20px;
+  --kdl-ui-control-height: 44px;
+  --kdl-ui-control-height-lg: 50px;
+  --kdl-ui-control-radius: 14px;
+  --kdl-ui-card-radius: 20px;
+  --kdl-ui-panel-radius: 24px;
+  --kdl-ui-layer-popover: 40;
+  --kdl-ui-layer-dialog: 60;
+  --kdl-ui-press-in: 170ms;
+  --kdl-ui-press-out: 620ms;
+  --kdl-ui-fast: 140ms;
+  --kdl-ui-land: cubic-bezier(.16, 1, .3, 1);
+}
+@media (max-width: 350px) {
+  :root { --kdl-ui-page-inset: 16px; --kdl-ui-panel-inset: 16px; }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "kdl.shanghai-preview.local-verification.v1",
+  "checks": 56,
+  "passed": true,
+  "realProviderCalls": 0,
+  "iflytekFixture": true,
+  "providerGuardInvocations": 0,
+  "frontendStageId": "78e4f842e4593befbfcd7a0b76cb352e10f4a095d7f28a55b9dac1bc6a06f851",
+  "nitroSha256": "518d835ddf7256683423afac0db51c72950fab9eb00797175c75fe90f314596e",
+  "restartPreservedAccounts": true,
+  "restartPreservedPasswordReset": true,
+  "restartPreservedRoster": true,
+  "oldProductionDirectoryRejected": true
+}

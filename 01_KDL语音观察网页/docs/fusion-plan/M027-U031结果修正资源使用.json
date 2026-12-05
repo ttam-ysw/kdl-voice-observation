@@ -1,0 +1,18 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/app/fusion/result-view.mjs",
+    "01_KDL语音观察网页/app/frontend/fusion-live-controller.js",
+    "01_KDL语音观察网页/app/frontend/fusion-live-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-record-detail.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.js"
+  ],
+  "adjustments": [
+    "在已采用的手机卡牌v1工作稿中修正未涉及U031的候选显示；沿用原浮层、方向滑块和录音组件。",
+    "区分未涉及、情境关联、证据不足与可评价方向；展示单指标试点范围，保留冻结来源与原始记录。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m027-u031-result-view-20261002/browser-report.json",
+    "01_KDL语音观察网页/app/evidence/m027-u031-result-view-20261002/node-tests.txt"
+  ]
+}

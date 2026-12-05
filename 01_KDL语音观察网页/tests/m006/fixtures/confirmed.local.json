@@ -1,0 +1,521 @@
+{
+  "schemaVersion": "1.3",
+  "errorCatalogVersion": "1.1",
+  "observationContext": {
+    "observer": "zls",
+    "observationTarget": "黄3"
+  },
+  "configSnapshot": {
+    "configVersion": "capture-policy-1.0",
+    "minValidDurationMs": 800,
+    "maxCaptureDurationMs": 25000,
+    "audioCleanupReminderDays": 7,
+    "autoDeleteLocalAudio": false
+  },
+  "session": {
+    "sessionId": "20260903-102000-A7F3",
+    "sessionStatus": "ended",
+    "recorderReadinessStatus": "ready",
+    "contextLockedAt": "2026-09-03T10:20:00+08:00",
+    "startedAt": "2026-09-03T10:20:00+08:00",
+    "endedAt": "2026-09-03T10:40:00+08:00",
+    "updatedAt": "2026-09-03T10:45:00+08:00",
+    "endEligibility": {
+      "canEnd": true,
+      "pendingItems": []
+    },
+    "activeCapture": null,
+    "pendingCaptures": [],
+    "errorCode": null,
+    "activeIssues": [],
+    "errorHistory": []
+  },
+  "records": [
+    {
+      "recordId": "20260903-102000-A7F3-record-001",
+      "finalizeId": "20260903-102000-A7F3-finalize-001",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-001-01",
+      "captureOrder": 1,
+      "captureAttemptHistory": [
+        {
+          "attemptId": "20260903-102000-A7F3-capture-001-01",
+          "attemptSequence": 1,
+          "outcome": "selected_as_source",
+          "temporaryAudioDisposition": "promoted_to_formal_audio"
+        }
+      ],
+      "sequence": 1,
+      "capturedAt": "2026-09-03T10:25:31+08:00",
+      "captureStatus": "completed",
+      "endReason": "released",
+      "audioIntegrity": "complete",
+      "captureResolution": "not_required",
+      "needsReview": false,
+      "reviewReasons": [],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "completed",
+      "audioId": "20260903-102000-A7F3-audio-001",
+      "rawText": "黄三第一次没有接到球。",
+      "textSource": "asr",
+      "manualEntryReason": null,
+      "editedText": "黄3第一次没有接到球。",
+      "revisionHistory": [
+        {
+          "revisionId": "20260903-102000-A7F3-revision-001",
+          "action": "edit",
+          "occurredAt": "2026-09-03T10:26:10+08:00",
+          "beforeText": "黄三第一次没有接到球。",
+          "afterText": "黄3第一次没有接到球。"
+        }
+      ],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": []
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-002",
+      "finalizeId": "20260903-102000-A7F3-finalize-002",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-002-01",
+      "captureOrder": 2,
+      "captureAttemptHistory": [
+        {
+          "attemptId": "20260903-102000-A7F3-capture-002-01",
+          "attemptSequence": 1,
+          "outcome": "selected_as_source",
+          "temporaryAudioDisposition": "promoted_to_formal_audio"
+        }
+      ],
+      "sequence": 2,
+      "capturedAt": "2026-09-03T10:27:08+08:00",
+      "captureStatus": "interrupted",
+      "endReason": "page_hidden",
+      "audioIntegrity": "partial",
+      "captureResolution": "manual_entry",
+      "needsReview": false,
+      "reviewReasons": [],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "skipped_by_user",
+      "audioId": "20260903-102000-A7F3-audio-002",
+      "rawText": "黄三第二次接球成功。",
+      "textSource": "manual",
+      "manualEntryReason": "capture_interrupted",
+      "editedText": null,
+      "revisionHistory": [
+        {
+          "revisionId": "20260903-102000-A7F3-revision-002",
+          "action": "revoke",
+          "occurredAt": "2026-09-03T10:28:00+08:00",
+          "previousRevoked": false,
+          "nextRevoked": true
+        },
+        {
+          "revisionId": "20260903-102000-A7F3-revision-003",
+          "action": "restore",
+          "occurredAt": "2026-09-03T10:28:20+08:00",
+          "previousRevoked": true,
+          "nextRevoked": false
+        }
+      ],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-002-01",
+          "issueId": "20260903-102000-A7F3-issue-002-01",
+          "eventType": "raised",
+          "code": "LIFECYCLE_PAGE_HIDDEN",
+          "scope": "record",
+          "phase": "capture",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:27:10+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-002-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-002-02",
+          "issueId": "20260903-102000-A7F3-issue-002-01",
+          "eventType": "resolved",
+          "code": "LIFECYCLE_PAGE_HIDDEN",
+          "scope": "record",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:27:35+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-002-01",
+          "resolution": "manual_entry_confirmed"
+        }
+      ]
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-003",
+      "finalizeId": "20260903-102000-A7F3-finalize-003",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-003-01",
+      "captureOrder": 3,
+      "captureAttemptHistory": [
+        {
+          "attemptId": "20260903-102000-A7F3-capture-003-01",
+          "attemptSequence": 1,
+          "outcome": "selected_as_source",
+          "temporaryAudioDisposition": "promoted_to_formal_audio"
+        }
+      ],
+      "sequence": 3,
+      "capturedAt": "2026-09-03T10:29:15+08:00",
+      "captureStatus": "completed",
+      "endReason": "released",
+      "audioIntegrity": "complete",
+      "captureResolution": "manual_entry",
+      "needsReview": false,
+      "reviewReasons": [],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "skipped_by_user",
+      "audioId": "20260903-102000-A7F3-audio-003",
+      "rawText": "黄3抢断。",
+      "textSource": "manual",
+      "manualEntryReason": "audio_too_short",
+      "editedText": null,
+      "revisionHistory": [],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-003-01",
+          "issueId": "20260903-102000-A7F3-issue-003-01",
+          "eventType": "raised",
+          "code": "AUDIO_TOO_SHORT",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:29:16+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-003-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-003-02",
+          "issueId": "20260903-102000-A7F3-issue-003-01",
+          "eventType": "resolved",
+          "code": "AUDIO_TOO_SHORT",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:29:40+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-003-01",
+          "resolution": "manual_entry_confirmed"
+        }
+      ]
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-004",
+      "finalizeId": "20260903-102000-A7F3-finalize-004",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-004-01",
+      "captureOrder": 4,
+      "captureAttemptHistory": [
+        {
+          "attemptId": "20260903-102000-A7F3-capture-004-01",
+          "attemptSequence": 1,
+          "outcome": "selected_without_audio",
+          "temporaryAudioDisposition": "no_audio_created"
+        }
+      ],
+      "sequence": 4,
+      "capturedAt": "2026-09-03T10:31:05+08:00",
+      "captureStatus": "failed",
+      "endReason": "recorder_error",
+      "audioIntegrity": "missing",
+      "captureResolution": "manual_entry",
+      "needsReview": true,
+      "reviewReasons": [
+        "audio_evidence_missing"
+      ],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "missing",
+      "audioEvidenceStatus": "missing_from_capture",
+      "transcriptionStatus": "not_applicable",
+      "audioId": null,
+      "rawText": "黄3完成一次传球。",
+      "textSource": "manual",
+      "manualEntryReason": "audio_unavailable",
+      "editedText": null,
+      "revisionHistory": [],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-004-01",
+          "issueId": "20260903-102000-A7F3-issue-004-01",
+          "eventType": "raised",
+          "code": "RECORDER_NO_DATA",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "error",
+          "occurredAt": "2026-09-03T10:31:06+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-004-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-004-02",
+          "issueId": "20260903-102000-A7F3-issue-004-01",
+          "eventType": "resolved",
+          "code": "RECORDER_NO_DATA",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:31:35+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-004-01",
+          "resolution": "manual_entry_without_audio_confirmed"
+        }
+      ]
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-005",
+      "finalizeId": "20260903-102000-A7F3-finalize-005",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-005-02",
+      "captureOrder": 5,
+      "captureAttemptHistory": [
+        {
+          "attemptId": "20260903-102000-A7F3-capture-005-01",
+          "attemptSequence": 1,
+          "outcome": "superseded_after_rerecord",
+          "endReason": "pointer_cancelled",
+          "audioIntegrity": "partial",
+          "temporaryAudioDisposition": "deleted_after_formal_archive"
+        },
+        {
+          "attemptId": "20260903-102000-A7F3-capture-005-02",
+          "attemptSequence": 2,
+          "outcome": "selected_as_source",
+          "endReason": "max_duration_reached",
+          "audioIntegrity": "complete",
+          "temporaryAudioDisposition": "promoted_to_formal_audio"
+        }
+      ],
+      "sequence": 5,
+      "capturedAt": "2026-09-03T10:33:00+08:00",
+      "captureStatus": "completed",
+      "endReason": "max_duration_reached",
+      "audioIntegrity": "complete",
+      "captureResolution": "not_required",
+      "needsReview": true,
+      "reviewReasons": [
+        "max_duration_reached"
+      ],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "completed",
+      "audioId": "20260903-102000-A7F3-audio-005",
+      "rawText": "黄3连续完成传球并回到防守位置。",
+      "textSource": "asr",
+      "manualEntryReason": null,
+      "editedText": null,
+      "revisionHistory": [],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-005-01",
+          "issueId": "20260903-102000-A7F3-issue-005-01",
+          "eventType": "raised",
+          "code": "INPUT_POINTER_CANCELLED",
+          "scope": "record",
+          "phase": "capture",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:32:20+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-005-02",
+          "issueId": "20260903-102000-A7F3-issue-005-01",
+          "eventType": "resolved",
+          "code": "INPUT_POINTER_CANCELLED",
+          "scope": "record",
+          "phase": "capture",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:32:50+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-01",
+          "resolution": "rerecorded_successfully"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-005-03",
+          "issueId": "20260903-102000-A7F3-issue-005-02",
+          "eventType": "raised",
+          "code": "RECORDER_MAX_DURATION_REACHED",
+          "scope": "record",
+          "phase": "finalize",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:33:25+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-02"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-005-04",
+          "issueId": "20260903-102000-A7F3-issue-005-02",
+          "eventType": "resolved",
+          "code": "RECORDER_MAX_DURATION_REACHED",
+          "scope": "record",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:33:29+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-02",
+          "resolution": "archived_with_review_reason"
+        }
+      ]
+    }
+  ],
+  "audioAssets": [
+    {
+      "audioId": "20260903-102000-A7F3-audio-001",
+      "recordId": "20260903-102000-A7F3-record-001",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-001-01",
+      "storageKey": "audio/20260903-102000-A7F3/audio-001",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/webm;codecs=opus",
+      "fileExtension": "webm",
+      "byteLength": 124800,
+      "durationMs": 4200,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-001.webm"
+    },
+    {
+      "audioId": "20260903-102000-A7F3-audio-002",
+      "recordId": "20260903-102000-A7F3-record-002",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-002-01",
+      "storageKey": "audio/20260903-102000-A7F3/audio-002",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/webm;codecs=opus",
+      "fileExtension": "webm",
+      "byteLength": 58400,
+      "durationMs": 1900,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-002.webm"
+    },
+    {
+      "audioId": "20260903-102000-A7F3-audio-003",
+      "recordId": "20260903-102000-A7F3-record-003",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-003-01",
+      "storageKey": "audio/20260903-102000-A7F3/audio-003",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/mp4",
+      "fileExtension": "m4a",
+      "byteLength": 16800,
+      "durationMs": 650,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-003.m4a"
+    },
+    {
+      "audioId": "20260903-102000-A7F3-audio-005",
+      "recordId": "20260903-102000-A7F3-record-005",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-005-02",
+      "storageKey": "audio/20260903-102000-A7F3/audio-005",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/webm;codecs=opus",
+      "fileExtension": "webm",
+      "byteLength": 716000,
+      "durationMs": 25000,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-005.webm"
+    }
+  ],
+  "exportManifest": {
+    "exportSetId": "20260903-102000-A7F3-export-001",
+    "ledgerSnapshotId": "20260903-102000-A7F3-ledger-snapshot-001",
+    "snapshotCreatedAt": "2026-09-03T10:41:00+08:00",
+    "audioInventory": [
+      {
+        "recordId": "20260903-102000-A7F3-record-001",
+        "audioId": "20260903-102000-A7F3-audio-001",
+        "expectedFileName": "20260903-102000-A7F3-record-001.webm",
+        "evidenceStatus": "present"
+      },
+      {
+        "recordId": "20260903-102000-A7F3-record-002",
+        "audioId": "20260903-102000-A7F3-audio-002",
+        "expectedFileName": "20260903-102000-A7F3-record-002.webm",
+        "evidenceStatus": "present"
+      },
+      {
+        "recordId": "20260903-102000-A7F3-record-003",
+        "audioId": "20260903-102000-A7F3-audio-003",
+        "expectedFileName": "20260903-102000-A7F3-record-003.m4a",
+        "evidenceStatus": "present"
+      },
+      {
+        "recordId": "20260903-102000-A7F3-record-004",
+        "audioId": null,
+        "expectedFileName": null,
+        "evidenceStatus": "missing_by_confirmed_exception"
+      },
+      {
+        "recordId": "20260903-102000-A7F3-record-005",
+        "audioId": "20260903-102000-A7F3-audio-005",
+        "expectedFileName": "20260903-102000-A7F3-record-005.webm",
+        "evidenceStatus": "present"
+      }
+    ]
+  },
+  "exportRuntime": {
+    "localOnly": true,
+    "exportSetId": "20260903-102000-A7F3-export-001",
+    "status": "completed",
+    "ledger": {
+      "deliveryStatus": "handed_off",
+      "fileName": "KDL-20260903-102000-A7F3-export-001-账本.zip",
+      "contains": [
+        "账本.txt",
+        "账本.json"
+      ],
+      "createdAt": "2026-09-03T10:41:00+08:00",
+      "deliveredAt": "2026-09-03T10:41:00+08:00"
+    },
+    "audio": {
+      "deliveryStatus": "handed_off",
+      "fileName": "KDL-20260903-102000-A7F3-export-001-原音.zip",
+      "contains": [
+        "20260903-102000-A7F3-record-001.webm",
+        "20260903-102000-A7F3-record-002.webm",
+        "20260903-102000-A7F3-record-003.m4a",
+        "20260903-102000-A7F3-record-005.webm",
+        "音频索引.json"
+      ],
+      "createdAt": "2026-09-03T10:42:00+08:00",
+      "deliveredAt": "2026-09-03T10:42:00+08:00"
+    },
+    "history": [
+      {
+        "exportSetId": "20260903-102000-A7F3-export-001",
+        "ledgerSnapshotId": "20260903-102000-A7F3-ledger-snapshot-001",
+        "ledgerDeliveredAt": "2026-09-03T10:41:00+08:00",
+        "audioDeliveredAt": "2026-09-03T10:42:00+08:00",
+        "userConfirmedAt": "2026-09-03T10:45:00+08:00"
+      }
+    ]
+  },
+  "retentionRuntime": {
+    "localOnly": true,
+    "exportConfirmation": {
+      "status": "confirmed",
+      "exportSetId": "20260903-102000-A7F3-export-001",
+      "confirmedAt": "2026-09-03T10:45:00+08:00",
+      "confirmationMethod": "user_confirmed_files_openable"
+    },
+    "cleanupReminderAt": "2026-09-10T10:45:00+08:00",
+    "cleanupReminderStatus": "not_due",
+    "cleanupReminderDelivery": "in_app_on_next_open",
+    "localAudioDeletionStatus": "not_deleted",
+    "audioDeletionHistory": []
+  }
+}

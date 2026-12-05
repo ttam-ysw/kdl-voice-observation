@@ -1,0 +1,2 @@
+# Preserve exact original bytes even when core.autocrlf is enabled.
+*-原始字节.md.txt -text

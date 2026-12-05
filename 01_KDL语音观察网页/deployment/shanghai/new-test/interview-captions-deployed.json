@@ -1,0 +1,11 @@
+{
+  "origin": "https://preview.kdl-observe.cn",
+  "manifest": "47996831a5fea47bbc754d70a6cd71957213f24f55d7b87fb226afb0c40343be",
+  "previousManifest": "f5905c21bda5faf72676e39e5cae425716d53936c5b2c338942c4313290a4d21",
+  "build": "061c242490c9401a6bd90b289d447bee18e1c855ecdb2696522776c1b1a5a365",
+  "rehearsedOldBuild": "a1df20fd66fdd13bbaad194cb6bf6fb19f74d5fc48f7dccfa69813592d398592",
+  "receipt": "/root/kdl-preview-updates/observation-ui-20261031T114614426169Z/transition.json",
+  "status": "RUNNING",
+  "databasesChecked": 5,
+  "retainedAssetsChecked": 77
+}

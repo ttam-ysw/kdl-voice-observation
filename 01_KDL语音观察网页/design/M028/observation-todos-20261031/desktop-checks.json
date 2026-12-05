@@ -1,0 +1,27 @@
+{
+  "passed": [
+    "desktop surface fits screen",
+    "original five selectable cards",
+    "GO applies selected cards",
+    "offline synthesized observation plays",
+    "original recorder with pigment canvas is ready",
+    "short press discards the attempt",
+    "drag outside arms cancellation",
+    "release outside keeps previous records",
+    "original held timer visible",
+    "release starts original record paint",
+    "matched tasks tick and disappear",
+    "original interview list and existing session",
+    "fictional student resolved in timeline",
+    "plays the matching interview audio",
+    "original timeline edits a saved utterance",
+    "materials ZIP downloads with index and audio",
+    "finished interview remains in list",
+    "return keeps tasks, records, cards and classroom phase",
+    "re-enter keeps interviews",
+    "no page errors or external requests"
+  ],
+  "errors": [],
+  "requests": [],
+  "mode": "served"
+}

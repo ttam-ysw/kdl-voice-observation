@@ -1,0 +1,20 @@
+#app{width:100%}
+#deck{margin:24px 0 15px}
+.mock-track{background:linear-gradient(to right,#155eef var(--progress,0%),#d6e3fd var(--progress,0%))!important}
+#interview-host{height:0}
+.footer .m021-recorder{width:100%;margin:0;padding:0}
+.footer .m021-record-button:active:not(:disabled){filter:none}
+.demo-recorder-guide{margin:0 0 6px;color:#335d45;font-size:13px;text-align:center}
+.mock-record{position:relative;isolation:isolate}
+[data-kdl-dialog-host]{position:absolute;inset:0;pointer-events:none;z-index:20}
+[data-kdl-dialog-host]>*{pointer-events:auto}
+@media(min-width:680px){
+  body{padding:16px!important}
+  #app #device{width:min(690px,100%);height:min(920px,calc(100dvh - 32px));--gutter:26px}
+  #main .scroll,#main .footer,.subfoot{padding-inline:26px}
+  #main .header{padding-inline:20px}
+  .subbody{padding:24px 26px}
+  .subhead{padding-inline:18px}
+  .task{padding-inline:16px}
+  .record-button{min-height:55px}
+}

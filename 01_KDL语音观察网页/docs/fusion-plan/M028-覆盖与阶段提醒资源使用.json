@@ -1,0 +1,17 @@
+{
+  "goalId": "M028",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-coverage-panel.js",
+    "01_KDL语音观察网页/app/frontend/fusion-coverage.css",
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-workspace.js"
+  ],
+  "adjustments": [
+    "沿用手机卡牌v1、现有createFusionDialog及返回原触发点动效；新增覆盖四态、来源复核返回与阶段任务。",
+    "处理进度和覆盖入口并排在原工作台页脚，录音页复用原按住录音组件；阶段选择默认收起后优先显示提醒。",
+    "冻结UI基准未改；仅隔离测试使用模拟录音适配器，实际页面仍使用原控制器。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m028-coverage-guidance-20261003/browser-report.json"
+  ]
+}

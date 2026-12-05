@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KDL · 渐变滑块交互稿</title>
+<link rel="stylesheet" href="./slider-preview.css">
+<body>
+<div class="preview-shell">
+  <aside class="preview-note"><span class="preview-dot"></span>交互草稿 · 可以直接拖动方块</aside>
+  <main class="phone">
+    <header class="toolbar"><button class="delete" type="button" aria-label="删除这条示例">删除</button><h1>第 007 条</h1><button class="close" type="button" aria-label="重置预览">×</button></header>
+    <p class="intro">分别确认每项指标的对象与判断</p>
+    <section class="judgment" data-indicator="U007">
+      <div class="subject-row"><span>对象</span><select aria-label="U007 的对象" class="subject blue"><option value="blue07">蓝 07</option><option value="red03">红 03</option><option value="blue02">蓝 02</option></select></div>
+      <h2>U007 · 持球进攻技术的运用</h2>
+      <div class="direction" data-initial="1">
+        <div class="rail"><span class="tick">反</span><span class="tick">中</span><span class="tick">正</span><button type="button" class="thumb" role="slider" aria-label="U007 证据方向" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="1" aria-valuetext="正向"><span>正</span></button></div>
+        <div class="direction-help"><span>反向</span><span>中性</span><span>正向</span></div>
+      </div>
+      <label class="unable"><input type="checkbox"><span class="checkmark" aria-hidden="true"></span>无法评价</label>
+    </section>
+    <section class="judgment" data-indicator="U011">
+      <div class="subject-row"><span>对象</span><select aria-label="U011 的对象" class="subject red"><option value="red03">红 03</option><option value="blue07">蓝 07</option><option value="blue02">蓝 02</option></select></div>
+      <h2>U011 · 比赛阅读能力</h2>
+      <div class="direction" data-initial="0">
+        <div class="rail"><span class="tick">反</span><span class="tick">中</span><span class="tick">正</span><button type="button" class="thumb" role="slider" aria-label="U011 证据方向" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="0" aria-valuetext="中性"><span>中</span></button></div>
+        <div class="direction-help"><span>反向</span><span>中性</span><span>正向</span></div>
+      </div>
+      <label class="unable"><input type="checkbox"><span class="checkmark" aria-hidden="true"></span>无法评价</label>
+    </section>
+    <details class="original"><summary>原文与录音</summary><p>蓝07带球突破后传给红03，红03跑向空当接应。</p><small>此页使用虚构记录，未采集音频。</small></details>
+    <footer class="footer"><p class="feedback" role="status" aria-live="polite"></p><button class="confirm" type="button">确认判断</button><p class="evidence">修改只影响判断，原始记录始终保留</p></footer>
+  </main>
+  <aside class="explanation"><h2>按住、滑动、松手</h2><p>按住时弹性放大。拖动时颜色连续变化，松手轻轻落到最近一档。</p><div class="palette"><i></i><span>红 · 反向</span><i></i><span>蓝 · 中性</span><i></i><span>绿 · 正向</span></div><p class="small">两个指标各自独立。勾选“无法评价”后，暂停该项滑条操作。</p><a href="https://www.figma.com/design/BFh27QBQBkEEL1rUOJceIa?node-id=10-301" target="_blank" rel="noreferrer">打开 Figma 设计稿 ↗</a><p class="small">此处是新增控件的交互预览；Figma 同步等待调用额度恢复。按住说话继续沿用原版颜料录音。</p></aside>
+</div>
+<script src="./slider-preview.js"></script>
+</body>
+</html>

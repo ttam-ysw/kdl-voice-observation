@@ -1,0 +1,23 @@
+{
+  "scope": "Read-only configuration/lock/component/ownership audit; no new product build or journey run",
+  "stack": {
+    "framework": "nuxt",
+    "language": "typescript",
+    "state": "pinia",
+    "build": "nuxt-vite",
+    "sourceRoot": "frontend-pilot"
+  },
+  "declaredAndLockedVersions": {
+    "nuxt": "4.6.1",
+    "vue": "3.5.44",
+    "typescript": "6.0.3",
+    "pinia": "3.0.4",
+    "vite": "8.3.4",
+    "reka-ui": "2.11.0"
+  },
+  "componentViolations": [],
+  "runtimeOwnership": "NUXT_RUNTIME_SINGLE_OWNER",
+  "buildHash": "225614aba15db8ae600f20140f2af750815e2007f31abe52b6d84e9759c732f2",
+  "verifiedBuildInputs": 565,
+  "changedBuildInputs": []
+}

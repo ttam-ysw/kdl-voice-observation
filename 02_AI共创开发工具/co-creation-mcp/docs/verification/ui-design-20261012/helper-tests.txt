@@ -1,0 +1,370 @@
+✖ read-only discovery does not create configuration or workflow for an unconfigured project (3.0397ms)
+✖ disabled configuration and missing library allow independent work (0.7314ms)
+✖ search is compact and category/query scoped, supports context cache (0.3758ms)
+✖ design discovery is read-only and does not initialize or inherit project rules (0.4169ms)
+✖ legacy projects without design guidance keep resource resolution available (0.4003ms)
+✖ design command returns traceable local rules and examples without approval or file mutation (0.4048ms)
+✖ changing page or style rules invalidates both design and resource discovery caches (0.3632ms)
+✖ invalid or missing design references do not bypass containment or block ordinary resources (0.3763ms)
+✖ design references reject redirected paths and respect disabled project configuration (0.4152ms)
+✖ resolve closes JS and CSS dependencies, skips unrelated changed source (1.0012ms)
+✖ selected source corruption is refused and not repinned (0.5316ms)
+✖ manifest or index drift is refused before reuse (0.3317ms)
+✖ brand disabled by default; explicit brand permission allows hash-checked export (0.2764ms)
+✖ brand file guard also applies to an unbranded resource with a branded dependency (0.4317ms)
+✖ library category policy applies to selected resources (0.2683ms)
+✖ absolute root mandatory; copied config/workflow and two state folders rejected (0.6282ms)
+✖ legacy state directory reused without new directory or workflow writes (0.4168ms)
+✖ different projects never inherit binding; external shared library requires explicit permission (0.393ms)
+✖ exports selected closure into a new project folder and refuses overwrite/traversal/state (0.3342ms)
+✖ symlink/junction destination escapes and state redirects are rejected (0.3079ms)
+✖ usage receipts append hashes and evidence without changing workflow or acceptance (0.3579ms)
+✖ usage refuses foreign goal, missing evidence, external paths and baseline-as-target (0.2745ms)
+✖ bundled helper remains standalone outside repository and installed cwd (0.2926ms)
+✖ unsupported bare/computed imports are reported, not silently exported as complete (0.5972ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 0
+ℹ fail 24
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 78.9749
+
+✖ failing tests:
+
+test at test\ui-resources.test.mjs:33:1
+✖ read-only discovery does not create configuration or workflow for an unconfigured project (3.0397ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:34:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:37:1
+✖ disabled configuration and missing library allow independent work (0.7314ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:38:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:40:1
+✖ search is compact and category/query scoped, supports context cache (0.3758ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:41:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:50:1
+✖ design discovery is read-only and does not initialize or inherit project rules (0.4169ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:51:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:57:1
+✖ legacy projects without design guidance keep resource resolution available (0.4003ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:58:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:64:1
+✖ design command returns traceable local rules and examples without approval or file mutation (0.4048ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:65:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:75:1
+✖ changing page or style rules invalidates both design and resource discovery caches (0.3632ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:76:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:85:1
+✖ invalid or missing design references do not bypass containment or block ordinary resources (0.3763ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:86:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:93:1
+✖ design references reject redirected paths and respect disabled project configuration (0.4152ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:94:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:100:1
+✖ resolve closes JS and CSS dependencies, skips unrelated changed source (1.0012ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:101:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:103:1
+✖ selected source corruption is refused and not repinned (0.5316ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:104:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:106:1
+✖ manifest or index drift is refused before reuse (0.3317ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:107:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:109:1
+✖ brand disabled by default; explicit brand permission allows hash-checked export (0.2764ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:110:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:112:1
+✖ brand file guard also applies to an unbranded resource with a branded dependency (0.4317ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:113:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:115:1
+✖ library category policy applies to selected resources (0.2683ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:116:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:118:1
+✖ absolute root mandatory; copied config/workflow and two state folders rejected (0.6282ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:119:93)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:121:1
+✖ legacy state directory reused without new directory or workflow writes (0.4168ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:122:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:124:1
+✖ different projects never inherit binding; external shared library requires explicit permission (0.393ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:125:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:127:1
+✖ exports selected closure into a new project folder and refuses overwrite/traversal/state (0.3342ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:128:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:130:1
+✖ symlink/junction destination escapes and state redirects are rejected (0.3079ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:131:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:134:1
+✖ usage receipts append hashes and evidence without changing workflow or acceptance (0.3579ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:135:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:137:1
+✖ usage refuses foreign goal, missing evidence, external paths and baseline-as-target (0.2745ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:138:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:140:1
+✖ bundled helper remains standalone outside repository and installed cwd (0.2926ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:141:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }
+
+test at test\ui-resources.test.mjs:143:1
+✖ unsupported bare/computed imports are reported, not silently exported as complete (0.5972ms)
+  Error: EPERM: operation not permitted, realpath 'D:\codexproject\KDL_Intelligent_Observation_Clean\02_AI共创开发工具\co-creation-mcp\docs\verification\ui-design-20261012\temp'
+      at async realpath (node:internal/fs/promises:1241:10)
+      at async fixture (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:15:16)
+      at async TestContext.<anonymous> (file:///D:/codexproject/KDL_Intelligent_Observation_Clean/02_AI%E5%85%B1%E5%88%9B%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/co-creation-mcp/test/ui-resources.test.mjs:144:11)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    errno: -4048,
+    code: 'EPERM',
+    syscall: 'realpath',
+    path: 'D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\co-creation-mcp\\docs\\verification\\ui-design-20261012\\temp'
+  }

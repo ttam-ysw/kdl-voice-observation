@@ -1,0 +1,246 @@
+{
+  "schema": "kdl.preview.stream.review.v1",
+  "changes": {
+    "api": [
+      "backend/core/collection-consistent-backup.mts",
+      "backend/core/iflytek-realtime.mts",
+      "backend/core/interview-api.mts",
+      "backend/core/interview-speech.mts",
+      "backend/core/interview-store.mts",
+      "backend/core/interview-stream-gateway.mts",
+      "backend/core/interview-stream.mts",
+      "backend/m025-server.mjs",
+      "backend/nitro/load-classroom-nitro.mts",
+      "backend/types/collection-api.ts",
+      "backend/types/interview-speech.ts",
+      "backend/types/interview-stream.ts",
+      "backend/vendor/interview-ws.LICENSE.txt",
+      "backend/vendor/interview-ws.cjs",
+      "backend/vendor/interview-ws.json",
+      "contracts/interview-stream-contracts.ts",
+      "package-lock.json",
+      "package.json",
+      "scripts/build-backend-core.mjs",
+      "scripts/build-interview-websocket.mjs",
+      "tsconfig.backend-core.json",
+      "tsconfig.backend.json"
+    ],
+    "frontend": [
+      "contracts/interview-stream-contracts.ts",
+      "frontend-pilot/src/components/InterviewCapturePanel.vue",
+      "frontend-pilot/src/components/InterviewTranscript.vue",
+      "frontend-pilot/src/components/LocalInterview.vue",
+      "frontend-pilot/src/local-interview.ts",
+      "frontend-pilot/src/services/browser-consistent-backup.ts",
+      "frontend-pilot/src/services/browser-isolated-recovery.ts",
+      "frontend-pilot/src/services/interview-iflytek.ts",
+      "frontend-pilot/src/services/interview-pcm-worklet.ts",
+      "frontend-pilot/src/services/interview-pcm.ts",
+      "frontend-pilot/src/services/interview-recorder.ts",
+      "frontend-pilot/src/services/interview-repository.ts",
+      "frontend-pilot/src/services/interview-runtime.ts",
+      "frontend-pilot/src/services/interview-scroll.ts",
+      "frontend-pilot/src/services/interview-strategy.ts",
+      "frontend-pilot/src/services/interview-stream-audio.ts",
+      "frontend-pilot/src/services/interview-stream-capture.ts",
+      "frontend-pilot/src/services/interview-stream-client.ts",
+      "frontend-pilot/src/services/interview-stream-local.ts",
+      "frontend-pilot/src/services/interview-stream-repository.ts",
+      "frontend-pilot/src/services/interview-stream-worker.ts",
+      "frontend-pilot/src/services/interview-sync.ts",
+      "frontend-pilot/src/services/interview-transcription.ts",
+      "frontend-pilot/src/services/interview-types.ts",
+      "frontend-pilot/src/services/legacy-browser-storage.ts",
+      "frontend-pilot/src/services/local-interview-export.ts",
+      "frontend-pilot/src/services/online-observation-controller.ts",
+      "package-lock.json",
+      "package.json",
+      "scripts/nuxt-frontend.mjs",
+      "tsconfig.contracts-build.json"
+    ]
+  },
+  "addedSchema": [
+    [
+      "index",
+      "interview_stream_events_cursor",
+      "interview_stream_events",
+      "CREATE INDEX interview_stream_events_cursor ON interview_stream_events(interview_id,cursor)"
+    ],
+    [
+      "index",
+      "interview_stream_owners",
+      "interview_stream_epochs",
+      "CREATE INDEX interview_stream_owners ON interview_stream_epochs(interview_id,state)"
+    ],
+    [
+      "index",
+      "interview_stream_segment",
+      "interview_stream_blocks",
+      "CREATE INDEX interview_stream_segment ON interview_stream_blocks(interview_id,segment_id,sequence)"
+    ],
+    [
+      "index",
+      "interview_stream_submitted_epoch",
+      "interview_stream_submissions",
+      "CREATE INDEX interview_stream_submitted_epoch ON interview_stream_submissions(epoch_id,sequence)"
+    ],
+    [
+      "index",
+      "interview_stream_time",
+      "interview_stream_blocks",
+      "CREATE UNIQUE INDEX interview_stream_time ON interview_stream_blocks(interview_id,start_sample)"
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_attempts_1",
+      "interview_stream_attempts",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_blocks_1",
+      "interview_stream_blocks",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_epochs_1",
+      "interview_stream_epochs",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_events_1",
+      "interview_stream_events",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_provider_events_1",
+      "interview_stream_provider_events",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_receipts_1",
+      "interview_stream_receipts",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_retries_1",
+      "interview_stream_retries",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_seals_1",
+      "interview_stream_seals",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_sources_1",
+      "interview_stream_sources",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_speakers_1",
+      "interview_stream_speakers",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_submissions_1",
+      "interview_stream_submissions",
+      null
+    ],
+    [
+      "index",
+      "sqlite_autoindex_interview_stream_targets_1",
+      "interview_stream_targets",
+      null
+    ],
+    [
+      "table",
+      "interview_stream_attempts",
+      "interview_stream_attempts",
+      "CREATE TABLE interview_stream_attempts(epoch_id TEXT NOT NULL,interview_id TEXT NOT NULL,sequence INTEGER NOT NULL,state TEXT NOT NULL,PRIMARY KEY(epoch_id,sequence))"
+    ],
+    [
+      "table",
+      "interview_stream_blocks",
+      "interview_stream_blocks",
+      "CREATE TABLE interview_stream_blocks(interview_id TEXT NOT NULL,sequence INTEGER NOT NULL,segment_id TEXT NOT NULL,start_sample INTEGER NOT NULL,sample_count INTEGER NOT NULL,metadata TEXT NOT NULL,pcm BLOB NOT NULL,PRIMARY KEY(interview_id,sequence))"
+    ],
+    [
+      "table",
+      "interview_stream_epochs",
+      "interview_stream_epochs",
+      "CREATE TABLE interview_stream_epochs(id TEXT PRIMARY KEY,interview_id TEXT NOT NULL,state TEXT NOT NULL,data TEXT NOT NULL)"
+    ],
+    [
+      "table",
+      "interview_stream_events",
+      "interview_stream_events",
+      "CREATE TABLE interview_stream_events(cursor INTEGER PRIMARY KEY AUTOINCREMENT,interview_id TEXT NOT NULL,id TEXT NOT NULL,kind TEXT NOT NULL,data TEXT NOT NULL,UNIQUE(interview_id,id))"
+    ],
+    [
+      "table",
+      "interview_stream_provider_events",
+      "interview_stream_provider_events",
+      "CREATE TABLE interview_stream_provider_events(epoch_id TEXT NOT NULL,id TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(epoch_id,id))"
+    ],
+    [
+      "table",
+      "interview_stream_receipts",
+      "interview_stream_receipts",
+      "CREATE TABLE interview_stream_receipts(interview_id TEXT NOT NULL,sequence INTEGER NOT NULL,data TEXT NOT NULL,PRIMARY KEY(interview_id,sequence))"
+    ],
+    [
+      "table",
+      "interview_stream_retries",
+      "interview_stream_retries",
+      "CREATE TABLE interview_stream_retries(operation_id TEXT PRIMARY KEY,interview_id TEXT NOT NULL,data TEXT NOT NULL)"
+    ],
+    [
+      "table",
+      "interview_stream_seals",
+      "interview_stream_seals",
+      "CREATE TABLE interview_stream_seals(interview_id TEXT NOT NULL,segment_id TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(interview_id,segment_id))"
+    ],
+    [
+      "table",
+      "interview_stream_sources",
+      "interview_stream_sources",
+      "CREATE TABLE interview_stream_sources(interview_id TEXT NOT NULL,segment_id TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(interview_id,segment_id))"
+    ],
+    [
+      "table",
+      "interview_stream_speakers",
+      "interview_stream_speakers",
+      "CREATE TABLE interview_stream_speakers(interview_id TEXT NOT NULL,speaker TEXT NOT NULL,data TEXT NOT NULL,PRIMARY KEY(interview_id,speaker))"
+    ],
+    [
+      "table",
+      "interview_stream_submissions",
+      "interview_stream_submissions",
+      "CREATE TABLE interview_stream_submissions(interview_id TEXT NOT NULL,sequence INTEGER NOT NULL,epoch_id TEXT NOT NULL,state TEXT NOT NULL,PRIMARY KEY(interview_id,sequence))"
+    ],
+    [
+      "table",
+      "interview_stream_targets",
+      "interview_stream_targets",
+      "CREATE TABLE interview_stream_targets(interview_id TEXT PRIMARY KEY,data TEXT NOT NULL)"
+    ],
+    [
+      "table",
+      "sqlite_sequence",
+      "sqlite_sequence",
+      "CREATE TABLE sqlite_sequence(name,seq)"
+    ]
+  ],
+  "oldManifest": "973af9016216770be427f7d18a1738760229eec3576361263bf50b6f96b4624e",
+  "newManifest": "093354c19701dc54747c175615d7ffe64f2e564097ddb2541c39e80f8a25983d"
+}

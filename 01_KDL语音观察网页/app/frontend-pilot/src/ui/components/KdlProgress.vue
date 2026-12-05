@@ -1,0 +1,9 @@
+<script setup lang="ts">
+import { computed } from 'vue';
+import type { KdlTone } from '../types.ts';
+const props = withDefaults(defineProps<{ value?: number | null; max?: number; label: string; tone?: KdlTone }>(), { max: 100, tone: 'blue' });
+const known = computed(() => typeof props.value === 'number' && Number.isFinite(props.value) && Number.isFinite(props.max) && props.max > 0);
+const ratio = computed(() => known.value ? Math.max(0, Math.min(1, props.value! / props.max)) : undefined);
+</script>
+<template><div class="kdl-progress" data-kdl-ui="progress" :data-tone="tone"><span class="kdl-progress__label">{{ label }}</span><progress class="kdl-progress__track" :max="max" :value="known ? value! : undefined" :aria-label="label" :aria-valuetext="known ? undefined : '进度待核对'" /><span v-if="known" class="kdl-progress__value">{{ Math.round(ratio! * 100) }}%</span><slot /></div></template>
+<style scoped>.kdl-progress{display:flex;align-items:center;gap:8px;min-inline-size:0;color:var(--kdl-ui-muted);font:400 var(--kdl-ui-text-xs)/1.5 var(--kdl-ui-font);--progress-tone:var(--kdl-ui-blue)}.kdl-progress[data-tone=green]{--progress-tone:var(--kdl-ui-green)}.kdl-progress[data-tone=red]{--progress-tone:var(--kdl-ui-red)}.kdl-progress[data-tone=neutral]{--progress-tone:var(--kdl-ui-muted)}.kdl-progress__label{min-inline-size:0;overflow-wrap:anywhere}.kdl-progress__track{appearance:none;flex:1;min-inline-size:36px;block-size:6px;border:0;border-radius:999px;background:var(--kdl-ui-line);overflow:hidden}.kdl-progress__track::-webkit-progress-bar{background:var(--kdl-ui-line);border-radius:999px}.kdl-progress__track::-webkit-progress-value{background:var(--progress-tone);border-radius:999px}.kdl-progress__track::-moz-progress-bar{background:var(--progress-tone);border-radius:999px}.kdl-progress__track:indeterminate{opacity:.55}.kdl-progress__value{font-variant-numeric:tabular-nums;flex:none}</style>

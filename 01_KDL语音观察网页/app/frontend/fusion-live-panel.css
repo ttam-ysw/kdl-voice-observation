@@ -1,0 +1,31 @@
+.fusion-live-toggle { margin-left: auto; min-height: 42px; padding-inline: 12px; border: 1px solid #ced9ea; border-radius: 12px; background: #fff; color: #155eef; font-weight: 700; }
+.fusion-live-toggle[hidden] { display: none; }
+.fusion-live-panel[hidden] { display: none; }
+.fusion-live-panel { position: absolute; z-index: 30; inset: 66px 10px max(112px, env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; min-height: 0; overflow-y: auto; padding: 18px; border: 1px solid #d8e1ee; border-radius: 18px; background: #fff; box-shadow: 0 20px 50px #12203735; color: #142233; }
+.fusion-live-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.fusion-live-head h2 { margin: 0; font-size: 1.15rem; }
+.fusion-live-status { margin: 0; min-height: 22px; color: #526173; font-size: .86rem; }
+.fusion-live-setup { display: grid; gap: 12px; }
+.fusion-live-setup[hidden], .fusion-live-sharing[hidden], .fusion-live-field[hidden] { display: none; }
+.fusion-live-setup p { margin: 0; line-height: 1.55; }
+.fusion-live-setup select { min-height: 44px; padding-inline: 12px; border: 1px solid #bfcce0; border-radius: 10px; background: #fff; color: inherit; font: inherit; }
+.fusion-live-sharing { display: grid; gap: 9px; border: 1px solid #d9e2ef; border-radius: 12px; padding: 12px; }
+.fusion-live-field { display: grid; gap: 6px; font-size: .9rem; font-weight: 650; }
+.fusion-live-field input { min-width: 0; min-height: 44px; padding: 8px 10px; border: 1px solid #bfcce0; border-radius: 10px; color: inherit; font: inherit; }
+.fusion-live-sharing p { margin: 0; overflow-wrap: anywhere; }
+.fusion-live-consent { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.fusion-live-consent input { width: 20px; height: 20px; accent-color: #155eef; }
+.fusion-live-button { min-height: 42px; padding: 8px 12px; border: 1px solid #c7d3e4; border-radius: 10px; background: #fff; color: #155eef; font: inherit; font-weight: 650; cursor: pointer; }
+.fusion-live-button.is-primary { background: #155eef; border-color: #155eef; color: #fff; }
+.fusion-live-button:disabled { opacity: .5; cursor: wait; }
+.fusion-live-records { display: grid; gap: 12px; }
+.fusion-live-empty { margin: 0; padding: 18px; border: 1px dashed #c7d3e4; border-radius: 12px; color: #526173; line-height: 1.6; }
+.fusion-live-record { padding: 14px; border: 1px solid #d9e2ef; border-radius: 14px; background: #f8fbff; overflow-wrap: anywhere; }
+.fusion-live-record h3, .fusion-live-judgment h4 { margin: 0 0 8px; font-size: 1rem; }
+.fusion-live-record p { margin: 6px 0; line-height: 1.5; }
+.fusion-live-muted, .fusion-live-inline { color: #526173; font-size: .82rem; }
+.fusion-live-inline { margin: 8px 0 0; }
+.fusion-live-judgment { padding-top: 12px; margin-top: 12px; border-top: 1px solid #d9e2ef; }
+.fusion-live-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+@media (max-width: 719px) { .fusion-live-panel { inset: 60px 4px max(110px, env(safe-area-inset-bottom, 0px)); padding: 14px; border-radius: 15px; } .fusion-live-toggle { padding-inline: 9px; font-size: .8rem; } }
+@media (prefers-reduced-motion: no-preference) { .fusion-live-panel { animation: fusion-live-enter .18s ease-out; } @keyframes fusion-live-enter { from { transform: translateY(8px); } to { transform: translateY(0); } } }

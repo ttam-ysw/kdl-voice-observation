@@ -1,0 +1,21 @@
+{
+  "measuredAt": "2026-09-07T02:01:20.165Z",
+  "goalId": "M011",
+  "revision": 240,
+  "units": "JSON character count plus text character count; not tokenizer tokens or quota percent",
+  "before": {
+    "structuredChars": 7754,
+    "textChars": 6561,
+    "totalChars": 14315
+  },
+  "after": {
+    "structuredChars": 7754,
+    "textChars": 300,
+    "totalChars": 8054
+  },
+  "removedTextChars": 6261,
+  "totalReductionPercent": 43.7,
+  "structuredGoalPreserved": true,
+  "textDuplicatesGoal": false,
+  "productionWrites": false
+}

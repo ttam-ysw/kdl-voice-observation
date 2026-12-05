@@ -1,0 +1,68 @@
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { resolve } from 'node:path';
+const runtime = JSON.parse(await readFile(process.env.KDL_M027_LIVE_RUNTIME, 'utf8'));
+const overlay = process.env.KDL_M027_ASSET_OVERLAY === '1';
+const output = resolve('evidence/m027-mobile-live-20260929'); await mkdir(output, {recursive:true});
+const {chromium} = createRequire(import.meta.url)('C:/Users/30878/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const report={assetOverlay:overlay,scope:'Actual LAN gateway and analysis API; fresh browser storage; fictional text and synthetic microphone. Provider calls disabled for this suite.',checks:[],errors:[],external:[]};
+const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
+const context=await browser.newContext({viewport:{width:390,height:844},ignoreHTTPSErrors:true,serviceWorkers:'block'});
+const page=await context.newPage();page.setDefaultTimeout(18000);
+const check=(name,value)=>{report.checks.push({name,pass:!!value});assert.ok(value,name);};
+page.on('pageerror',e=>report.errors.push(e.message));
+await context.route('**/*',async route=>{if(new URL(route.request().url()).origin!==runtime.origin){report.external.push(new URL(route.request().url()).origin);await route.abort();}else { const url=new URL(route.request().url());if(overlay && /^\/(?:[^/]+\.(?:js|css|html)|(?:data|fusion|recording|transcription)\/)/.test(url.pathname) && !url.pathname.startsWith('/m025-connect')) { const filename=resolve('frontend',url.pathname.slice(1));try{const bytes=await readFile(filename);await route.fulfill({body:bytes,contentType:url.pathname.endsWith('.css')?'text/css':url.pathname.endsWith('.html')?'text/html':'text/javascript'});return;}catch{} }await route.continue();}});
+const action=n=>page.locator('[data-action="'+n+'"]'), by=n=>page.getByTestId(n);
+const settled=()=>page.waitForFunction(()=>document.querySelector('.m027-card-portal')?.dataset.entry==='settled');
+const gone=()=>page.waitForFunction(()=>!document.querySelector('dialog[open]'));
+const choose=async node=>{const point=await node.evaluate(n=>{const b=n.getBoundingClientRect();for(let y=b.top+12;y<b.bottom-12;y+=8)for(let x=b.left+8;x<b.right-8;x+=6)if(document.elementFromPoint(x,y)?.closest('.candidate-card')===n)return{x,y};throw Error('No exposed card hit area');});await page.mouse.click(point.x,point.y);};
+try{
+ await page.goto(runtime.pairedUrl);await by('workbench').waitFor();await settled();
+ check('Actual entry shows card baseline with no demo fixtures',await page.locator('.class-card').count()===0);
+ check('No sharing or level controls',! /共享课堂|授权观察员|水平一/.test(await page.locator('body').innerText()));
+ await action('create').click();await page.locator('#class-name').fill('虚构手机接入验证');await page.locator('[data-panel-ok]').click();await gone();await settled();
+ await action('objects').first().click();await page.locator('#candidate-names').fill('蓝01、蓝02、蓝03、蓝04、蓝05、红01、红02、红03、红04、绿01');await page.locator('[data-panel-ok]').click();await gone();await settled();
+ check('Ten candidates display five cards',await page.locator('.candidate-card:visible').count()===5);
+ const first=page.locator('.candidate-card').nth(0),second=page.locator('.candidate-card').nth(1);
+ await choose(first);await page.waitForTimeout(900);const pose=await first.evaluate(n=>({transform:getComputedStyle(n).transform,z:getComputedStyle(n).zIndex}));
+ await choose(second);await page.waitForTimeout(900);
+ check('Selecting second card preserves first card pose and stacking',JSON.stringify(pose)===JSON.stringify(await first.evaluate(n=>({transform:getComputedStyle(n).transform,z:getComputedStyle(n).zIndex}))));
+ await action('flip-candidates').click();await page.waitForFunction(()=>!document.querySelector('.deck').inert);
+ check('Second five on real 180 degree back',await page.locator('.candidate-card').first().getAttribute('data-subject')==='subject-5');
+ await page.locator('.candidate-card').last().click();await page.reload();await settled();
+ check('Selections persist across reload',await page.locator('.selection-label').textContent()==='已选择 3 位对象');
+ await page.screenshot({path:resolve(output,'workbench.png')});
+ await action('objects').first().click();await page.locator('#candidate-names').fill('绿02');await page.locator('[data-panel-ok]').click();
+ check('Eleventh candidate rejected', (await page.locator('.form-error').textContent()).includes('最多10'));
+ await page.locator('[data-remove="subject-1"]').click();check('Delete candidate preserves remaining roster',await page.locator('.object-items>span').count()===9);await page.locator('[data-panel-cancel]').click();
+ await action('go').click();await by('fusion-workspace').waitFor();
+ check('Original paint renderer on actual recorder',await page.locator('[data-paint-flow="true"]').count()===1);
+ await page.screenshot({path:resolve(output,'observation.png')});
+ await by('record-button').click();await page.waitForFunction(()=>document.querySelector('[data-testid="recorder"]').dataset.phase==='ready');
+ const box=await by('record-button').boundingBox();await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();await page.waitForFunction(()=>document.querySelector('[data-testid="recorder"]').dataset.phase==='recording');await page.waitForTimeout(1500);await page.mouse.up();
+ await page.locator('[data-testid^="manual-"]').first().click();await by('record-text-input').fill('蓝01在虚构比赛中连续回防，被突破后仍继续追赶。');await by('save-record-text').click();await gone();
+ await page.waitForFunction(()=>document.querySelector('.fusion-inline-analysis')?.textContent.includes('原文已同步'));
+ check('Original record syncs to real analysis service',await page.locator('.m021-card:visible').count()===1);
+ await page.locator('[data-testid^="details-"]').first().click();await page.waitForFunction(()=>document.querySelector('.fusion-bounded-review')?.dataset.morph==='open');
+ const bounds=await page.locator('.fusion-bounded-review').boundingBox();check('Record detail remains bounded',bounds.width<=358&&bounds.x>=16&&bounds.height<=680&&bounds.y>=40);
+ await page.screenshot({path:resolve(output,'record-detail.png')});
+ await page.locator('.fusion-source-tools summary').click();check('First transcript is preserved', (await page.locator('.fusion-source-tools').innerText()).includes('连续回防'));
+ await page.locator('#edit-record-text').fill('蓝01在虚构比赛中连续回防，被突破后仍向左侧追赶。');await by('save-edit').click();await gone();
+ await page.waitForFunction(()=>document.querySelector('.obs-records')?.textContent.includes('向左侧追赶'));
+ await page.locator('[data-testid^="details-"]').first().click();await page.locator('.fusion-source-tools summary').click();check('Revision keeps first transcript independent',(await page.locator('.fusion-source-tools').innerText()).includes('仍继续追赶'));
+ await by('revoke-record').click();await gone();await page.locator('.fusion-recovery summary').click();await page.locator('.fusion-recovery [data-testid^="restore-"]').click();
+ await page.waitForFunction(()=>document.querySelector('.m021-card:not([hidden])')?.textContent.includes('向左侧追赶'));
+ check('Revoke and restore keep actual source history',true);
+ await by('finish-observation').click();await by('confirm-finish').click();await gone();await settled();
+ check('Ended class returns to card workbench',(await page.locator('.class-card').innerText()).includes('已结束'));
+ await page.reload();await settled();check('Ended state persists',await action('continue').isHidden());
+ await page.locator('.review-deck .subject-card').first().click();await page.waitForFunction(()=>document.querySelector('#subject-panel').dataset.morph==='open');
+ check('Subject back panel remains bounded',(await page.locator('#subject-panel').boundingBox()).height<=680);
+ await action('close-subject').click();await gone();
+ for(const width of [320,430]){await page.setViewportSize({width,height:844});check('No overflow at '+width,await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
+ check('No browser exceptions',report.errors.length===0);check('No external page requests',report.external.length===0);
+ report.pass=true;
+}catch(error){report.failure=error.message;await page.screenshot({path:resolve(output,'failure.png')});process.exitCode=1;}
+finally{await writeFile(resolve(output,'browser-report.json'),JSON.stringify(report,null,2));await browser.close();console.log(JSON.stringify(report));}
+

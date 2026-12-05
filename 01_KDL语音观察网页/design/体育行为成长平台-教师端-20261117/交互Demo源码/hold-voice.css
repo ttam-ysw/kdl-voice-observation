@@ -1,0 +1,61 @@
+.kdl-hold-voice {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--kdl-ui-card-radius);
+  background: transparent;
+  color: white;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.kdl-hold-voice-surface {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: inherit;
+  background: var(--red, #c93430);
+  transition: transform 140ms ease-out, background-color 140ms ease-out;
+}
+
+.kdl-hold-voice[data-hold-state="holding"] .kdl-hold-voice-surface,
+.kdl-hold-voice[data-hold-state="cancel"] .kdl-hold-voice-surface {
+  transform: scale(.98);
+  transition-duration: 80ms;
+}
+
+.kdl-hold-voice[data-hold-state="holding"] .kdl-hold-voice-surface {
+  background: var(--red-dark);
+}
+
+.kdl-hold-voice[data-hold-state="cancel"] .kdl-hold-voice-surface {
+  background: var(--r);
+  color: var(--red-dark);
+}
+
+.kdl-hold-voice-copy { display: grid; min-width: 0; justify-items: start; line-height: 1.35; }
+.kdl-hold-voice-label { font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.kdl-hold-voice-hint { margin-top: 2px; font-size: 11px; font-weight: 500; }
+.kdl-hold-voice-mic { flex: none; }
+
+.kdl-hold-voice-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kdl-hold-voice-surface { transition: none; }
+  .kdl-hold-voice[data-hold-state] .kdl-hold-voice-surface { transform: none; }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kdl.example/schemas/fusion/v1/source-event.schema.json",
+  "description": "Committed source text only; canonical event hash and revision-chain relationships are also validated in code.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {
+      "const": "kdl.fusion.v1"
+    },
+    "event_id": {
+      "type": "string",
+      "pattern": "^fe-[a-f0-9]{64}$"
+    },
+    "class_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,159}$"
+    },
+    "local_session_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,159}$"
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,159}$"
+    },
+    "source_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "revision_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      }
+    },
+    "capture_order": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_kind": {
+      "enum": [
+        "asr",
+        "manual"
+      ]
+    },
+    "effective_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12000
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "original_text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "revoked": {
+      "type": "boolean"
+    },
+    "context_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "rule_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "data_class": {
+      "enum": [
+        "fictional",
+        "real"
+      ]
+    }
+  },
+  "required": [
+    "protocol",
+    "event_id",
+    "class_id",
+    "local_session_id",
+    "record_id",
+    "source_revision",
+    "revision_ids",
+    "capture_order",
+    "captured_at",
+    "source_kind",
+    "effective_text",
+    "text_sha256",
+    "original_text_sha256",
+    "revoked",
+    "context_version",
+    "rule_hash",
+    "data_class"
+  ]
+}

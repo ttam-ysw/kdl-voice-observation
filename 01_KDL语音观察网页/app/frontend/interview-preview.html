@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KDL · 访谈体验</title>
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./interview.css">
+<link rel="stylesheet" href="./interview-preview.css">
+<body>
+<main id="preview-shell">
+  <header class="preview-header"><strong>KDL</strong><span>访谈体验 · 仅本机保存</span></header>
+  <section class="preview-intro">
+    <p class="preview-kicker">记录一次交流，留下具体依据</p>
+    <h1>把访谈接回课堂。</h1>
+    <p>点击开始，再点击暂停或保存。可以回听原音，确认谁在说话，再把具体原话关联到学生和指标。</p>
+    <div class="preview-note">云服务未接通：本页不会自动转写、识别声音或生成分类。录音留在当前浏览器；示例文字与真实录音分开保存。</div>
+  </section>
+  <section class="preview-card">
+    <div class="preview-class"><div><small>虚构课堂 · 足球配合</small><h2>中场交流</h2></div><label>体验阶段<select id="preview-phase"><option value="P4">中场交流</option><option value="P0">其他阶段</option><option value="P6">课末访谈</option></select></label></div>
+    <div class="preview-students"><span><b>01</b>虚构小甲<small>本人负责</small></span><span><b>02</b>虚构小乙<small>同课学生</small></span></div>
+    <div id="preview-entry"></div>
+    <button id="preview-sample" class="interview-button">载入示例文字，体验发言人与引用</button>
+    <p id="preview-status" role="status"></p>
+  </section>
+  <section class="preview-help"><h2>可以这样试</h2><ol><li>打开访谈，点击开始，允许浏览器使用麦克风。</li><li>暂停后继续录音，再停止保存并回听。刷新页面后也可打开已保存访谈。</li><li>载入示例文字，试着确认发言人、选择证据对象、定位原话或导出资料。</li></ol><p>这里使用项目中同一套访谈组件。在线同课共享与云端效果不在本机体验中模拟。</p></section>
+</main>
+<script type="module" src="./interview-preview.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "kind": "PLANNING_DOCUMENT_CHECK_ONLY",
+  "date": "2026-09-21",
+  "checks": {
+    "eight_goals": true,
+    "eight_acceptance_rows": true,
+    "local_links_resolve": true,
+    "source_code_paths_exist": true,
+    "analysis_source_paths_exist": true,
+    "separate_evidence_protocol": true,
+    "delivery_scope_is_explicit": true,
+    "offline_and_version_recovery": true
+  },
+  "passed": 8,
+  "total": 8,
+  "missing_links": [],
+  "plan_sha256": "363d0ee0aff645bc7764d073e281d63ff7c1b27a219b9821f7712ff875e84878",
+  "new_model_calls": 0,
+  "runtime_tests_run": false,
+  "limitations": [
+    "仅检查计划结构、链接与源码路径；未验证模型、接口、浏览器、真机或部署。"
+  ]
+}

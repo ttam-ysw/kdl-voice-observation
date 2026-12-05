@@ -1,0 +1,6 @@
+{
+  "schema": "kdl.shanghai-preview.build.v1",
+  "compilerVersion": "6.0.3",
+  "sourceSha256": "86b66fb7a451093026aeea79efe31b6f9af9a9315742e0be5f0ef470ba70c330",
+  "runtimeSha256": "9514ebe31e0b6d655609d834bc0041ab185962eb9da71ff50bf8981f1db1af3b"
+}

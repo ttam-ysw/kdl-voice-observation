@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-record-detail.js",
+    "01_KDL语音观察网页/app/frontend/fusion-live-controller.js",
+    "01_KDL语音观察网页/app/fusion/result-view.mjs"
+  ],
+  "adjustments": [
+    "沿用手机卡牌v1浮层与方向组件，加入独立模型差异详情；保留教师确认记录和既有基准"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m027-number-fixes-20261003/browser-report.json",
+    "01_KDL语音观察网页/app/evidence/m027-result-diagnostics-20261003/browser-report.json"
+  ],
+  "goalId": "M027"
+}

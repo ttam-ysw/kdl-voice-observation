@@ -1,0 +1,71 @@
+{
+  "kind": "static-export-design-supplement",
+  "width": 1120,
+  "height": 1136,
+  "artifacts": [
+    {
+      "file": "M008-v3-导出界面.svg",
+      "sha256": "da7facca3af602815ec4359f258244f90765b8e9a7ca0fcd7621449cac3b6aa2"
+    },
+    {
+      "file": "M008-v3-导出界面.png",
+      "sha256": "c50fdbc17efb09b7039173b602a33a069d280e6355a5e5c3924c4e395b896fbe"
+    }
+  ],
+  "contrastChecks": [
+    {
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 15.94,
+      "pass": true
+    },
+    {
+      "fg": "textSecondary",
+      "bg": "surface",
+      "ratio": 6.46,
+      "pass": true
+    },
+    {
+      "fg": "textSecondary",
+      "bg": "canvas",
+      "ratio": 6.06,
+      "pass": true
+    },
+    {
+      "fg": "surface",
+      "bg": "primary",
+      "ratio": 5.94,
+      "pass": true
+    },
+    {
+      "fg": "primary",
+      "bg": "primarySoft",
+      "ratio": 5.22,
+      "pass": true
+    },
+    {
+      "fg": "success",
+      "bg": "successSoft",
+      "ratio": 5.92,
+      "pass": true
+    },
+    {
+      "fg": "disabledText",
+      "bg": "disabledBg",
+      "ratio": 5.29,
+      "pass": true
+    }
+  ],
+  "protectedFiles": {
+    "KDL-DESIGN-v2.md": "1a312659252fee75950bf9ae669e44c84d0f7582b395967ccfaa4dac596020d1",
+    "KDL-DESIGN-v3.md": "813eae254daeb81a599a8afe4666d6ccf772284a4e99a819917f418cceb48500",
+    "M008-界面设计方案-v2.md": "76e1935e387b1e595d1a3e20a991c30996353386eb8288b13c27fa8df60b233f",
+    "M008-界面设计方案-v3.md": "140486d6218d3f8bc5d6b743a19486aa918abf84962fcc37bc2d0a9005812256",
+    "M008-v3-主要界面.png": "cb11fb166bd0cbaafc752e26f6de9fbed1e08d92400c258cee3e8572d2714c19",
+    "M008-v3-录音按钮两状态.png": "1178b989207362bc9039d995e1a2e4e1eac971cda4f4b9a5c172ed81f5373e58",
+    "M008-v3-录音控件放大.png": "94c1a094f6543c60f7b648844906739b66cc8532b694e6a38073ad40dab13398",
+    "source/R004-KDL团队Logo-透明背景.png": "225e09df683ae42b6065b7171125ab48dce2f756c4b81a4956ef52efa4a7c095"
+  },
+  "productImplemented": false,
+  "workflowRegistration": "not-registered-pending-v3-unchanged"
+}

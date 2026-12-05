@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "NodeNext", "moduleResolution": "NodeNext",
+    "rootDir": "contracts", "outDir": "dist-shared-contracts",
+    "lib": ["ES2022", "DOM"], "types": [], "strict": true, "noEmitOnError": true,
+    "declaration": true, "verbatimModuleSyntax": true, "skipLibCheck": false
+  },
+  "files": ["contracts/collection-contracts.ts", "contracts/interview-stream-contracts.ts", "contracts/interview-speech-contracts.ts", "contracts/tgmd-contracts.ts", "contracts/tgmd-collaboration-contracts.ts", "contracts/teacher-account-contracts.ts"]
+}

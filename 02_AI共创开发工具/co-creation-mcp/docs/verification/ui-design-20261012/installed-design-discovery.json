@@ -1,0 +1,26 @@
+{
+  "projectRoot": "D:\\codexproject\\KDL_Intelligent_Observation_Clean",
+  "designFirst": "Before selecting resources, establish page responsibilities, operation ownership and state rules, then map the existing visual style. Read the design references; resource availability does not establish design quality or user acceptance.",
+  "continueWithProjectDesign": true,
+  "status": "READY",
+  "contextHash": "88d048f42f32b2cde162946582bdaaed10ba1f3328adb8cf2d4859975bbb199d",
+  "references": [
+    {
+      "role": "rules",
+      "ref": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "source": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\UI资源库\\页面设计规则.md",
+      "title": "KDL 页面设计规则",
+      "sha256": "888e752f836a4c8c5cff63a3c6df84cd3625574091495a998dc4ddcfcfa29c73",
+      "bytes": 4736
+    },
+    {
+      "role": "example",
+      "ref": "02_AI共创开发工具/UI资源库/页面案例-待改进.md",
+      "source": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\02_AI共创开发工具\\UI资源库\\页面案例-待改进.md",
+      "title": "页面案例：课堂详情仍待改进",
+      "sha256": "31ef58d37bc9e108a1743bb7a1c7b282617345cd7f8c58da7fd6bbe3734dac41",
+      "bytes": 2629
+    }
+  ],
+  "verificationMeaning": "Read-only document references and current hashes. Read their contents and acceptance status before applying them; this does not select a layout, approve an example, or change the UI baseline."
+}

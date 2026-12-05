@@ -1,0 +1,19 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-live-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-live.html",
+    "01_KDL语音观察网页/app/frontend/fusion-touch.js",
+    "01_KDL语音观察网页/app/frontend/fusion-touch.css"
+  ],
+  "adjustments": [
+    "复用手机卡牌v1真实接入组件，保持原录音颜料与GO动效。",
+    "翻牌从最上层开始且不改图层，空位补淡入淡出；随机三色保存并改用紧凑编号角标。",
+    "GO 点击内准备现有麦克风；补充固定手机布局、输入字号、页面手势和按钮焦点样式。"
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/app/evidence/m027-touch-cards-20260929/component-report.json",
+    "01_KDL语音观察网页/docs/fusion-plan/M027-手机触摸与卡牌修正.md"
+  ]
+}

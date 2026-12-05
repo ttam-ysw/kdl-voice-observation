@@ -1,0 +1,37 @@
+{
+  "name": "co-creation-mcp",
+  "version": "0.1.2+codex.20261012122136",
+  "description": "Project-local plans, sourced decisions, selected-file version recovery, batch evidence and optional human acceptance.",
+  "author": {
+    "name": "Local developer"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "co-creation",
+    "workflow",
+    "ui-acceptance",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AI共创计划与日志",
+    "shortDescription": "完整功能目标、项目计划、持续日志、自动检查与按需验收。",
+    "longDescription": "新目标按完整可用成果组织，设计、实现、测试和关联修改连续完成，不设固定阶段审批。计划指路、日志记账，技术交付与用户验收分开记录；验收页按需开启且不锁住修改。旧目标策略和历史不自动迁移。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Project plans and progress logs",
+      "Continuous outcome-sized delivery",
+      "Optional human acceptance",
+      "Sourced decision indexes",
+      "Selected-file version recovery"
+    ],
+    "defaultPrompt": [
+      "读取当前共创目标和阻塞项。",
+      "先设计页面层级、操作状态和既有风格映射，再复用资源并核对跨页面一致性。",
+      "检查当前Demo是否具备发起用户验收的条件。"
+    ],
+    "brandColor": "#315C4B"
+  }
+}

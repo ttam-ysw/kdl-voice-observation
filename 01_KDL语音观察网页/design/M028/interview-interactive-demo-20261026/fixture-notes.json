@@ -1,0 +1,10 @@
+{
+  "kind": "FICTIONAL_OFFLINE_DEMO_AUDIO",
+  "source": "Locally generated soft tones, not speech or a real recording",
+  "sampleRate": 16000,
+  "durationSeconds": 24,
+  "channels": 1,
+  "sha256": "771ccc83e3f9a0489c1a286b6ab391b98fe4fc6c26a733909fce4f9a79af757d",
+  "microphoneUsed": false,
+  "cloudServiceUsed": false
+}

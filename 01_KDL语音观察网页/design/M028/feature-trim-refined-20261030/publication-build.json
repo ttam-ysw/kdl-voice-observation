@@ -1,0 +1,33 @@
+{
+  "status": "STATIC_DEMO_PACKAGED_NOT_DEPLOYED",
+  "slug": "feature-trim-refined-20261030-b2f6",
+  "url": "https://preview.kdl-observe.cn/design/feature-trim-refined-20261030-b2f6/",
+  "archive": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\design\\M028\\feature-trim-refined-20261030\\feature-trim-refined-20261030-b2f6.tar.gz",
+  "archiveSha256": "ec09f315fdc6caa536dd018f4958c4aaa91ff795e58e34ed8524bf7a0333ddf0",
+  "publisherFile": "publish-demo.py",
+  "publisherSha256": "617447a0c8e3ca134ac85e1eb7a4375d235b3853a8b95b4a192448bf2218ce6c",
+  "files": {
+    "200.html": "917dd6cf258ae4549fa78925f774ae13934879a2735dd4e164b8f584cc5b3746",
+    "404.html": "2430ce7b8adaf5a7608da0cbfe203d2106fc791fe98344ca713c5a0d73655bb0",
+    "_nuxt/C3nj3eh5.js": "f016240fa5e575b70c9d354aea8c0ff7d33e84cb1403c468dfccef4f20e43c31",
+    "_nuxt/D6aMENkO.js": "185dddb86f0261fd12be1de31e2425d695738de974df9d90a1030465d864d0ee",
+    "_nuxt/DX1TRyjN.js": "f3726984e4fea0cc346d813efb48504da9458781d44b5af1dcbe6912ed27b9d3",
+    "_nuxt/entry.H18x4Yjb.css": "fa14037aa277973f237fa172163e29cfe8d52e7d711bf97a919cd4d6fd7b0ff8",
+    "_nuxt/error-404.C6_liQMl.css": "5290207a4c491f12789e6de855d492a6554047422e1a60ea9887f157acf46428",
+    "_nuxt/error-500.CDT5UP77.css": "62db20f2a93c6953c5e3c24aa1e0b0750c879c9f95749191200b4cc8a2a6f481",
+    "_nuxt/fTVbCegj.js": "663d0a727db3e78db33946ca42520207aa7f13ae5cd8fb947d1bf8d97b01a41d",
+    "_nuxt/h2ediIE0.js": "3966695e6dcbb6327d44ff5b0a13bfb9b9d76b2f11ffab82a0773a72b04ef914",
+    "_nuxt/inflate-worker-C61EUSLj.js": "2e2dace289dbeea441d21d42495b9da3f905504724d147fe18fc5b9cb3ab2bd2",
+    "index.html": "2430ce7b8adaf5a7608da0cbfe203d2106fc791fe98344ca713c5a0d73655bb0",
+    "kdl-logo.png": "225e09df683ae42b6065b7171125ab48dce2f756c4b81a4956ef52efa4a7c095",
+    "publication-manifest.json": "f6d4708a4c5254047183cac4f9d386b7bf2b2c543fa2f696b40cdd0412b6e151"
+  },
+  "bytes": 761163,
+  "inlineScriptHashes": [
+    "sha256-2uVH7DHQVwfypyqpbHw5WqaeWrM5F4vPDqcTQ/e5iz8=",
+    "sha256-9LCwV6NQ+1qGbMgVXn0qewaEgyTwfgOhBCGkyW1be8Y=",
+    "sha256-Bezq+wfPeEF5PInnhFIOSyMdzns+VIZxrfSWxRVetyk=",
+    "sha256-VZG88k7LB8M6Qj/2thDIdN3nr3GRSGu9IWXpqHVBi3w="
+  ],
+  "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'sha256-2uVH7DHQVwfypyqpbHw5WqaeWrM5F4vPDqcTQ/e5iz8=' 'sha256-9LCwV6NQ+1qGbMgVXn0qewaEgyTwfgOhBCGkyW1be8Y=' 'sha256-Bezq+wfPeEF5PInnhFIOSyMdzns+VIZxrfSWxRVetyk=' 'sha256-VZG88k7LB8M6Qj/2thDIdN3nr3GRSGu9IWXpqHVBi3w='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src https://preview.kdl-observe.cn/design/feature-trim-refined-20261030-b2f6/; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; worker-src 'none'"
+}

@@ -1,0 +1,53 @@
+{
+  "version": "0.1.2+codex.20261018144941",
+  "installedPath": "C:/Users/30878/.codex/plugins/cache/personal/co-creation-mcp/0.1.2+codex.20261018144941",
+  "oldCacheRetained": false,
+  "originalGuidanceBackedUp": true,
+  "files": [
+    {
+      "file": ".codex-plugin/plugin.json",
+      "sha256": "F3738E68458406D2348BFFDCD7EB8008C718380145C4655772C5F9083ECB2729",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "README.md",
+      "sha256": "C38C49AB63DB8A22FBFAB32187C78AFBF6D268423B2D3C61D7AFF75949DEE57B",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "skills/co-creation-workflow/SKILL.md",
+      "sha256": "B1C69661B91A597C670DE42CF6609749A085042668178EF3641A3C6CB87CB0BB",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "skills/co-creation-workflow/references/records.md",
+      "sha256": "4DDA80DF99F7F3C9F1C5E284D82631A247C7C97DEB1FF4968295011D817FC793",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "skills/co-creation-workflow/references/ui-design.md",
+      "sha256": "E6D70300A0C7CDE9869C150270F15FDB2D95FCA32D0E3FC2BE8C1B00DE940B8E",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "dist/server.mjs",
+      "sha256": "F392A31BED9E87AF17649EE69C72517B58B10ED552714E12D89FBABB329A5F95",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": ".mcp.json",
+      "sha256": "D4B60AD7E394C3CC122D5184C7022DDE971193BA116B74250CE5C19A657F51D9",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "package.json",
+      "sha256": "005140F10DF3AD74E96098A519AFB62F31EEC3133FA642F15BBFB09EBAE60639",
+      "sourceRegisteredInstalledMatch": true
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "2DC8F703462EA2FDEBD62952942BD85E46062F028B078304A2D5B3AA6D42F51A",
+      "sourceRegisteredInstalledMatch": true
+    }
+  ]
+}

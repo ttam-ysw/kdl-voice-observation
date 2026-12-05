@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>KDL · iPhone 录音测试</title><link rel="stylesheet" href="/setup.css"></head>
+<body><main>
+<p class="eyebrow">KDL · 局域网测试</p><h1>在 iPhone 上试录音</h1>
+<p>iPhone 请连接电脑所在路由器的 Wi-Fi，并用 Safari 打开此页。首次使用需要完成下面的证书设置。</p>
+<section><h2>1 · 下载测试证书</h2><p>此描述文件只包含本次 HTTPS 连接的证书，不安装应用、VPN 或设备管理。证书名称为 <strong>{{CERTIFICATE_NAME}}</strong>，有效至 {{EXPIRES}}。</p><a class="button" href="/kdl-lan-test.mobileconfig">下载测试证书</a></section>
+<section><h2>2 · 在 iPhone 上安装并信任</h2><ol><li>下载时选择“允许”，然后打开 iPhone“设置” → “已下载描述文件” → “安装”。</li><li>进入“设置” → “通用” → “关于本机” → “证书信任设置”。</li><li>打开 <strong>{{CERTIFICATE_NAME}}</strong> 的完全信任开关。</li></ol><p class="muted">安装和信任是两个步骤，均需你在 iPhone 上操作。可对照<a href="https://support.apple.com/zh-cn/102390" rel="noreferrer">苹果官方说明</a>。</p></section>
+<section><h2>3 · 打开网页，录一条测试内容</h2><a class="button" href="{{RECORDING_URL}}">进入真实录音页面</a><p>新建测试课堂，点击录音按钮准备麦克风并允许访问，再按住说一句虚构内容，松开保存。播放确认后，刷新和关闭重开 Safari，再检查回放。</p><p>录音保存在这台 iPhone 的 Safari 中，不上传到电脑；电脑里原有的课堂不会自动出现在手机上。</p></section>
+<details><summary>连接与证书信息</summary><p>录音地址：<a href="{{RECORDING_URL}}">{{RECORDING_URL}}</a></p><p>证书 SHA-256：<code>{{FINGERPRINT}}</code></p><p>测试结束后，可在“设置” → “通用” → “VPN与设备管理”中移除此测试描述文件。其签发私钥已在生成后释放，未保存到电脑或手机。</p></details>
+</main></body></html>

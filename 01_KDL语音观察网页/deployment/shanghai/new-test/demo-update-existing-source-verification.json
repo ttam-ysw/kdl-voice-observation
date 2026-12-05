@@ -1,0 +1,19 @@
+{
+  "schema": "kdl.preview-demo-update.verification.v1",
+  "passed": true,
+  "checks": 49,
+  "realProviderCalls": 0,
+  "originalAccountIdsPasswordsAndSessionsPreserved": true,
+  "oldClassAndAssessmentPreserved": true,
+  "userCreatedRosterPreserved": true,
+  "studentIdsPreserved": true,
+  "duplicateInvocationMadeNoBusinessChanges": true,
+  "lostReceiptReconciledUsingOriginalOperation": true,
+  "unknownReceiptNotResubmitted": true,
+  "oldProductionOriginRejected": true,
+  "existingSeedImport": true,
+  "existingTgmdRosterIdsAndDemographicsPreserved": true,
+  "originalImportVersionPreserved": true,
+  "scoredPersonalAndCollaborationSnapshotsPreserved": true,
+  "userEditedTgmdSourceRejectedBeforeJournalOrWrites": true
+}

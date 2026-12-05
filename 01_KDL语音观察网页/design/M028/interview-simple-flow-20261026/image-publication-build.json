@@ -1,0 +1,22 @@
+{
+  "archive": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\design\\M028\\interview-simple-flow-20261026\\interview-images-20261026.tar.gz",
+  "sha256": "46612799ef0555ccc2aa0dad62e1e661dec8d0d630b9f6ec9c34d53cf544cb2d",
+  "publicPrefix": "https://preview.kdl-observe.cn/design/interview-20261026-6f7c92a1/",
+  "files": [
+    "index.html",
+    "01-main-flow.png",
+    "02-materials-flow.png",
+    "03-exception-states.png",
+    "screen-01-recording.png",
+    "screen-02-paused.png",
+    "screen-03-edit.png",
+    "screen-04-list.png",
+    "screen-05-ended.png",
+    "screen-06-archive.png",
+    "screen-07-offline.png",
+    "screen-08-recovery.png",
+    "screen-09-admin.png",
+    "screen-10-transcript.png",
+    "screen-11-leave.png"
+  ]
+}

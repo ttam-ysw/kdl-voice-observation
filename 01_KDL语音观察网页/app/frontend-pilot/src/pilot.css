@@ -1,0 +1,74 @@
+/* Mobile task structure; existing cards, recording UI and motion stay authoritative. */
+#app{--online-ink:#18232d;--online-muted:#52606d;--online-line:#dce1e5;--online-green:#248641;--online-blue:#155eef;--online-red:#c93430;background:#f7f8f6}
+.pilot-shell{height:100%;max-width:430px;width:100%;margin:auto;overflow:hidden;display:flex;flex-direction:column}
+.pilot-heading{margin:6px var(--kdl-ui-page-inset);flex:none}
+.pilot-content{display:flex;flex:1;min-height:0;flex-direction:column;gap:12px;padding:8px var(--kdl-ui-page-inset) 12px;overflow:hidden}
+.pilot-scroll{display:flex;flex:1;min-height:0;flex-direction:column;gap:10px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scroll-padding:8px}
+.pilot-scroll>*{flex:none}.pilot-scroll .online-card{box-shadow:none}
+.pilot-error{margin:0 var(--kdl-ui-page-inset);max-height:72px;overflow:auto;flex:none}
+.pilot-content>.online-management-tools{flex:none}
+.pilot-legacy-link{flex:none;text-align:center;color:#c93430;font-size:12px;min-height:32px;padding:8px;text-decoration:none}
+.pilot-task-stage{display:flex;flex:1;min-height:0;position:relative;overflow:hidden}
+.pilot-task-stage>section,.pilot-task-stage>.pilot-handoff-host{flex:1;min-height:0;width:100%}
+.pilot-observe{display:flex;flex-direction:column;overflow:hidden}
+.pilot-deck-host{min-height:0;width:100%;height:100%;display:flex;flex-direction:column;flex:1}
+.pilot-deck-host>.online-student-deck{flex:1;min-height:0}
+.pilot-handoff-host{display:flex;flex-direction:column}
+.pilot-handoff-host>.online-handoff-stage{flex:1;min-height:0}
+.pilot-observe .online-observe-footer{position:relative;flex:none}
+.pilot-observe .online-go{margin-left:auto;margin-right:auto}
+.pilot-observe .online-observe-auxiliary{align-items:center;text-align:center;justify-content:center}
+.pilot-materials,.pilot-manage{display:flex;flex:1;min-height:0;flex-direction:column;gap:8px;overflow:hidden}
+.pilot-materials .online-record-filters{flex:none}
+.pilot-materials .online-field{font-size:11px}
+.pilot-materials .online-field select{height:44px;min-height:44px;padding:5px;font-size:12px}
+.pilot-recorder-host{display:flex;flex:1;min-height:0;height:100%;width:100%}
+.pilot-overlays{display:contents}
+dialog.pilot-dialog{display:flex;flex-direction:column;overflow:hidden;height:min(680px,calc(100dvh - 32px));max-height:calc(100dvh - 32px)}
+dialog.pilot-dialog:not([open]){display:none}
+.pilot-dialog>.online-dialog-heading{flex:none;min-height:44px}
+.pilot-form{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.pilot-form>.pilot-form-content{flex:1;min-height:0;overflow:hidden}
+.pilot-dialog .online-actions{position:static;flex:none;margin:0;padding:6px 0;display:flex;gap:8px}
+.pilot-dialog .online-actions .online-button{flex:1}
+.pilot-dialog .online-error{flex:none;max-height:72px;overflow:auto}
+.pilot-checks{display:flex;flex:1;min-height:0;flex-direction:column;max-height:none;overflow:hidden}
+.pilot-checks>.online-check-items{flex:1;min-height:0;overflow-y:auto}
+.pilot-confirm{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.5;min-height:44px}
+.pilot-confirm input{width:20px;height:20px;accent-color:#155eef;flex:none}
+.pilot-form .online-roster-editor{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.pilot-form .online-roster-row{flex:none}
+.pilot-form .online-roster-context,.pilot-form .online-caption,.pilot-form-content>button{flex:none}
+.pilot-shell button:not([data-kdl-ui]):focus,dialog.pilot-dialog button:focus,dialog.pilot-dialog input:focus,dialog.pilot-dialog select:focus{outline:none;box-shadow:none}
+@media(max-height:600px){dialog.pilot-dialog{height:calc(100dvh - 16px);max-height:calc(100dvh - 16px);padding:12px}.pilot-content{gap:6px;padding-top:4px}.pilot-form{gap:6px}}
+@media(prefers-reduced-motion:reduce){.pilot-shell *{animation:none!important;transition:none!important}}
+.pilot-create-local{flex:none;align-self:flex-start;color:#c93430;background:#fff0ed;border-color:#e2aaa7}
+.pilot-class-tile[data-source=local]{border-left:4px solid #c93430}.pilot-class-tile[data-source=local] .online-management-source{color:#c93430}.pilot-class-tile[data-source=local] .online-management-source svg{fill:none;stroke:currentColor;stroke-width:1.8}
+.pilot-local-workspace,.pilot-local-host{width:100%;height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden}.pilot-local-loading{padding:14px}.pilot-local-host{flex:1;height:auto}.pilot-local-host>.m027-card-portal{height:100%;min-height:0}.pilot-local-host .class-list-toggle{font-size:12px}.pilot-local-brand{flex:none}.pilot-local-brand>.online-back{color:#155eef;font-size:28px;padding:0;width:44px;min-width:44px}
+.pilot-reader-body{display:flex;flex:1;min-height:0;flex-direction:column;gap:10px;overflow:hidden;width:100%;height:100%}.pilot-reader-content{display:flex;flex:1;min-height:0;flex-direction:column;gap:8px;overflow:hidden}
+.pilot-reader .online-card-detail-back>.pilot-reader-body{flex:1;min-height:0}.pilot-reader .pilot-detail-card{display:flex;flex-direction:column;flex:1;min-height:0;gap:8px;overflow:hidden;margin:0!important}
+.pilot-detail-card>h3,.pilot-detail-card>.online-caption,.pilot-detail-card>.online-task-tabs,.pilot-detail-card>.online-actions{flex:none;margin:0}
+.pilot-text p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;margin:0;font-size:14px}.pilot-text h4{font-size:13px;margin:4px 0}.pilot-text article{display:flex;flex-direction:column;gap:7px}.pilot-text small{color:#52606d;font-size:11px}
+.pilot-detail-editor{display:flex;flex:1;min-height:0;flex-direction:column}.pilot-detail-editor textarea{flex:1;min-height:80px;resize:none;width:100%}
+.pilot-detail-card audio{width:100%;height:40px;flex:none}.pilot-detail-card .online-actions{display:flex;gap:6px}.pilot-detail-card .online-actions>.online-button{flex:1;padding:6px;font-size:12px}
+.pilot-detail-card>.online-error,.pilot-detail-card>[role=status]{flex:none;max-height:72px;overflow:auto;font-size:12px}
+.pilot-interview-detail,.pilot-interview-tools-host{display:flex;flex:1;min-height:0;flex-direction:column;gap:6px;overflow:hidden}.pilot-interview-tools-host>.online-evidence{display:flex;flex-direction:column;flex:1;min-height:0}
+.pilot-reader .online-message-toggle{flex:none}.pilot-local-detail{background:#f7f8f6}.pilot-reader .online-material-header .online-caption{max-width:230px}
+.pilot-class-tile[data-source=local]{background:#fff0ed;border-color:#e7c0bd}.pilot-class-tile[data-source=local] h2{color:#c93430}.pilot-class-tile[data-source=local] .online-management-class-action .online-button{background:#c93430;border-color:#c93430;color:#fff}
+.pilot-destinations{display:flex;gap:6px;margin:2px 8px 8px;flex:none}.pilot-destinations>.online-button{flex:1;min-width:0;font-size:12px;min-height:40px;background:#e6f0f6;color:#155eef;border:0;border-radius:12px}.pilot-destinations>.online-button[aria-current=page]{background:#edf6ef;color:#248641;box-shadow:0 3px 0 #248641}
+.pilot-workbench-actions{display:flex;gap:8px;flex:none}.pilot-workbench-actions>.online-button{flex:1;font-size:13px}.pilot-workbench-actions>.online-button:first-child{color:#c93430;background:#fff0ed;border-color:#edb8b4}.pilot-workbench-actions>.online-button:last-child{color:#155eef;background:#e6f0f6;border-color:#c9dced}
+.online-management-classes>.pilot-workbench-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;gap:12px;min-height:134px;width:100%;padding:20px;background:#edf6ef;border:1px solid #248641;border-radius:20px;color:#248641;font:inherit;cursor:pointer;box-shadow:none}
+.online-management-classes>.pilot-workbench-card h2{font-size:20px;color:inherit;line-height:1.4;margin:0;overflow-wrap:anywhere}.online-management-classes>.pilot-workbench-card>p{font-size:12px;margin:0;color:inherit}.online-management-classes>.pilot-workbench-card[data-source=local]{background:#c93430;border-color:#c93430;color:#fff}.online-management-classes>.pilot-workbench-card .online-management-source{color:inherit;font-size:11px}.pilot-workbench-card .online-management-source svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
+.pilot-workbench-footer{display:flex;flex:none;align-items:center;justify-content:center;gap:18px}.pilot-workbench-footer>.online-button{font-size:11px;min-height:32px;padding:5px 0;border:0;background:transparent;color:#52606d}.pilot-workbench-footer .pilot-legacy-link{font-size:11px}
+.pilot-candidate-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 10px;border:1px solid #dce1e5;border-radius:12px;background:#fff;font-size:14px}.pilot-candidate-row>.online-button{width:44px;min-height:44px;padding:0;color:#c93430}
+.pilot-dialog .online-dialog-heading>.online-back:not([data-kdl-ui]){width:44px;min-width:44px;padding:0;font-size:28px;color:#155eef;background:transparent;border:0}.pilot-dialog .online-dialog-heading>h2{flex:1}
+/* SVG messages use a centered box, independent of text baselines and clipping. */
+.online-message-toggle{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;line-height:1;width:44px;min-width:44px;height:44px;min-height:44px;padding:0!important;overflow:visible!important;isolation:isolate}
+.online-message-toggle svg{display:block;flex:0 0 24px;width:24px;height:24px;overflow:visible}
+.online-message-toggle .online-message-count{box-sizing:border-box;right:1px;top:1px;z-index:1;pointer-events:none}
+.online-brand,.pilot-local-brand{box-sizing:border-box;min-height:52px;align-items:center;flex:none}
+.online-brand>strong,.pilot-local-brand>strong,.online-material-header>div{min-width:0}
+.online-material-header>div{flex:1}
+.online-material-header>.online-message-toggle{align-self:center}
+.online-entry-status{min-height:20px;font-size:12px;line-height:1.5;color:#52606d;text-align:center;margin:0}
+.pilot-local-panel-content{display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}.pilot-local-panel .m021-dialog-body{display:flex;flex-direction:column;overflow:hidden}.pilot-local-panel .pilot-local-panel-back:not([data-kdl-ui]){width:44px;min-width:44px;padding:0;font-size:28px;line-height:1;color:#155eef;flex:none}.pilot-local-panel .fusion-dialog-head>h2{flex:1;min-width:0}.pilot-local-panel .fusion-settings-actions{overflow:auto;min-height:0}dialog.pilot-local-panel button:focus,dialog.pilot-local-panel select:focus,dialog.pilot-local-panel textarea:focus{outline:none;box-shadow:none}

@@ -1,0 +1,363 @@
+{
+  "version": "M027-手机卡牌-v1",
+  "buildSha256": "a87881a48c56292aa8cd7122880061f5dd2cd680e2f251c2d8f41ae71b16cb38",
+  "checks": [
+    {
+      "name": "冻结与导出字节: index.html",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: prototype.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: prototype.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: prototype.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: slider-preview.html",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: slider-preview.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: slider-preview.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: slider-preview.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: original-recorder.html",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: original-recorder.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: original-recorder.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: original-recorder.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/history-popover-motion.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/history-popover-motion.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-dialog.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-dialog.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/interaction-tokens.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/interaction-tokens.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/assets/kdl-logo-hd.png",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/tokens.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/styles.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/observation.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/interaction.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m011.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/fixed-layout.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m012.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m014.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m015.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m019.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-workspace.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-workspace.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-mock.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-mock.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/components.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/components.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/compact-dialog.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/compact-dialog.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m018.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/brand-asset.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/brand-asset.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-recorder.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-recorder.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-edit-reveal.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-edit-reveal.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-paint-card.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-paint-card.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-record-exit.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-record-exit.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m017.css",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-paint.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-paint.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-capture-rules.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-capture-rules.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m021-pigment-mesh.js",
+      "pass": true
+    },
+    {
+      "name": "UI无业务服务: _source/m021-pigment-mesh.js",
+      "pass": true
+    },
+    {
+      "name": "冻结与导出字节: _source/m016.css",
+      "pass": true
+    },
+    {
+      "name": "M025原35文件保持",
+      "pass": true
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-preview",
+      "pass": true,
+      "detail": 39
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-foundation",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-workbench",
+      "pass": true,
+      "detail": 39
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-fan-motion",
+      "pass": true,
+      "detail": 39
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-review-motion",
+      "pass": true,
+      "detail": 39
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-slider",
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "检索依赖闭包: kdl-m027-mobile-v1-recorder",
+      "pass": true,
+      "detail": 33
+    },
+    {
+      "name": "导出包浏览器: verify-preview.mjs",
+      "pass": true,
+      "detail": 23
+    },
+    {
+      "name": "导出包浏览器: verify-card-selection.mjs",
+      "pass": true,
+      "detail": 14
+    },
+    {
+      "name": "导出包浏览器: verify-flip-popover.mjs",
+      "pass": true,
+      "detail": 35
+    },
+    {
+      "name": "导出包浏览器: verify-card-motion-r2.mjs",
+      "pass": true,
+      "detail": 39
+    },
+    {
+      "name": "导出包浏览器: verify-local-updates-r3.mjs",
+      "pass": true,
+      "detail": 38
+    },
+    {
+      "name": "资源库默认展示新基准",
+      "pass": true
+    },
+    {
+      "name": "动态索引可打开滑块",
+      "pass": true
+    },
+    {
+      "name": "旧M025资源仍可访问",
+      "pass": true
+    },
+    {
+      "name": "资源库无脚本错误及外部请求",
+      "pass": true
+    }
+  ],
+  "browserSuites": [
+    {
+      "script": "verify-preview.mjs",
+      "evidence": "browser/verification.json",
+      "checks": 23,
+      "passed": 23,
+      "errors": [],
+      "external": []
+    },
+    {
+      "script": "verify-card-selection.mjs",
+      "evidence": "browser/card-selection-verification.json",
+      "checks": 14,
+      "passed": 14,
+      "errors": [],
+      "external": []
+    },
+    {
+      "script": "verify-flip-popover.mjs",
+      "evidence": "browser/flip-popover-verification.json",
+      "checks": 35,
+      "passed": 35,
+      "errors": [],
+      "external": []
+    },
+    {
+      "script": "verify-card-motion-r2.mjs",
+      "evidence": "browser/card-motion-r2-verification.json",
+      "checks": 39,
+      "passed": 39,
+      "errors": [],
+      "external": []
+    },
+    {
+      "script": "verify-local-updates-r3.mjs",
+      "evidence": "browser/local-updates-r3-verification.json",
+      "checks": 38,
+      "passed": 38,
+      "errors": [],
+      "external": []
+    }
+  ],
+  "browserErrors": [],
+  "externalRequests": [],
+  "limits": [
+    "本机Chrome，320/390模拟尺寸，虚构预览；不代表真机、正式业务或产品目标验收。"
+  ],
+  "browserChecks": 149,
+  "passed": true
+}

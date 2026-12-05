@@ -1,0 +1,167 @@
+{
+  "schema": "co-creation-ui-export/v1",
+  "library": "intelligent-observation-m027-mobile-v1",
+  "version": "a87881a48c56292aa8cd7122880061f5dd2cd680e2f251c2d8f41ae71b16cb38",
+  "indexHash": "0c9f00c133317ec2838212b09194a3e6bb6138534f68fd6103f5d68711379e5b",
+  "resourceIds": [
+    "kdl-m027-mobile-v1-preview"
+  ],
+  "files": [
+    {
+      "name": "index.html",
+      "sha256": "4ed783e0085ec2aef2bf8c4a999cc647bfeb9752f4facbd79e27bc725e484de6"
+    },
+    {
+      "name": "prototype.css",
+      "sha256": "2a83d4581c796c24619b456240f9563027c7d2a2dc96f19cf8f1e28a69584c94"
+    },
+    {
+      "name": "prototype.js",
+      "sha256": "e89c3a4a44491e76496444c6c47be67050b617fa6561e03bb6cc8bd19ce30d60"
+    },
+    {
+      "name": "slider-preview.html",
+      "sha256": "3622daadb0fcb68f0572b8814d37b218e370cc3a5c073158cbcbdc65eb95762a"
+    },
+    {
+      "name": "slider-preview.css",
+      "sha256": "e013e8db033c341df012dcb25a582544b8a7d14152b596056ea3a29b9550a865"
+    },
+    {
+      "name": "slider-preview.js",
+      "sha256": "2b7096d957f0ff14cabb7fecc7da3bbb6f8811c38ff061384bd91968cb843303"
+    },
+    {
+      "name": "original-recorder.html",
+      "sha256": "fa0559fbe7cef67eaa3c9d83f47f031e0c71f3c4618111df1f1cb03f3613e4ac"
+    },
+    {
+      "name": "original-recorder.css",
+      "sha256": "d7560cb572f0db1eb3b9ef8d8dfd557f55a5cb6c8659948e05ea4b859e3067c7"
+    },
+    {
+      "name": "original-recorder.js",
+      "sha256": "11bed9dafa491d54d9d5ee4a701891cc5ded384bc5e43705526afe3a8815f120"
+    },
+    {
+      "name": "_source/history-popover-motion.js",
+      "sha256": "2567f7e0752ed1f41412c31b7fcb7ee3c0939ef35f64ae806d93e39fe87ac431"
+    },
+    {
+      "name": "_source/m021-dialog.js",
+      "sha256": "d93d7e798deb68ac76785c5b21e3c8a48b8b7db268b576e2f9c93486de03232b"
+    },
+    {
+      "name": "_source/interaction-tokens.js",
+      "sha256": "f04fab9f54a0c2ad827a1184ef82f1078a0967b4edc3189bace4a92f888cefdf"
+    },
+    {
+      "name": "_source/assets/kdl-logo-hd.png",
+      "sha256": "f57fc31fcf679b99a9b37c910464397ae98568a9d5a87c01551455721943adad"
+    },
+    {
+      "name": "_source/tokens.css",
+      "sha256": "a6827007e9a46ee14be0f01d585bdc2807bcc969f8619a545b4b96435dee69c7"
+    },
+    {
+      "name": "_source/styles.css",
+      "sha256": "398055edc102923e27bf14c42b3cffa2ace1d4b2fe39f7c8d1b99aacd3bf6f4b"
+    },
+    {
+      "name": "_source/observation.css",
+      "sha256": "4c651b35f0dffcd716bf99a99d25cf2d7b3d50ae1bd335ce4de5337bcb4cd030"
+    },
+    {
+      "name": "_source/interaction.css",
+      "sha256": "cb3dff45dabd3239094ccc7e1c38fd0b2a9e3a111b43943ef33760473a7b614f"
+    },
+    {
+      "name": "_source/m011.css",
+      "sha256": "3c3da85a0764b9ba3d66080010464e1b882744d25d5756120a7cd11de1c89a36"
+    },
+    {
+      "name": "_source/fixed-layout.css",
+      "sha256": "1e6982d40c59676c9d08a402f8f5dd22a8d448ec9f6e27db502b35a7fd04bdb6"
+    },
+    {
+      "name": "_source/m012.css",
+      "sha256": "9211aa49bdc4fe58a9699d848aae6f6e4fdb46a9b9a209f25b54512a94c2fa06"
+    },
+    {
+      "name": "_source/m014.css",
+      "sha256": "a83164c0cc33219c23fbf7655bb040f387c47a74757cdb8e38040c4a5417733c"
+    },
+    {
+      "name": "_source/m015.css",
+      "sha256": "a93a29ab0b6b1bc0e14c5f8619949a58e1f12ed5011fa1c2a43f9d4e5d2f3d32"
+    },
+    {
+      "name": "_source/m019.css",
+      "sha256": "acab4032d619ffae52ab0b0d5b2781772897c211b9f622007aa78dce61737e9c"
+    },
+    {
+      "name": "_source/m021.css",
+      "sha256": "c4cceb2fa92729d135ce793e8e5f3837a27aeab388b173c86d91d5e9cde3525e"
+    },
+    {
+      "name": "_source/m021-workspace.js",
+      "sha256": "813a4b74e48befb3dd417d295391d1fa938aeef2ec9578a7ea1b8ded3dd7e06b"
+    },
+    {
+      "name": "_source/m021-mock.js",
+      "sha256": "a55d51ec2e2128e4949a9f485e8c61068352e2349b53ac0380609135add9211d"
+    },
+    {
+      "name": "_source/components.js",
+      "sha256": "d276e4b61ebcdac1542ef83e628ed830fc1e5ffab6a5a4110180c8697646d95c"
+    },
+    {
+      "name": "_source/compact-dialog.js",
+      "sha256": "2c8e89b74a8b9e00fefc40eee1ddfbd76cae415025f9cb83ebe6de331e34d3a4"
+    },
+    {
+      "name": "_source/m018.css",
+      "sha256": "5d621cc482750410e806aec2cacc3d1188a668ac2ec00f9426b35b387bb856e9"
+    },
+    {
+      "name": "_source/brand-asset.js",
+      "sha256": "fc631111ab702d105f31d7c72c8f0a3cfc7695f82edb1c09d487c38cde29100b"
+    },
+    {
+      "name": "_source/m021-recorder.js",
+      "sha256": "d38ee7ee8776fac6f4a73ddf009cd0bfc9109efbe08f943a8bb99e8eaf9c61e4"
+    },
+    {
+      "name": "_source/m021-edit-reveal.js",
+      "sha256": "3bc94b139358330d95273f2bb0b98f1b96fe6c8ced07e08a81ad33dc66479ce9"
+    },
+    {
+      "name": "_source/m021-paint-card.js",
+      "sha256": "7ebfd3e99eb4a8993e87d7d9ca432b2a7c65534edf302588a8824a935823ce26"
+    },
+    {
+      "name": "_source/m021-record-exit.js",
+      "sha256": "491b3fc0689af9920742cd48bc6a846e83c3aedc5ca519c6619cea11798560b0"
+    },
+    {
+      "name": "_source/m017.css",
+      "sha256": "6379d0cea4d6c658407bb5a28e2f6db63b4626c28f4b2aafd7e377f4c3e5239c"
+    },
+    {
+      "name": "_source/m021-paint.js",
+      "sha256": "3772bcbd733836c49139f4076bbbe1fa4f79682d3725e0c3f905b821a7dc472a"
+    },
+    {
+      "name": "_source/m021-capture-rules.js",
+      "sha256": "76579f3d1859ce42009f47b49f2f49673eadf8f9a393144fc5742d3251ec19d3"
+    },
+    {
+      "name": "_source/m021-pigment-mesh.js",
+      "sha256": "51da96409cbbffc3dda1e58afd5ab5d3272b29d17a6e702ba380a93fd6874408"
+    },
+    {
+      "name": "_source/m016.css",
+      "sha256": "4582e4b418879b6d208c941fe129d29c4198d85beb63d6ba5d9cee5ac8e6266c"
+    }
+  ]
+}

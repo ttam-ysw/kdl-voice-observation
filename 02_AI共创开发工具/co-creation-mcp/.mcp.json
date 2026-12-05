@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "co-creation-workflow": {
+      "command": "node",
+      "args": ["dist/server.mjs", "--multi-project"],
+      "cwd": "."
+    }
+  }
+}

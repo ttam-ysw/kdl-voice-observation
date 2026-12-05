@@ -1,0 +1,10 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import ts from '../../../app/node_modules/typescript/lib/typescript.js';
+const source = await readFile(new URL('./update-demo-directory.mts', import.meta.url), 'utf8');
+const result = ts.transpileModule(source, { fileName: 'update-demo-directory.mts', compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.NodeNext, verbatimModuleSyntax: true, newLine: ts.NewLineKind.LineFeed } });
+if (result.diagnostics?.length) throw Error('DEMO_TRANSPILE_FAILED');
+await writeFile(new URL('./update-demo-directory.mjs', import.meta.url), result.outputText);
+const hash = value => createHash('sha256').update(value).digest('hex');
+await writeFile(new URL('./demo-update-build.json', import.meta.url), JSON.stringify({ schema: 'kdl.preview-demo-update.build.v1', compilerVersion: ts.version, sourceSha256: hash(source), runtimeSha256: hash(result.outputText) }, null, 2) + '\n');
+console.log('DEMO_UPDATE_NODE_ONLY_RUNTIME_EMITTED');

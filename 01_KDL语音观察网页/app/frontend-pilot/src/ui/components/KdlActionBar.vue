@@ -1,0 +1,5 @@
+<script setup lang="ts">
+withDefaults(defineProps<{ label?: string; layout?: 'flow' | 'two-column'; align?: 'stretch' | 'start' | 'end'; wrap?: boolean }>(), { layout: 'flow', align: 'stretch', wrap: true });
+</script>
+<template><footer class="kdl-action-bar" data-kdl-ui="actions" :aria-label="label" :data-layout="layout" :data-align="align" :data-wrap="wrap"><slot /></footer></template>
+<style scoped>.kdl-action-bar{box-sizing:border-box;flex:none;align-items:center;gap:8px;min-inline-size:0;padding:8px 0 max(0px,env(safe-area-inset-bottom));background:var(--kdl-ui-canvas)}.kdl-action-bar[data-layout=flow]{display:flex}.kdl-action-bar[data-layout=flow][data-wrap=true]{flex-wrap:wrap}.kdl-action-bar[data-layout=flow][data-align=stretch] :deep(>button){flex:1 1 110px}.kdl-action-bar[data-layout=two-column]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.kdl-action-bar[data-align=end]{justify-content:flex-end}.kdl-action-bar[data-align=start]{justify-content:flex-start}</style>

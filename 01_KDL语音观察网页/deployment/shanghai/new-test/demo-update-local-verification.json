@@ -1,0 +1,15 @@
+{
+  "schema": "kdl.preview-demo-update.verification.v1",
+  "passed": true,
+  "checks": 39,
+  "realProviderCalls": 0,
+  "originalAccountIdsPasswordsAndSessionsPreserved": true,
+  "oldClassAndAssessmentPreserved": true,
+  "userCreatedRosterPreserved": true,
+  "studentIdsPreserved": true,
+  "duplicateInvocationMadeNoBusinessChanges": true,
+  "lostReceiptReconciledUsingOriginalOperation": true,
+  "unknownReceiptNotResubmitted": true,
+  "oldProductionOriginRejected": true,
+  "existingSeedImport": false
+}

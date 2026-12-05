@@ -1,0 +1,25 @@
+{
+  "name": "co-creation-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Project-local plans, verified Git version logs, selected-file recovery and optional acceptance for Codex.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-plugin.mjs",
+    "pretest": "npm run build",
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "check": "node --check src/server.mjs",
+    "traceability": "node scripts/traceability.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

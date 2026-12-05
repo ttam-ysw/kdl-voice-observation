@@ -1,0 +1,75 @@
+{
+  "goalId": "M013",
+  "version": 1,
+  "status": "COMPLETED_THREE_FORMATS_PASSED",
+  "batchHash": "59a34465f7e2a56465ffe58e2e417ec21614a85550850da421ba322692b36ee6",
+  "provider": "aliyun",
+  "region": "cn-beijing",
+  "model": "qwen-audio-3.0-asr-flash",
+  "authorization": {
+    "approved": true,
+    "userMessage": "我同意。",
+    "date": "2026-09-09",
+    "batchHash": "59a34465f7e2a56465ffe58e2e417ec21614a85550850da421ba322692b36ee6",
+    "maximumRequests": 3,
+    "maximumSeconds": 20,
+    "maximumCny": 0.01,
+    "projectBudgetCny": 20,
+    "region": "cn-beijing",
+    "automaticRetry": false,
+    "automaticFormatFallback": false
+  },
+  "maximumRequests": 3,
+  "maximumTotalAudioSeconds": 20,
+  "maximumCostCny": 0.01,
+  "projectBudgetCny": 20,
+  "automaticRetry": false,
+  "automaticFormatFallback": false,
+  "pricing": {
+    "checked": "2026-09-09",
+    "cnyPerSecond": 0.00022,
+    "estimatedAt20SecondsCny": 0.0044,
+    "source": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-0-asr-flash"
+  },
+  "samples": [
+    {
+      "id": "format-01",
+      "caseId": "M007-C05",
+      "text": "黄三第一次没有接到球。",
+      "originalSha256": "41bf765a4a2d8fcb79c37d0a05f4c7fda41ef34f425f6e8c6f61c589677dfdc5",
+      "sourceSha256": "41bf765a4a2d8fcb79c37d0a05f4c7fda41ef34f425f6e8c6f61c589677dfdc5",
+      "mimeType": "audio/mp4",
+      "byteLength": 97005,
+      "measuredDurationMs": 5737.3125,
+      "preparation": "Original M4A unchanged"
+    },
+    {
+      "id": "format-02",
+      "caseId": "M007-C11",
+      "text": "不是黄三失误，是蓝三没有接稳。",
+      "originalSha256": "d1e1fd5883f12a83ba7eafd295d3358a5b2af82ff8d4667385506ff33812b80a",
+      "sourceSha256": "afe79694572404017d92deb63895dedbe09f836a94b5da0b907af9f0eac74ccd",
+      "mimeType": "audio/webm;codecs=opus",
+      "byteLength": 38153,
+      "measuredDurationMs": 5905.5,
+      "preparation": "Local Opus test derivative; original unchanged"
+    },
+    {
+      "id": "format-03",
+      "caseId": "M007-C13",
+      "text": "黄三没有传球，不对，是蓝三没有传球。",
+      "originalSha256": "3f2b11c8c3a1a09713764d763de2d6f77cb6b5cb043badb0cbd9adde4753d02a",
+      "sourceSha256": "109d99159cfd451663caf1d0d027e3229066ee67c240a00ed734f95401db7e11",
+      "mimeType": "audio/ogg;codecs=opus",
+      "byteLength": 35919,
+      "measuredDurationMs": 5822.6875,
+      "preparation": "Local Opus test derivative; original unchanged"
+    }
+  ],
+  "limitations": [
+    "Authorized batch completed successfully, three requests consumed; no retries or new requests authorized.",
+    "WebM and Ogg use local derivatives of the approved test recordings, not browser-generated device samples.",
+    "Provider-side billing and global account balance are not controlled by this test runner."
+  ],
+  "realResultsRef": "../../app/evidence/m013-r1/live-formats-reviewed.json"
+}

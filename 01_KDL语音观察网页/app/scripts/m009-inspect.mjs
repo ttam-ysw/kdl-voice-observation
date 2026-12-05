@@ -1,0 +1,18 @@
+import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
+import { appRoot } from './files.mjs';
+const require=createRequire(import.meta.url);
+const {chromium}=require('C:/Users/30878/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1100}});
+page.on('pageerror',e=>console.log('ERROR',e.message));
+await page.goto('http://127.0.0.1:4176');await page.waitForTimeout(2300);
+await page.screenshot({path:resolve(appRoot,'evidence/m009/home-initial.png')});
+await page.getByTestId('observer-input').fill('演示教师');await page.getByTestId('target-input').fill('蓝3');
+await page.waitForTimeout(220);await page.screenshot({path:resolve(appRoot,'evidence/m009/activation.png')});
+await page.getByTestId('start-button').click();await page.waitForTimeout(700);await page.screenshot({path:resolve(appRoot,'evidence/m009/flight.png')});
+await page.waitForTimeout(700);await page.screenshot({path:resolve(appRoot,'evidence/m009/observation-empty.png')});
+await page.getByTestId('demo-scenario-filled').click();await page.waitForTimeout(450);await page.screenshot({path:resolve(appRoot,'evidence/m009/observation-filled.png')});
+await page.getByTestId('end-observation').click();await page.waitForTimeout(900);await page.screenshot({path:resolve(appRoot,'evidence/m009/export-initial.png')});
+console.log(await page.getByTestId('page-viewport').getAttribute('data-page'));
+await browser.close();

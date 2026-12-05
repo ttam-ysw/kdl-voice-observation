@@ -1,0 +1,4 @@
+[Service]
+WorkingDirectory=D:\codexproject\KDL_Intelligent_Observation_Clean\01_KDLÓïÒô¹Û²ìÍøÒ³\deployment\shanghai\new-test\.test-state\kdl-preview-updater-check-6b3ciipn\opt\releases\preview-old
+ExecStart=/usr/bin/flock --no-fork /state/lock node D:\codexproject\KDL_Intelligent_Observation_Clean\01_KDLÓïÒô¹Û²ìÍøÒ³\deployment\shanghai\new-test\.test-state\kdl-preview-updater-check-6b3ciipn\opt\releases\preview-old/launcher/start-preview.mjs --config=/etc/kdl-preview/config.json
+MemoryMax=512M

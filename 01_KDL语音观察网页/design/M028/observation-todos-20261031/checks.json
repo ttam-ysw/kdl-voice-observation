@@ -1,0 +1,74 @@
+{
+  "passed": [
+    "layout 320",
+    "layout 390",
+    "layout 430",
+    "layout 1024",
+    "two initial tasks",
+    "viewing and cancelling does not complete",
+    "unknown identity stays pending",
+    "wrong student and wrong activity stay pending",
+    "matched record completes automatically",
+    "saved identity automatically ticks",
+    "empty area reclaimed",
+    "classroom block stays in place and records follow after collapse",
+    "interview conversation shown",
+    "return to draft retains turns",
+    "interview saved in list",
+    "classroom state after returning",
+    "reopened identity returns as pending",
+    "revised evidence reopens task",
+    "keyboard capture opens sheet",
+    "reduced motion completes normally",
+    "no page errors or external requests"
+  ],
+  "sizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "footerVisible": true,
+      "beforeTodo": 12,
+      "afterTodo": 14,
+      "aligned": true,
+      "scrollArea": 199,
+      "buttonVisible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "footerVisible": true,
+      "beforeTodo": 12,
+      "afterTodo": 14,
+      "aligned": true,
+      "scrollArea": 472,
+      "buttonVisible": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "footerVisible": true,
+      "beforeTodo": 12,
+      "afterTodo": 14,
+      "aligned": true,
+      "scrollArea": 560,
+      "buttonVisible": true
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "footerVisible": true,
+      "beforeTodo": 12,
+      "afterTodo": 14,
+      "aligned": true,
+      "scrollArea": 370,
+      "buttonVisible": true
+    }
+  ],
+  "failures": [],
+  "network": [],
+  "fixture": "local file, fictional data"
+}

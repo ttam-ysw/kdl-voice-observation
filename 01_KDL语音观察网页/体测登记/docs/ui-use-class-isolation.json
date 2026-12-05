@@ -1,0 +1,23 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/app.js",
+    "public/domain.js",
+    "public/index.html",
+    "public/sw.js"
+  ],
+  "adjustments": [
+    "保留原绑定库卡片与颜料录音组件，卡片进度和成绩内容按所属课堂计算。",
+    "按用户要求课堂独立；原固定屏幕、项目左右滑动和未登记红色保持，无额外语音确认按钮。"
+  ],
+  "verificationRefs": [
+    "evidence/class-isolation/verification.json",
+    "evidence/class-isolation/export-verification.json",
+    "evidence/class-isolation/class-a.png",
+    "evidence/class-isolation/class-b.png",
+    "evidence/cards-attendance/verification.json",
+    "evidence/horizontal-projects/verification.json",
+    "evidence/live-v16/verification.json",
+    "evidence/deployment-v16.json"
+  ]
+}

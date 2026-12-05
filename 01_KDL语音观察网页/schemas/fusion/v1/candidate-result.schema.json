@@ -1,0 +1,264 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kdl.example/schemas/fusion/v1/candidate-result.schema.json",
+  "description": "First U031 adapter response; no teacher decisions or classroom coverage inferred.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "protocol": {
+      "const": "kdl.fusion.v1"
+    },
+    "event_id": {
+      "type": "string",
+      "pattern": "^fe-[a-f0-9]{64}$"
+    },
+    "class_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,159}$"
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,159}$"
+    },
+    "source_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "context_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "rule_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "indicator_id": {
+      "const": "U031"
+    },
+    "subject_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "offset_unit": {
+          "const": "unicode_code_points"
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12000
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "offset_unit",
+        "quote"
+      ]
+    },
+    "association_status": {
+      "enum": [
+        "candidate",
+        null
+      ]
+    },
+    "analysis_state": {
+      "enum": [
+        "needs_attribution",
+        "no_related",
+        "needs_review"
+      ]
+    },
+    "evaluation_use": {
+      "enum": [
+        "usable",
+        "context_only",
+        "unresolved"
+      ]
+    },
+    "evidence_status": {
+      "enum": [
+        "determinable",
+        "insufficient",
+        "not_recorded",
+        "not_applicable"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "support",
+        "reverse",
+        "neutral",
+        "not_evaluable"
+      ]
+    },
+    "external_factors": {
+      "enum": [
+        "limits_attribution",
+        "present_without_established_limit",
+        "not_recorded",
+        "uncertain"
+      ]
+    },
+    "answers": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "q1": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "q1_probability": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "q2": {
+          "enum": [
+            "determinable",
+            "insufficient",
+            "not_recorded",
+            "not_applicable"
+          ]
+        },
+        "q3": {
+          "enum": [
+            "support",
+            "reverse",
+            "neutral",
+            "not_evaluable"
+          ]
+        },
+        "q4": {
+          "enum": [
+            "limits_attribution",
+            "present_without_established_limit",
+            "not_recorded",
+            "uncertain"
+          ]
+        }
+      },
+      "required": [
+        "q1",
+        "q1_probability",
+        "q2",
+        "q3",
+        "q4"
+      ]
+    },
+    "review_flags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+      }
+    },
+    "review": {
+      "type": "null"
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "provider": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "requested_model": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "actual_model": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "prompt_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "usage": {
+          "type": "object"
+        },
+        "supported_indicators": {
+          "const": [
+            "U031"
+          ]
+        },
+        "scope_validated": {
+          "const": false
+        },
+        "raw_response": {
+          "type": "object"
+        },
+        "calibration_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "provider",
+        "requested_model",
+        "actual_model",
+        "prompt_hash",
+        "usage",
+        "supported_indicators",
+        "scope_validated",
+        "raw_response",
+        "calibration_ref"
+      ]
+    }
+  },
+  "required": [
+    "protocol",
+    "event_id",
+    "class_id",
+    "record_id",
+    "source_revision",
+    "text_sha256",
+    "context_version",
+    "rule_hash",
+    "indicator_id",
+    "subject_id",
+    "source_ref",
+    "association_status",
+    "analysis_state",
+    "evaluation_use",
+    "evidence_status",
+    "direction",
+    "external_factors",
+    "answers",
+    "review_flags",
+    "review",
+    "metadata"
+  ]
+}

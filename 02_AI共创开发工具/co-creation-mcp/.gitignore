@@ -1,0 +1,3 @@
+# The distributable is intentional; plugin installs must be self-contained.
+!dist/
+!dist/server.mjs

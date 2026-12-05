@@ -1,0 +1,76 @@
+{
+  "protocolVersion": "M006-1",
+  "sessionId": "20260903-102000-A7F3",
+  "exportSetId": "20260903-102000-A7F3-export-001",
+  "ledgerSnapshotId": "20260903-102000-A7F3-ledger-snapshot-001",
+  "ledgerFiles": {
+    "账本.txt": {
+      "algorithm": "sha256",
+      "value": "d8f145ab90925e00ab956f615d3a6073e9bd4490a83663f3e50e6e1c49291023"
+    },
+    "账本.json": {
+      "algorithm": "sha256",
+      "value": "b4b97623e243b24c6373c9a3088c63ba86f6e38df2c1aa23fea84fed6764922e"
+    }
+  },
+  "packageComplete": true,
+  "items": [
+    {
+      "recordId": "20260903-102000-A7F3-record-001",
+      "audioId": "20260903-102000-A7F3-audio-001",
+      "expectedFileName": "20260903-102000-A7F3-record-001.webm",
+      "inclusion": "included",
+      "byteLength": 62,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "0bcd4e247de5e1c9be0d7b0df3ffebeb1744942a419deb91ee0808e9d87dad72"
+      },
+      "revoked": false
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-002",
+      "audioId": "20260903-102000-A7F3-audio-002",
+      "expectedFileName": "20260903-102000-A7F3-record-002.webm",
+      "inclusion": "included",
+      "byteLength": 62,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "54374e2585bd420da6f21d58b62591c62b21c508321faf418fc1ea4645c282d7"
+      },
+      "revoked": false
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-003",
+      "audioId": "20260903-102000-A7F3-audio-003",
+      "expectedFileName": "20260903-102000-A7F3-record-003.m4a",
+      "inclusion": "included",
+      "byteLength": 62,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "29aef6c4d032a433ef9f551024bb2d1b85075c8e3b61763635aa593fd3742cec"
+      },
+      "revoked": false
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-004",
+      "audioId": null,
+      "expectedFileName": null,
+      "inclusion": "missing_by_confirmed_exception",
+      "byteLength": null,
+      "checksum": null,
+      "revoked": false
+    },
+    {
+      "recordId": "20260903-102000-A7F3-record-005",
+      "audioId": "20260903-102000-A7F3-audio-005",
+      "expectedFileName": "20260903-102000-A7F3-record-005.webm",
+      "inclusion": "included",
+      "byteLength": 62,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "327eac5623ede088aca9dca509a2b385bb4ff397787e750d34b547052635e00e"
+      },
+      "revoked": false
+    }
+  ]
+}

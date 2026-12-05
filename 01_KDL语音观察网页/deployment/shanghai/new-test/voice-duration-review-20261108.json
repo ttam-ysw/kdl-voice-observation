@@ -1,0 +1,81 @@
+{
+  "oldManifest": "c6e0a95f11a055dee5c83dbff4fb9799a2ee28a52a19f0788168c4ee176e9b28",
+  "newManifest": "83e243ad7c6c37d4bc3ffd59accdfa47aa612d16e2e65c08923dab71c235f38a",
+  "changes": {
+    "api": {
+      "inputs": [
+        "backend/core/interview-quality.mts",
+        "backend/core/interview-speech.mts",
+        "backend/core/interview-store.mts"
+      ],
+      "files": [
+        "backend/core-build-manifest.json",
+        "backend/core/interview-quality.d.mts",
+        "backend/core/interview-quality.mjs",
+        "backend/core/interview-quality.mts",
+        "backend/core/interview-speech.mjs",
+        "backend/core/interview-speech.mts",
+        "backend/core/interview-store.mjs",
+        "backend/core/interview-store.mts",
+        "dist-classroom-nitro/build-manifest.json",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/nitro.json",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/release-manifest.json",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/server/chunks/_/nitro.mjs",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/server/chunks/_/nitro.mjs.map",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/server/index.mjs",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/server/index.mjs.map",
+        "dist-classroom-nitro/releases/20261108111544427-1c70915b-a8e8-461f-8d3b-59e9d461dae4/server/package.json",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/nitro.json",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/release-manifest.json",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/server/chunks/_/nitro.mjs",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/server/chunks/_/nitro.mjs.map",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/server/index.mjs",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/server/index.mjs.map",
+        "dist-classroom-nitro/releases/20261108154334986-6ddf7b4c-592e-49c4-aaa0-20708b82e7f9/server/package.json"
+      ]
+    },
+    "worker": {
+      "inputs": [
+        "backend/core/interview-quality.mts",
+        "backend/core/interview-speech.mts",
+        "backend/core/interview-store.mts"
+      ],
+      "files": [
+        "backend/core-build-manifest.json",
+        "backend/core/interview-quality.d.mts",
+        "backend/core/interview-quality.mjs",
+        "backend/core/interview-quality.mts",
+        "backend/core/interview-speech.mjs",
+        "backend/core/interview-speech.mts",
+        "backend/core/interview-store.mjs",
+        "backend/core/interview-store.mts"
+      ]
+    },
+    "frontend": {
+      "inputs": [
+        "frontend-pilot/src/components/InterviewVoiceprints.vue"
+      ],
+      "files": [
+        "app/_nuxt/7D1STCUi.js",
+        "app/_nuxt/BWUdYWua.js",
+        "app/_nuxt/BZMyPQQS.js",
+        "app/_nuxt/C6s0VbOh.js",
+        "app/_nuxt/DlmZt2E1.js",
+        "app/_nuxt/entry.CASsVUxp.css",
+        "app/_nuxt/entry.qkKS0ALO.css",
+        "app/_nuxt/oLp5jCeo.js",
+        "app/accounts/index.html",
+        "app/index.html",
+        "app/management/index.html",
+        "app/recovery/index.html",
+        "app/rosters/index.html",
+        "app/tgmd/index.html"
+      ]
+    },
+    "legacy": {
+      "inputs": [],
+      "files": []
+    }
+  },
+  "rehearsalSha256": "5776170089642e46e02ba727610f05702a29575e5c74b28f847bbd5316b98074"
+}

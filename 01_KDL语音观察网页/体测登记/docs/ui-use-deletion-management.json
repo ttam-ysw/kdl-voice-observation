@@ -1,0 +1,25 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/app.js",
+    "public/deletion-ui.js",
+    "public/index.html",
+    "public/fixed-screen.css",
+    "public/domain.js",
+    "public/sw.js"
+  ],
+  "adjustments": [
+    "沿用绑定手机卡片库的色彩、品牌和现有浮层，新增管理按钮、分类内部滚动列表与回收站。",
+    "保留原录音与颜料资源，删除确认使用已有原生确认方式，固定页面/项目横滑不变。"
+  ],
+  "verificationRefs": [
+    "evidence/deletion-management/verification.json",
+    "evidence/deletion-management/backup-verification.json",
+    "evidence/deletion-management/recycle-bin.png",
+    "evidence/deletion-management/delete-students.png",
+    "evidence/cards-attendance/verification.json",
+    "evidence/horizontal-projects/verification.json",
+    "evidence/live-v17/verification.json",
+    "evidence/deployment-v17.json"
+  ]
+}

@@ -1,0 +1,10 @@
+import {createServer} from 'node:http';
+import {readFile,stat} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {resolve,extname,sep} from 'node:path';
+const root=fileURLToPath(new URL('.',import.meta.url));
+const sourceRoot=fileURLToPath(new URL('../../../app/frontend/',import.meta.url));
+const port=Number(process.env.KDL_FIGMA_PREVIEW_PORT||4231);
+const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png'};
+const server=createServer(async(req,res)=>{try{const url=new URL(req.url,'http://127.0.0.1');let path=decodeURIComponent(url.pathname);if(path==='/')path='/index.html';const base=path.startsWith('/_source/')?sourceRoot:root;if(base===sourceRoot)path=path.slice('/_source'.length);const target=resolve(base,'.'+path);if(!target.startsWith(base.endsWith(sep)?base:base+sep)||!Object.keys(types).includes(extname(target)))throw Error('Not found');if(!(await stat(target)).isFile())throw Error('Not found');res.writeHead(200,{'Content-Type':types[extname(target)],'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(await readFile(target));}catch{res.writeHead(404,{'Content-Type':'text/plain'});res.end('Not found');}});
+server.listen(port,'127.0.0.1',()=>console.log(`KDL design preview http://127.0.0.1:${port}`));

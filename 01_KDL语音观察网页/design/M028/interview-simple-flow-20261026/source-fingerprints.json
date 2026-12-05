@@ -1,0 +1,46 @@
+[
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewAudio.vue",
+    "sha256": "4BD2D50A4C219D9EFF6B99CB3EBD95F83135CC5FB62414F4EBFF4FC4E85AAF53"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewCapturePanel.vue",
+    "sha256": "572E922916DD02FC3C23C61FDA2C881536A515287F82CC01C18406AECDEDB8F4"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewCapturePortal.vue",
+    "sha256": "DCC2C319E5ABD276B0138622C93698A699B2DDA456947B827DF57E206528B9F6"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewDetail.vue",
+    "sha256": "CC111328B48D125031D0C87CF706996AB8BFE6867BE1E77BBCBEB9932DDC74E7"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewIdentity.vue",
+    "sha256": "3DF41B4B74A109B768FB6E9D2BC0B5E8FAF0E9882C5048F2C44E3372032C8C56"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewSource.vue",
+    "sha256": "4F27B3B775C93CA94BFB9A02CA21CA1B966783A3000DBB0D689400B1CBFDE11A"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewTools.vue",
+    "sha256": "A766C67F03BDA97E42DCCFA5B77405983017590D345C60DDBD25F4CD1DBD4CCB"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewTranscript.vue",
+    "sha256": "333394EC261CF570C9236CACBA4B03E93A79053FD8453FD82E86F3EAF24D7A85"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewVoiceprints.vue",
+    "sha256": "B0014DAE35A32DA90A2809CE9390F6D7C6768913A159A3D64EA867F4E600F4E9"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\InterviewWorkspace.vue",
+    "sha256": "FC454470851D2A0DA8640613A9D1BE3F8EB4B5F34FA37C3A7FAA7ECB85B77196"
+  },
+  {
+    "path": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\app\\frontend-pilot\\src\\components\\LocalInterview.vue",
+    "sha256": "CE9CA47436B7A1188075420AA2329DA63D67525F8E6285DB064F72A44EFA318C"
+  }
+]

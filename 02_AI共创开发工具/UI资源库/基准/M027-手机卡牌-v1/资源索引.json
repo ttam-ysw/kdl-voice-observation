@@ -1,0 +1,207 @@
+{
+  "schema": "co-creation-ui-index/v1",
+  "title": "智能观察 · 手机卡牌 UI v1",
+  "buildSha256": "a87881a48c56292aa8cd7122880061f5dd2cd680e2f251c2d8f41ae71b16cb38",
+  "styles": [],
+  "brandFiles": [
+    "_source/assets/kdl-logo-hd.png",
+    "_source/brand-asset.js"
+  ],
+  "entry": "index.html",
+  "notes": "入口HTML分别保留样式加载顺序；ui.css为空是为了防止跨页面CSS全局混用。",
+  "resources": [
+    {
+      "id": "kdl-m027-mobile-v1-preview",
+      "category": "static",
+      "title": "手机卡牌 UI v1 · 当前基准",
+      "summary": "完整可点击手机界面：创建、跨课切换、选牌、观察、回看、复核；虚构内存适配器，需独立接入真实业务。",
+      "tags": [
+        "当前基准",
+        "手机",
+        "工作台",
+        "卡牌",
+        "完整预览"
+      ],
+      "files": [
+        "index.html",
+        "prototype.css",
+        "prototype.js",
+        "slider-preview.html",
+        "slider-preview.css",
+        "slider-preview.js",
+        "original-recorder.html",
+        "original-recorder.css",
+        "original-recorder.js",
+        "_source/history-popover-motion.js",
+        "_source/m021-dialog.js",
+        "_source/interaction-tokens.js",
+        "_source/assets/kdl-logo-hd.png",
+        "_source/tokens.css",
+        "_source/styles.css",
+        "_source/observation.css",
+        "_source/interaction.css",
+        "_source/m011.css",
+        "_source/fixed-layout.css",
+        "_source/m012.css",
+        "_source/m014.css",
+        "_source/m015.css",
+        "_source/m019.css",
+        "_source/m021.css",
+        "_source/m021-workspace.js",
+        "_source/m021-mock.js",
+        "_source/components.js",
+        "_source/compact-dialog.js",
+        "_source/m018.css",
+        "_source/brand-asset.js",
+        "_source/m021-recorder.js",
+        "_source/m021-edit-reveal.js",
+        "_source/m021-paint-card.js",
+        "_source/m021-record-exit.js",
+        "_source/m017.css",
+        "_source/m021-paint.js",
+        "_source/m021-capture-rules.js",
+        "_source/m021-pigment-mesh.js",
+        "_source/m016.css"
+      ],
+      "dependencies": [],
+      "brand": "KDL"
+    },
+    {
+      "id": "kdl-m027-mobile-v1-foundation",
+      "category": "static",
+      "title": "手机三色外观与布局",
+      "summary": "原KDL品牌与绿蓝红卡片、固定扇形叠放、留白浮层及手机布局。",
+      "tags": [
+        "配色",
+        "布局",
+        "Logo",
+        "卡片",
+        "静态UI"
+      ],
+      "files": [
+        "prototype.css",
+        "_source/assets/kdl-logo-hd.png"
+      ],
+      "dependencies": [],
+      "brand": "KDL"
+    },
+    {
+      "id": "kdl-m027-mobile-v1-workbench",
+      "category": "static",
+      "title": "课堂工作台与候选管理",
+      "summary": "新建只播放候选牌，切课只更新变化内容；上限10人、每组5人、删除保留历史。原稿为页面级脚本，需配套DOM。",
+      "tags": [
+        "课堂",
+        "候选",
+        "删除",
+        "选择",
+        "工作台"
+      ],
+      "files": [
+        "index.html",
+        "prototype.js",
+        "prototype.css"
+      ],
+      "dependencies": [
+        "kdl-m027-mobile-v1-preview"
+      ],
+      "brand": "KDL"
+    },
+    {
+      "id": "kdl-m027-mobile-v1-fan-motion",
+      "category": "motion",
+      "title": "扇形发牌与逐张180度翻牌",
+      "summary": "竖直从右发牌560ms/70ms；逐张抽起翻面600ms/85ms；固定卡位和层叠，使用工作台配套DOM。",
+      "tags": [
+        "卡牌",
+        "扇形",
+        "翻转",
+        "入场",
+        "180度",
+        "动态效果"
+      ],
+      "files": [
+        "prototype.js"
+      ],
+      "dependencies": [
+        "kdl-m027-mobile-v1-preview"
+      ],
+      "brand": "KDL"
+    },
+    {
+      "id": "kdl-m027-mobile-v1-review-motion",
+      "category": "motion",
+      "title": "回看卡连续翻面与浮层",
+      "summary": "展开和180度翻面同步，开合约739/417ms；三个点复用原阻尼展开和回收，四周留白。",
+      "tags": [
+        "回看",
+        "浮层",
+        "翻面",
+        "三个点",
+        "弹窗",
+        "动态效果"
+      ],
+      "files": [
+        "prototype.js"
+      ],
+      "dependencies": [
+        "kdl-m027-mobile-v1-preview"
+      ],
+      "brand": "KDL"
+    },
+    {
+      "id": "kdl-m027-mobile-v1-slider",
+      "category": "motion",
+      "title": "三色渐变滑块与刻度轻跳",
+      "summary": "按住弹簧放大，拖动红蓝绿渐变，逐刻度跳动并防抖；业务值仍为反/中/正，配套独立页面。",
+      "tags": [
+        "滑块",
+        "渐变",
+        "刻度",
+        "弹簧",
+        "判断",
+        "动态效果"
+      ],
+      "files": [
+        "slider-preview.html",
+        "slider-preview.css",
+        "slider-preview.js"
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "kdl-m027-mobile-v1-recorder",
+      "category": "motion",
+      "title": "原版按住说话颜料链",
+      "summary": "冻结当前原版录音外观、挤压、喷射、融合成卡和回填；mock适配层单独存放，不采音、不调用业务。",
+      "tags": [
+        "原版",
+        "按住说话",
+        "颜料",
+        "录音",
+        "动态效果"
+      ],
+      "files": [
+        "original-recorder.html",
+        "original-recorder.css",
+        "original-recorder.js",
+        "_source/tokens.css",
+        "_source/styles.css",
+        "_source/observation.css",
+        "_source/interaction.css",
+        "_source/m011.css",
+        "_source/fixed-layout.css",
+        "_source/m012.css",
+        "_source/m014.css",
+        "_source/m015.css",
+        "_source/m019.css",
+        "_source/m021.css",
+        "_source/m018.css",
+        "_source/m017.css",
+        "_source/m016.css"
+      ],
+      "dependencies": [],
+      "brand": "KDL"
+    }
+  ]
+}

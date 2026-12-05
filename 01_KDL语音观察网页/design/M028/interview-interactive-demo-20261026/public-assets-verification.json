@@ -1,0 +1,62 @@
+{
+  "base": "https://preview.kdl-observe.cn/design/interview-demo-20261026-b4c8e1/",
+  "results": [
+    {
+      "name": "index.html public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "Device permissions disabled",
+      "pass": true
+    },
+    {
+      "name": "CSP limits connections to demo path",
+      "pass": true
+    },
+    {
+      "name": "CSP disables embedding",
+      "pass": true
+    },
+    {
+      "name": "base.css public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "demo.css public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "icons.js public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "demo.js public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "kdl-logo.png public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "sample.wav public SHA-256",
+      "pass": true
+    },
+    {
+      "name": "Sample audio byte ranges work",
+      "pass": true
+    },
+    {
+      "name": "Original application remains available",
+      "pass": true
+    },
+    {
+      "name": "Previous design gallery remains available",
+      "pass": true
+    },
+    {
+      "name": "No directory traversal to publisher",
+      "pass": true
+    }
+  ],
+  "physicalPhoneTest": false
+}

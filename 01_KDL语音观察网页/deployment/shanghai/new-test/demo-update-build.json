@@ -1,0 +1,6 @@
+{
+  "schema": "kdl.preview-demo-update.build.v1",
+  "compilerVersion": "6.0.3",
+  "sourceSha256": "e5009b0794ded5abb41a65e50c5699909854a727ec6af23c16914fedd87a1337",
+  "runtimeSha256": "f3d36fc04482dee880b2ce2d529b313979d21f8754d54ae3f9ce276f553637ad"
+}

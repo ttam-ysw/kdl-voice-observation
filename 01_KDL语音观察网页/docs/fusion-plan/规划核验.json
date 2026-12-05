@@ -1,0 +1,287 @@
+{
+  "type": "PLANNING_ARTIFACT_VERIFICATION",
+  "version": "1.1",
+  "goalId": "M026",
+  "checkedAt": "2026-09-21T10:21:33.249513+00:00",
+  "passed": true,
+  "checksPassed": 24,
+  "checksTotal": 24,
+  "checks": [
+    {
+      "name": "现行分析规则版本与指纹保持",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "35项指标未增删或重编号",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "指标名称领域维度与来源一致",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "35项映射七阶段21任务与来源约束未改变",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "阶段任务引用完整",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "任务与指标双向引用一致",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "覆盖仅四态且不混入处理机会状态",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "单条证据枚举保持",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "事实涉及与正式评价分开",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "充分性不自动推定",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "未处理不冒充无记录且机会不覆盖已有材料",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "22个虚构设计样例一致",
+      "passed": true,
+      "details": [
+        {
+          "id": "C01",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C02",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C03",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C04",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C05",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C06",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C07",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C08",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C09",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C10",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C11",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C12",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C13",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C14",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C15",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C16",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C17",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C18",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C19",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C20",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C21",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        },
+        {
+          "id": "C22",
+          "passed": true,
+          "scope": "抽象设计输入与文字标准的映射一致性，非产品运行验证"
+        }
+      ]
+    },
+    {
+      "name": "旧未来场景保留并扩展至24项",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "JEV四个独立问题结构正确",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "JEV证据状态沿用四枚举",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "JEV方向区分中性与无法评价",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "外因未记录与限制归因分开",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "JEV不单靠Q1丢记录或直写旧协议",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "无新模型调用或运行实现声明",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "当前交付文档链接可解析",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "v1.0计划与配置原样留存",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "时机表与原法律核验原样保留",
+      "passed": true,
+      "details": "仅验证原文件未改变，本轮未重新核验法律时效或实际供应商条件。"
+    },
+    {
+      "name": "M025旧验收与策略保持",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "仍为M026规划修订未启动后续目标",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "designCases": 22,
+  "futureRuntimeScenarios": 24,
+  "newModelCalls": 0,
+  "limitations": [
+    "仅核验规划、问题配置和抽象设计样例；不是产品运行、模型效果、教师验收或上线验证。",
+    "v1.0法律核验文件未改，本轮没有重新作法律时效或供应商处理条件核验。"
+  ],
+  "files": [
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\总体项目计划.md",
+      "sha256": "e5e61dfa9fe42e701b72361bc3db6e390da04c77e1ba1c8515075db180ef10df"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\覆盖与证据状态标准.md",
+      "sha256": "5d9ab23f4e39b49498d40cad9ec1e73ee42cea9e943daa94f7006b6af75fab6c"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\JEV试点与四题调用设计.md",
+      "sha256": "7cd5ec892dde15ffc2e75142ff4f6b375b20c6feeb9734bd34b922e4c89b270e"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\指标观察时机表.md",
+      "sha256": "41bcfe17663c16c929b15eeaa8c9e65ff4d30732d4b65f3d31c574f7d923c043"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\数据流与合规核验.md",
+      "sha256": "7782a4121ed5c96f7035b16574d5e2691cd0e10031f78b1fb719d1b98b99137f"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\阶段规则与任务库草案.json",
+      "sha256": "6a5f5c194ab0c96e1d1af4c67c0c83236a10948aca706c2cb915fe55d9d4dfc7"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\覆盖状态样例.json",
+      "sha256": "a58815c33c8caf8da7c608462aded356bc13e1f69e4330af0db6ae1b4062e06a"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\JEV-U031四题问题.json",
+      "sha256": "baee559cf26c6b4bbe224993fddbbdd4745ee85016d7b62f569f74589e67771a"
+    },
+    {
+      "path": "01_KDL语音观察网页\\docs\\fusion-plan\\核验规划.py",
+      "sha256": "0113062ebd6b0ab41f647e735f3d18be2bf334278b781bc0316a218793f8e59f"
+    }
+  ]
+}

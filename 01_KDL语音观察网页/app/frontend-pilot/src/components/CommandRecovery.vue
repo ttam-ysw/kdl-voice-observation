@@ -1,0 +1,17 @@
+<script setup lang="ts">
+import { KdlButton } from '../ui/index.ts';
+
+import { onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue';
+import { useClassroomStore } from '../stores/classroom.ts';
+import type { CommandEntry } from '../services/command-journal-types.ts';
+const emit=defineEmits<{count:[value:number]}>(),store=useClassroomStore(),rows=shallowRef<CommandEntry[]>([]),busy=ref(false),fault=ref(''),notice=ref('');
+let alive=true,generation=0,operationTicket=0;
+const labels:Record<string,string>={setRole:'账号角色',saveRoster:'学生名单',createClass:'新建课堂',updateClass:'课堂资料',invite:'课堂邀请',respondInvitation:'回应邀请',withdrawInvitation:'撤回邀请',joinClass:'加入课堂',closeClass:'结束课堂',claimStudents:'分配观察对象',sendHandoff:'发起交接',respondHandoff:'回应交接',observationAction:'个人观察状态',reportPresence:'设备在线状态',beginCapture:'录音准入',finishCapture:'录音收尾'};
+function title(entry:CommandEntry){const body=entry.body;return body&&typeof body==='object'&&'command'in body?labels[String(body.command)]??'课堂操作':'课堂操作';}
+async function refresh(){const ticket=++generation,actor=store.member?.id;try{const values=await store.pendingCommands();if(!alive||ticket!==generation||actor!==store.member?.id)return;rows.value=values;emit('count',values.length);}catch(e){if(alive&&ticket===generation)fault.value=e instanceof Error?e.message:'待核对操作尚未读取，请保留原输入。';}}
+async function recover(entry:CommandEntry){if(busy.value)return;const actor=store.member?.id,ticket=generation,operation=++operationTicket;busy.value=true;fault.value=notice.value='';try{if(entry.policy==='replay'){await store.recoverCommand(entry);if(alive&&actor===store.member?.id&&ticket===generation)notice.value='已核对原操作，当前资料已更新。';}else{await store.readCommand(entry);if(alive&&actor===store.member?.id&&ticket===generation)notice.value='已读取当前课堂状态；旧录音或在线请求保持保留，没有重新开始采集。';}await refresh();}catch(e){if(alive&&actor===store.member?.id&&ticket===generation)fault.value=e instanceof Error?e.message:'原操作尚待核对，未生成新请求。';}finally{if(alive&&operation===operationTicket)busy.value=false;}}
+watch([()=>store.member?.id,()=>store.member?.role],()=>{generation++;operationTicket++;busy.value=false;rows.value=[];fault.value=notice.value='';emit('count',0);void refresh();},{flush:'sync'});
+onMounted(()=>void refresh());onBeforeUnmount(()=>{alive=false;generation++;});
+</script>
+<template><section v-if="rows.length||fault" class="command-recovery" data-testid="command-recovery-list"><h3>待核对操作</h3><p class="online-caption">刷新页面不会自动重送。请先核对原操作，保留当前新输入。</p><article v-for="entry in rows" :key="entry.id" class="online-card"><h4>{{title(entry)}}</h4><p class="online-caption">{{entry.classId?store.details[entry.classId]?.title??'原课堂':'工作台'}} · {{entry.status==='prepared'?'已保存在本机，等待核对':'上次结果尚待确认'}}</p><KdlButton  :tone="entry.policy==='replay'?'blue':'neutral'" :disabled="busy" :data-testid="entry.policy==='replay'?'command-recovery-resume':'command-recovery-read'" :data-operation-id="entry.operationId" @click="recover(entry)">{{entry.policy==='replay'?'核对并恢复原操作':'读取当前状态'}}</KdlButton></article><KdlButton  :disabled="busy" data-testid="command-recovery-refresh" @click="refresh">刷新待核对操作</KdlButton><p v-if="fault" class="online-error" role="alert">{{fault}}</p><p v-if="notice" class="online-caption" role="status">{{notice}}</p></section></template>
+<style scoped>.command-recovery{display:flex;flex-direction:column;gap:8px}.command-recovery h3,.command-recovery h4{margin:0}.command-recovery .online-card{display:flex;flex-direction:column;gap:6px}</style>

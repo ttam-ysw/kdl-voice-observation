@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "goalId": "M007",
+  "dataClass": "fictitious_test_scripts_only",
+  "containsRealClassroomData": false,
+  "audioFilesGenerated": false,
+  "externalApiCallsPerformed": false,
+  "acousticProfiles": [
+    { "id": "clear_near", "label": "清晰近讲" },
+    { "id": "playground_noise", "label": "操场背景噪声" },
+    { "id": "natural_fast_accent", "label": "轻口音或自然快语速" }
+  ],
+  "requiredCategories": [
+    "duration_boundary",
+    "color_number",
+    "negation",
+    "self_correction",
+    "domain_term",
+    "disfluency"
+  ],
+  "cases": [
+    { "id": "M007-C01", "category": "duration_boundary", "text": "黄三接球。", "criticalTokens": ["黄三", "接球"], "durationBand": "near_0_8s" },
+    { "id": "M007-C02", "category": "duration_boundary", "text": "蓝二传球。", "criticalTokens": ["蓝二", "传球"], "durationBand": "near_0_8s" },
+    { "id": "M007-C03", "category": "duration_boundary", "text": "红十回防。", "criticalTokens": ["红十", "回防"], "durationBand": "short" },
+    { "id": "M007-C04", "category": "duration_boundary", "text": "黄三接球以后向左移动，观察到蓝二靠近后把球传给红十，随后继续跑向空位并再次准备接球。", "criticalTokens": ["黄三", "蓝二", "红十", "再次"], "durationBand": "near_25s" },
+    { "id": "M007-C05", "category": "color_number", "text": "黄三第一次没有接到球。", "criticalTokens": ["黄三", "第一次", "没有"], "durationBand": "normal" },
+    { "id": "M007-C06", "category": "color_number", "text": "蓝二第二次把球传给红十。", "criticalTokens": ["蓝二", "第二次", "红十"], "durationBand": "normal" },
+    { "id": "M007-C07", "category": "color_number", "text": "现在比分是二比一。", "criticalTokens": ["二比一"], "durationBand": "normal" },
+    { "id": "M007-C08", "category": "color_number", "text": "黄十二跑到蓝四右侧。", "criticalTokens": ["黄十二", "蓝四", "右侧"], "durationBand": "normal" },
+    { "id": "M007-C09", "category": "negation", "text": "蓝三没有完成传球。", "criticalTokens": ["蓝三", "没有", "传球"], "durationBand": "normal" },
+    { "id": "M007-C10", "category": "negation", "text": "红二还没有回到防守位置。", "criticalTokens": ["红二", "还没有", "防守位置"], "durationBand": "normal" },
+    { "id": "M007-C11", "category": "negation", "text": "不是黄三失误，是蓝三没有接稳。", "criticalTokens": ["不是", "黄三", "蓝三", "没有"], "durationBand": "normal" },
+    { "id": "M007-C12", "category": "negation", "text": "不要把没有观察到写成零次。", "criticalTokens": ["不要", "没有观察到", "零次"], "durationBand": "normal" },
+    { "id": "M007-C13", "category": "self_correction", "text": "黄三没有传球，不对，是蓝三没有传球。", "criticalTokens": ["黄三", "不对", "蓝三", "没有"], "durationBand": "normal" },
+    { "id": "M007-C14", "category": "self_correction", "text": "这是第二次，刚才说错了，是第三次接球。", "criticalTokens": ["第二次", "说错了", "第三次"], "durationBand": "normal" },
+    { "id": "M007-C15", "category": "self_correction", "text": "红四向左，不，是向右移动。", "criticalTokens": ["红四", "向左", "不", "向右"], "durationBand": "normal" },
+    { "id": "M007-C16", "category": "self_correction", "text": "蓝二先传给黄三，改一下，是传给黄四。", "criticalTokens": ["蓝二", "黄三", "改一下", "黄四"], "durationBand": "normal" },
+    { "id": "M007-C17", "category": "domain_term", "text": "这是一条KDL观察记录。", "criticalTokens": ["KDL", "观察记录"], "durationBand": "normal" },
+    { "id": "M007-C18", "category": "domain_term", "text": "本环节采用全体验任务。", "criticalTokens": ["全体验"], "durationBand": "normal" },
+    { "id": "M007-C19", "category": "domain_term", "text": "随后进入全比赛活动。", "criticalTokens": ["全比赛"], "durationBand": "normal" },
+    { "id": "M007-C20", "category": "domain_term", "text": "观察对象是黄三，观察者简称是测试甲。", "criticalTokens": ["观察对象", "黄三", "测试甲"], "durationBand": "normal" },
+    { "id": "M007-C21", "category": "disfluency", "text": "嗯，黄三刚才，刚才接到了球。", "criticalTokens": ["嗯", "黄三", "刚才", "刚才"], "durationBand": "normal" },
+    { "id": "M007-C22", "category": "disfluency", "text": "蓝二他，呃，他还在原来的位置。", "criticalTokens": ["蓝二", "呃", "还在"], "durationBand": "normal" },
+    { "id": "M007-C23", "category": "disfluency", "text": "红十向前跑，然后，然后停下来了。", "criticalTokens": ["红十", "然后", "然后", "停下"], "durationBand": "normal" },
+    { "id": "M007-C24", "category": "disfluency", "text": "黄四准备传球，但是……还没有传。", "criticalTokens": ["黄四", "但是", "还没有"], "durationBand": "normal" }
+  ],
+  "evaluation": {
+    "criticalSemanticErrorsAllowed": 0,
+    "clearClipP95LatencyMs": 5000,
+    "firstAttemptSuccessRateMinimum": 0.99,
+    "measures": [
+      "substitution_deletion_insertion",
+      "number_and_negation_changes",
+      "median_p95_max_latency",
+      "first_and_final_failure_rate",
+      "container_codec_compatibility",
+      "billed_duration_requests_and_retries"
+    ]
+  }
+}

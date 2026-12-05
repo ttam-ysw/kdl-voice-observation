@@ -1,0 +1,236 @@
+{
+  "checks": [
+    {
+      "name": "390: blue07 stays in place while red03 is selected",
+      "pass": true,
+      "detail": {
+        "maxDriftPx": 0
+      }
+    },
+    {
+      "name": "390: selection preserves initial stacking order",
+      "pass": true,
+      "detail": [
+        {
+          "id": "blue02",
+          "z": "0"
+        },
+        {
+          "id": "red01",
+          "z": "1"
+        },
+        {
+          "id": "blue07",
+          "z": "2"
+        },
+        {
+          "id": "red03",
+          "z": "3"
+        },
+        {
+          "id": "blue09",
+          "z": "4"
+        }
+      ]
+    },
+    {
+      "name": "390: deselecting second leaves first untouched",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 140,
+          "y": 421,
+          "width": 100,
+          "height": 162,
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        },
+        "after": {
+          "x": 140,
+          "y": 421,
+          "width": 100,
+          "height": 162,
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        }
+      }
+    },
+    {
+      "name": "390: red03 stays in place while blue07 is selected",
+      "pass": true,
+      "detail": {
+        "maxDriftPx": 0
+      }
+    },
+    {
+      "name": "390: selection preserves initial stacking order",
+      "pass": true,
+      "detail": [
+        {
+          "id": "blue02",
+          "z": "0"
+        },
+        {
+          "id": "red01",
+          "z": "1"
+        },
+        {
+          "id": "blue07",
+          "z": "2"
+        },
+        {
+          "id": "red03",
+          "z": "3"
+        },
+        {
+          "id": "blue09",
+          "z": "4"
+        }
+      ]
+    },
+    {
+      "name": "390: deselecting second leaves first untouched",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 196.9254608154297,
+          "y": 424.7475891113281,
+          "width": 116.38578796386719,
+          "height": 171.56539916992188,
+          "transform": "matrix(0.994522, 0.104528, -0.104528, 0.994522, 3.34491, -31.8247)",
+          "z": "3"
+        },
+        "after": {
+          "x": 196.9254608154297,
+          "y": 424.7475891113281,
+          "width": 116.38578796386719,
+          "height": 171.56539916992188,
+          "transform": "matrix(0.994522, 0.104528, -0.104528, 0.994522, 3.34491, -31.8247)",
+          "z": "3"
+        }
+      }
+    },
+    {
+      "name": "320: blue07 stays in place while red03 is selected",
+      "pass": true,
+      "detail": {
+        "maxDriftPx": 0
+      }
+    },
+    {
+      "name": "320: selection preserves initial stacking order",
+      "pass": true,
+      "detail": [
+        {
+          "id": "blue02",
+          "z": "0"
+        },
+        {
+          "id": "red01",
+          "z": "1"
+        },
+        {
+          "id": "blue07",
+          "z": "2"
+        },
+        {
+          "id": "red03",
+          "z": "3"
+        },
+        {
+          "id": "blue09",
+          "z": "4"
+        }
+      ]
+    },
+    {
+      "name": "320: deselecting second leaves first untouched",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 114,
+          "y": 399,
+          "width": 92,
+          "height": 154,
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        },
+        "after": {
+          "x": 114,
+          "y": 399,
+          "width": 92,
+          "height": 154,
+          "transform": "matrix(1, 0, 0, 1, 0, -32)",
+          "z": "2"
+        }
+      }
+    },
+    {
+      "name": "320: red03 stays in place while blue07 is selected",
+      "pass": true,
+      "detail": {
+        "maxDriftPx": 0
+      }
+    },
+    {
+      "name": "320: selection preserves initial stacking order",
+      "pass": true,
+      "detail": [
+        {
+          "id": "blue02",
+          "z": "0"
+        },
+        {
+          "id": "red01",
+          "z": "1"
+        },
+        {
+          "id": "blue07",
+          "z": "2"
+        },
+        {
+          "id": "red03",
+          "z": "3"
+        },
+        {
+          "id": "blue09",
+          "z": "4"
+        }
+      ]
+    },
+    {
+      "name": "320: deselecting second leaves first untouched",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 157.98716735839844,
+          "y": 403.1262512207031,
+          "width": 107.59339904785156,
+          "height": 162.77297973632812,
+          "transform": "matrix(0.994522, 0.104528, -0.104528, 0.994522, 3.34491, -31.8247)",
+          "z": "3"
+        },
+        "after": {
+          "x": 157.98716735839844,
+          "y": 403.1262512207031,
+          "width": 107.59339904785156,
+          "height": 162.77297973632812,
+          "transform": "matrix(0.994522, 0.104528, -0.104528, 0.994522, 3.34491, -31.8247)",
+          "z": "3"
+        }
+      }
+    },
+    {
+      "name": "rapid second selection does not restart first card spring",
+      "pass": true,
+      "detail": {
+        "firstStart": 1038.6629999993602,
+        "secondStart": 1038.6629999993602
+      }
+    },
+    {
+      "name": "create class has no level selector",
+      "pass": true
+    }
+  ]
+}

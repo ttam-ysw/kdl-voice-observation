@@ -1,0 +1,917 @@
+{
+  "checks": [
+    {
+      "name": "390: five cards start upright off the right edge",
+      "pass": true,
+      "detail": [
+        {
+          "delay": 280,
+          "frames": [
+            {
+              "transform": "translateX(442px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(-10.2deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(-11.6deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(-12deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 472
+        },
+        {
+          "delay": 210,
+          "frames": [
+            {
+              "transform": "translateX(387px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(-5.1deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(-5.6deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(-6deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 472
+        },
+        {
+          "delay": 140,
+          "frames": [
+            {
+              "transform": "translateX(332px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(0.4deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(0deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 472
+        },
+        {
+          "delay": 70,
+          "frames": [
+            {
+              "transform": "translateX(277px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(5.1deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(6.4deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(6deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 472
+        },
+        {
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translateX(222px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(10.2deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(12.4deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(12deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 471.9752502441406
+        }
+      ]
+    },
+    {
+      "name": "390: arrival proceeds from rightmost slot to leftmost",
+      "pass": true,
+      "detail": [
+        280,
+        210,
+        140,
+        70,
+        0
+      ]
+    },
+    {
+      "name": "390: moving cards turn into distinct fan angles",
+      "pass": true,
+      "detail": [
+        {
+          "transform": "translateX(0px) rotate(-12deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(-6deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(0deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(6deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(12deg) translateY(0px)",
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "name": "390: each card has its own staggered 180 degree turn",
+      "pass": true,
+      "detail": [
+        {
+          "delay": 0,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 85,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 170,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 255,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 340,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "390: each card lifts independently before returning",
+      "pass": true,
+      "detail": [
+        [
+          "rotate(-12deg) translateY(0px) scale(1)",
+          "rotate(-12deg) translateY(-56px) scale(1.045)",
+          "rotate(-12deg) translateY(-28px) scale(1.02)",
+          "rotate(-12deg) translateY(2px) scale(0.995)",
+          "rotate(-12deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(-6deg) translateY(0px) scale(1)",
+          "rotate(-6deg) translateY(-56px) scale(1.045)",
+          "rotate(-6deg) translateY(-28px) scale(1.02)",
+          "rotate(-6deg) translateY(2px) scale(0.995)",
+          "rotate(-6deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(0deg) translateY(0px) scale(1)",
+          "rotate(0deg) translateY(-56px) scale(1.045)",
+          "rotate(0deg) translateY(-28px) scale(1.02)",
+          "rotate(0deg) translateY(2px) scale(0.995)",
+          "rotate(0deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(6deg) translateY(0px) scale(1)",
+          "rotate(6deg) translateY(-56px) scale(1.045)",
+          "rotate(6deg) translateY(-28px) scale(1.02)",
+          "rotate(6deg) translateY(2px) scale(0.995)",
+          "rotate(6deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(12deg) translateY(0px) scale(1)",
+          "rotate(12deg) translateY(-56px) scale(1.045)",
+          "rotate(12deg) translateY(-28px) scale(1.02)",
+          "rotate(12deg) translateY(2px) scale(0.995)",
+          "rotate(12deg) translateY(0px) scale(1)"
+        ]
+      ]
+    },
+    {
+      "name": "390: whole deck does not rotate",
+      "pass": true
+    },
+    {
+      "name": "390: rotation starts during lift without a long hold",
+      "pass": true
+    },
+    {
+      "name": "390: first card turns while final card still waits",
+      "pass": true,
+      "detail": [
+        "matrix3d(-0.276425, 0, -0.961035, 0, 0, 1, 0, 0, 0.961035, 0, -0.276425, 0, 0, 0, 0, 1)",
+        "matrix3d(0.940263, 0, -0.34045, 0, 0, 1, 0, 0, 0.34045, 0, 0.940263, 0, 0, 0, 0, 1)",
+        "matrix(1, 0, 0, 1, 0, 0)",
+        "matrix(1, 0, 0, 1, 0, 0)",
+        "matrix(1, 0, 0, 1, 0, 0)"
+      ]
+    },
+    {
+      "name": "390: same five physical cards show their alternate backs",
+      "pass": true,
+      "detail": [
+        {
+          "id": "green01",
+          "slot": "persistent-0",
+          "face": "card-face face-back tone-green",
+          "backface": "hidden"
+        },
+        {
+          "id": "blue04",
+          "slot": "persistent-1",
+          "face": "card-face face-back tone-blue",
+          "backface": "hidden"
+        },
+        {
+          "id": "red06",
+          "slot": "persistent-2",
+          "face": "card-face face-back tone-red",
+          "backface": "hidden"
+        },
+        {
+          "id": "green08",
+          "slot": "persistent-3",
+          "face": "card-face face-back tone-green",
+          "backface": "hidden"
+        },
+        {
+          "id": "red10",
+          "slot": "persistent-4",
+          "face": "card-face face-back tone-red",
+          "backface": "hidden"
+        }
+      ]
+    },
+    {
+      "name": "390: reverse flip restores original face and order",
+      "pass": true
+    },
+    {
+      "name": "390: object review turns once to 180 degree back",
+      "pass": true,
+      "detail": [
+        {
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 739.1304347826087,
+            "easing": "cubic-bezier(0.4, 0, 0.18, 1)",
+            "endDelay": 0,
+            "fill": "both",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "transform": "rotateY(0deg)",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "transform": "rotateY(180deg)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "390: object opening speed increases by 15 percent",
+      "pass": true,
+      "detail": 739.1304347826087
+    },
+    {
+      "name": "390: record card expands and turns continuously from the start",
+      "pass": true,
+      "detail": [
+        {
+          "fraction": 0,
+          "width": 111.984375,
+          "height": 162,
+          "angle": 0
+        },
+        {
+          "fraction": 0.06,
+          "width": 114.609375,
+          "height": 167.578125,
+          "angle": 1.537751012230417
+        },
+        {
+          "fraction": 0.18,
+          "width": 145.984375,
+          "height": 234.15625,
+          "angle": 19.017016077193286
+        },
+        {
+          "fraction": 0.32,
+          "width": 243.015625,
+          "height": 440.03125,
+          "angle": 79.22218549462266
+        },
+        {
+          "fraction": 0.5,
+          "width": 319.890625,
+          "height": 603.15625,
+          "angle": 141.55996657892095
+        },
+        {
+          "fraction": 0.74,
+          "width": 353.515625,
+          "height": 674.5,
+          "angle": 172.39875348046604
+        }
+      ]
+    },
+    {
+      "name": "390: record back remains a floating panel over workbench",
+      "pass": true,
+      "detail": {
+        "left": 16,
+        "right": 16,
+        "top": 66,
+        "bottom": 66,
+        "background": "workbench"
+      }
+    },
+    {
+      "name": "390: object records are visible and scroll inside the back",
+      "pass": true
+    },
+    {
+      "name": "390: nested judgment returns to record back",
+      "pass": true
+    },
+    {
+      "name": "390: return to the source card also runs 15 percent faster",
+      "pass": true,
+      "detail": 417.3913043478261
+    },
+    {
+      "name": "390: closing restores the original object card",
+      "pass": true
+    },
+    {
+      "name": "320: five cards start upright off the right edge",
+      "pass": true,
+      "detail": [
+        {
+          "delay": 280,
+          "frames": [
+            {
+              "transform": "translateX(372px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(-10.2deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(-11.6deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(-12deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 402
+        },
+        {
+          "delay": 210,
+          "frames": [
+            {
+              "transform": "translateX(330px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(-5.1deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(-5.6deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(-6deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 402
+        },
+        {
+          "delay": 140,
+          "frames": [
+            {
+              "transform": "translateX(288px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(0.4deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(0deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 402
+        },
+        {
+          "delay": 70,
+          "frames": [
+            {
+              "transform": "translateX(246px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(5.1deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(6.4deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(6deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 402
+        },
+        {
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translateX(204px) rotate(0deg) translateY(0px)",
+              "easing": "cubic-bezier(0.4, 0, 0.18, 1)"
+            },
+            {
+              "transform": "translateX(8px) rotate(10.2deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(-2px) rotate(12.4deg) translateY(0px)",
+              "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+            },
+            {
+              "transform": "translateX(0px) rotate(12deg) translateY(0px)",
+              "easing": "linear"
+            }
+          ],
+          "x": 401.9776916503906
+        }
+      ]
+    },
+    {
+      "name": "320: arrival proceeds from rightmost slot to leftmost",
+      "pass": true,
+      "detail": [
+        280,
+        210,
+        140,
+        70,
+        0
+      ]
+    },
+    {
+      "name": "320: moving cards turn into distinct fan angles",
+      "pass": true,
+      "detail": [
+        {
+          "transform": "translateX(0px) rotate(-12deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(-6deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(0deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(6deg) translateY(0px)",
+          "easing": "linear"
+        },
+        {
+          "transform": "translateX(0px) rotate(12deg) translateY(0px)",
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "name": "320: each card has its own staggered 180 degree turn",
+      "pass": true,
+      "detail": [
+        {
+          "delay": 0,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 85,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 170,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 255,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        },
+        {
+          "delay": 340,
+          "duration": 600,
+          "frames": [
+            "rotateY(0deg)",
+            "rotateY(0deg)",
+            "rotateY(180deg)",
+            "rotateY(180deg)"
+          ],
+          "offsets": [
+            0,
+            0.04,
+            0.76,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "320: each card lifts independently before returning",
+      "pass": true,
+      "detail": [
+        [
+          "rotate(-12deg) translateY(0px) scale(1)",
+          "rotate(-12deg) translateY(-56px) scale(1.045)",
+          "rotate(-12deg) translateY(-28px) scale(1.02)",
+          "rotate(-12deg) translateY(2px) scale(0.995)",
+          "rotate(-12deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(-6deg) translateY(0px) scale(1)",
+          "rotate(-6deg) translateY(-56px) scale(1.045)",
+          "rotate(-6deg) translateY(-28px) scale(1.02)",
+          "rotate(-6deg) translateY(2px) scale(0.995)",
+          "rotate(-6deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(0deg) translateY(0px) scale(1)",
+          "rotate(0deg) translateY(-56px) scale(1.045)",
+          "rotate(0deg) translateY(-28px) scale(1.02)",
+          "rotate(0deg) translateY(2px) scale(0.995)",
+          "rotate(0deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(6deg) translateY(0px) scale(1)",
+          "rotate(6deg) translateY(-56px) scale(1.045)",
+          "rotate(6deg) translateY(-28px) scale(1.02)",
+          "rotate(6deg) translateY(2px) scale(0.995)",
+          "rotate(6deg) translateY(0px) scale(1)"
+        ],
+        [
+          "rotate(12deg) translateY(0px) scale(1)",
+          "rotate(12deg) translateY(-56px) scale(1.045)",
+          "rotate(12deg) translateY(-28px) scale(1.02)",
+          "rotate(12deg) translateY(2px) scale(0.995)",
+          "rotate(12deg) translateY(0px) scale(1)"
+        ]
+      ]
+    },
+    {
+      "name": "320: whole deck does not rotate",
+      "pass": true
+    },
+    {
+      "name": "320: rotation starts during lift without a long hold",
+      "pass": true
+    },
+    {
+      "name": "320: first card turns while final card still waits",
+      "pass": true,
+      "detail": [
+        "matrix3d(-0.230882, 0, -0.972982, 0, 0, 1, 0, 0, 0.972982, 0, -0.230882, 0, 0, 0, 0, 1)",
+        "matrix3d(0.950502, 0, -0.310719, 0, 0, 1, 0, 0, 0.310719, 0, 0.950502, 0, 0, 0, 0, 1)",
+        "matrix(1, 0, 0, 1, 0, 0)",
+        "matrix(1, 0, 0, 1, 0, 0)",
+        "matrix(1, 0, 0, 1, 0, 0)"
+      ]
+    },
+    {
+      "name": "320: same five physical cards show their alternate backs",
+      "pass": true,
+      "detail": [
+        {
+          "id": "green01",
+          "slot": "persistent-0",
+          "face": "card-face face-back tone-green",
+          "backface": "hidden"
+        },
+        {
+          "id": "blue04",
+          "slot": "persistent-1",
+          "face": "card-face face-back tone-blue",
+          "backface": "hidden"
+        },
+        {
+          "id": "red06",
+          "slot": "persistent-2",
+          "face": "card-face face-back tone-red",
+          "backface": "hidden"
+        },
+        {
+          "id": "green08",
+          "slot": "persistent-3",
+          "face": "card-face face-back tone-green",
+          "backface": "hidden"
+        },
+        {
+          "id": "red10",
+          "slot": "persistent-4",
+          "face": "card-face face-back tone-red",
+          "backface": "hidden"
+        }
+      ]
+    },
+    {
+      "name": "320: reverse flip restores original face and order",
+      "pass": true
+    },
+    {
+      "name": "320: object review turns once to 180 degree back",
+      "pass": true,
+      "detail": [
+        {
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 739.1304347826087,
+            "easing": "cubic-bezier(0.4, 0, 0.18, 1)",
+            "endDelay": 0,
+            "fill": "both",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "transform": "rotateY(0deg)",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "transform": "rotateY(180deg)",
+              "computedOffset": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "320: object opening speed increases by 15 percent",
+      "pass": true,
+      "detail": 739.1304347826087
+    },
+    {
+      "name": "320: record card expands and turns continuously from the start",
+      "pass": true,
+      "detail": [
+        {
+          "fraction": 0,
+          "width": 88.65625,
+          "height": 154,
+          "angle": 0
+        },
+        {
+          "fraction": 0.06,
+          "width": 90.78125,
+          "height": 159.671875,
+          "angle": 1.537751012230417
+        },
+        {
+          "fraction": 0.18,
+          "width": 116.203125,
+          "height": 227.265625,
+          "angle": 19.017016077193286
+        },
+        {
+          "fraction": 0.32,
+          "width": 194.828125,
+          "height": 436.296875,
+          "angle": 79.22218549462266
+        },
+        {
+          "fraction": 0.5,
+          "width": 257.125,
+          "height": 601.90625,
+          "angle": 141.55996657892095
+        },
+        {
+          "fraction": 0.74,
+          "width": 284.359375,
+          "height": 674.34375,
+          "angle": 172.39875348046604
+        }
+      ]
+    },
+    {
+      "name": "320: record back remains a floating panel over workbench",
+      "pass": true,
+      "detail": {
+        "left": 16,
+        "right": 16,
+        "top": 66,
+        "bottom": 66,
+        "background": "workbench"
+      }
+    },
+    {
+      "name": "320: object records are visible and scroll inside the back",
+      "pass": true
+    },
+    {
+      "name": "320: nested judgment returns to record back",
+      "pass": true
+    },
+    {
+      "name": "320: return to the source card also runs 15 percent faster",
+      "pass": true,
+      "detail": 417.3913043478261
+    },
+    {
+      "name": "320: closing restores the original object card",
+      "pass": true
+    },
+    {
+      "name": "closing mid-turn leaves no stuck dialog or hidden card",
+      "pass": true
+    },
+    {
+      "name": "reduced motion shows the same 180 degree record back",
+      "pass": true
+    },
+    {
+      "name": "no script errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Local Chrome, fictional data and simulated phone widths; no physical phone test."
+  ]
+}

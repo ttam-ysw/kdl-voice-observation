@@ -1,0 +1,22 @@
+{
+  "schema": "kdl.preview.interview-ui-review.v1",
+  "oldManifest": "46ba744a3ecd7d1bbc42abc1b1fae240628db8e01b577e8afbeaa5ea350ab437",
+  "newManifest": "ea820ee86c06582737ca333179b654b8d25a49bfe59f355379d132180ad9cfa9",
+  "addedSchema": [],
+  "compatibilityUnchanged": true,
+  "legacyUnchanged": true,
+  "changes": {
+    "api": [],
+    "frontend": [
+      "frontend-pilot/src/components/InterviewCapturePanel.vue",
+      "frontend-pilot/src/components/InterviewConversation.vue",
+      "frontend-pilot/src/components/InterviewSheet.vue",
+      "frontend-pilot/src/components/InterviewTools.vue",
+      "frontend-pilot/src/components/InterviewWorkspace.vue",
+      "frontend-pilot/src/components/LocalInterview.vue",
+      "frontend-pilot/src/local-interview.ts",
+      "frontend-pilot/src/services/interview-conversation.ts",
+      "frontend-pilot/src/ui/motion/interview-sheet.ts"
+    ]
+  }
+}

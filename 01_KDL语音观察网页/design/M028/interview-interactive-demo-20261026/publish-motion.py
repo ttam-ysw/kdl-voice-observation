@@ -1,0 +1,126 @@
+"""Publish only the standalone fictional interactive demo; no application release."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import tarfile
+import time
+
+SLUG = "interview-demo-20261026-b4c8e1"
+PREFIX = "/design/" + SLUG + "/"
+BASE = Path("/var/www/kdl-design")
+OLD_DEST = BASE / SLUG
+DEST = BASE / (SLUG + "-motion-v2")
+CONFIG = Path("/etc/nginx/conf.d/zz-kdl-preview-tls.conf")
+ASSETS = {"index.html", "base.css", "demo.css", "icons.js", "motion.js", "demo.js", "kdl-logo.png", "sample.wav"}
+
+def need(value, message):
+    if not value:
+        raise RuntimeError(message)
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def run(args):
+    result = subprocess.run(args, check=True, capture_output=True, text=True, timeout=25)
+    return result.stdout.strip()
+
+def service_state():
+    return run(["systemctl", "show", "kdl-preview.service", "--property=MainPID",
+                "--property=ExecMainStartTimestampMonotonic", "--property=NRestarts",
+                "--property=ActiveState"])
+
+def publish(archive, expected):
+    need(os.geteuid() == 0, "Root is needed for this isolated Nginx static route.")
+    archive = archive.resolve(strict=True)
+    need(archive.parent == Path("/root"), "Archive must be directly under /root.")
+    need(digest(archive) == expected, "Archive hash mismatch.")
+    need(CONFIG.is_file() and not CONFIG.is_symlink(), "Unexpected preview config.")
+    original = CONFIG.read_bytes()
+    original_stat = CONFIG.stat()
+    text = original.decode()
+    need("server_name preview.kdl-observe.cn;" in text, "Wrong server.")
+    old_alias = "        alias " + str(OLD_DEST) + "/;"
+    new_alias = "        alias " + str(DEST) + "/;"
+    need(text.count("location ^~ " + PREFIX + " {") == 1 and text.count(old_alias) == 1,
+         "Original Demo route differs.")
+    need(OLD_DEST.is_dir() and not OLD_DEST.is_symlink(), "Original demo missing.")
+    old_files = {p.name: digest(p) for p in OLD_DEST.iterdir() if p.is_file()}
+    need(not DEST.exists(), "New image directory must not overwrite an existing publication.")
+    for parent in (Path("/var"), Path("/var/www"), BASE):
+        need(not parent.is_symlink(), "Symlink in public parent path.")
+    conf_before = {str(p): digest(p) for p in Path("/etc/nginx/conf.d").glob("*.conf")}
+    service_before = service_state()
+    app_config_hash = digest(Path("/etc/kdl-preview/config.json"))
+    with tarfile.open(archive, "r:gz") as tar:
+        members = tar.getmembers()
+        need({m.name for m in members} == ASSETS and len(members) == len(ASSETS),
+             "Archive is not the exact reviewed public file set.")
+        need(all(m.isfile() and "/" not in m.name and "\\" not in m.name
+                 and m.size < 2_000_000 for m in members), "Unsafe archive entry.")
+        payload = {m.name: tar.extractfile(m).read() for m in members}
+    need(payload["sample.wav"].startswith(b"RIFF"), "Invalid sample audio.")
+    need(payload["kdl-logo.png"].startswith(b"\x89PNG"), "Invalid logo.")
+    need(b"<iframe" not in payload["index.html"].lower(), "No embedded application allowed.")
+    BASE.mkdir(mode=0o755, parents=True, exist_ok=True)
+    need(BASE.resolve() == BASE and DEST.parent.resolve() == BASE, "Unexpected final public directory.")
+    DEST.mkdir(mode=0o755)
+    for name, data in payload.items():
+        path = DEST / name
+        with path.open("xb") as out:
+            out.write(data)
+        path.chmod(0o644)
+    new_text = text.replace(old_alias, new_alias, 1)
+    backup = Path("/root/kdl-design-publications") / (SLUG + "-" + str(time.time_ns()))
+    backup.mkdir(parents=True, mode=0o700)
+    (backup / "nginx-before.conf").write_bytes(original)
+    (backup / "nginx-before.conf").chmod(0o600)
+    changed = False
+    try:
+        CONFIG.write_text(new_text)
+        os.chmod(CONFIG, original_stat.st_mode & 0o777)
+        changed = True
+        run(["nginx", "-t"])
+        run(["systemctl", "reload", "nginx"])
+        need(service_state() == service_before, "Application service changed unexpectedly.")
+        need(digest(Path("/etc/kdl-preview/config.json")) == app_config_hash,
+             "Application config changed unexpectedly.")
+        for name, sha in conf_before.items():
+            if name != str(CONFIG):
+                need(digest(Path(name)) == sha, "Unrelated Nginx config changed.")
+        need(CONFIG.read_text().replace(new_alias, old_alias, 1) == text, "Existing routes changed.")
+    except BaseException:
+        if changed:
+            CONFIG.write_bytes(original)
+            os.chmod(CONFIG, original_stat.st_mode & 0o777)
+            run(["nginx", "-t"])
+            run(["systemctl", "reload", "nginx"])
+        raise
+    need({p.name: digest(p) for p in OLD_DEST.iterdir() if p.is_file()} == old_files, "Original Demo changed.")
+    result = {
+        "status": "FICTIONAL_DEMO_MOTION_ONLY_UPDATED",
+        "url": "https://preview.kdl-observe.cn" + PREFIX,
+        "files": {name: hashlib.sha256(data).hexdigest() for name, data in payload.items()},
+        "applicationServiceUnchanged": True,
+        "applicationConfigUnchanged": True,
+        "otherNginxConfigsUnchanged": True,
+        "otherPreviewRoutesUnchanged": True,
+        "oldDemoFilesPreserved": True,
+        "demoAliasOnlyChanged": True,
+        "backup": str(backup),
+        "archiveSha256": expected
+    }
+    (backup / "publication.json").write_text(json.dumps(result, ensure_ascii=False, indent=2))
+    (backup / "publication.json").chmod(0o600)
+    print(json.dumps(result, ensure_ascii=False))
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--archive", required=True, type=Path)
+    parser.add_argument("--sha256", required=True)
+    args = parser.parse_args()
+    need(re.fullmatch("[0-9a-f]{64}", args.sha256), "Invalid SHA-256.")
+    publish(args.archive, args.sha256)

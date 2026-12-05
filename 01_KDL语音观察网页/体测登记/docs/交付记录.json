@@ -1,0 +1,52 @@
+{
+  "goalId": "T001",
+  "deliveredAt": "2026-09-30T19:40:31.272Z",
+  "deployment": {
+    "status": "FITNESS_V3_DEPLOYED",
+    "release": "/opt/kdl-observe/releases/fitness-20261001-v3",
+    "releaseSha256": "01b794d0a77720f4dea084b05553a4b4f288ce160e5333c76e681e4cc35ffb30",
+    "rosterCount": 31,
+    "originalPublicAssetsUnchanged": true,
+    "originalAndFitnessStatePreserved": true,
+    "healthz": 200,
+    "readyz": 200,
+    "anonymousRoster": 401,
+    "servedAssetHashesVerified": true
+  },
+  "localChecks": 60,
+  "liveChecks": 28,
+  "originalApiKeyKept": true,
+  "productionScoresWritten": 0,
+  "realCloudTranscriptions": [
+    {
+      "project": "run1000",
+      "rawText": "秒4分20秒四分",
+      "parsed": "4:20",
+      "syntheticAudio": true,
+      "savedProductionScore": false
+    },
+    {
+      "project": "jump",
+      "rawText": "厘米，235厘米。",
+      "parsed": "235",
+      "syntheticAudio": true,
+      "savedProductionScore": false
+    }
+  ],
+  "existingAsrExpiresAt": "2026-10-05T13:18:41.264291+00:00",
+  "wechatRealDeviceVerified": false,
+  "userAcceptanceSubmitted": false,
+  "sourceRosterUnchanged": true,
+  "duplicateLabels": [
+    "张智轩1",
+    "张智轩2"
+  ],
+  "uiUsageReceipt": "共创/ui-resource-usage/21936aa1-bb7d-4f9b-8979-2e5a1804f058.json",
+  "verificationRefs": [
+    "evidence/local/verification.json",
+    "evidence/live/verification.json",
+    "evidence/deployment-v3.json",
+    "evidence/roster-source-verification.json"
+  ],
+  "privateEntry": "交付给用户；不写入仓库"
+}

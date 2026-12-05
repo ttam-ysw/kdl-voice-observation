@@ -1,0 +1,1537 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-06",
+  "scope": "Local directory classification after verified backup; no disk reclamation.",
+  "processStatus": "4287 health unreachable during root audit; process not confirmed. No service restart.",
+  "referenceLimit": "Counts include explicit strings in scripts/docs and workflow, excluding dynamic paths and process-memory dependencies. Zero count does not authorize deletion.",
+  "builds": [
+    {
+      "name": "dist",
+      "path": "01_KDL语音观察网页/app/dist",
+      "classification": "historical-build-retained",
+      "fileCount": 132,
+      "sizeBytes": 1866010,
+      "manifestSha256": "cc18d94072b303f1581bf5f70c70216ec8bc6b1332691c602829b6b3a767f218",
+      "scriptAndDocumentReferences": 0,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-local",
+      "path": "01_KDL语音观察网页/app/dist-local",
+      "classification": "historical-build-retained",
+      "fileCount": 158,
+      "sizeBytes": 3427279,
+      "manifestSha256": "a4dea857080e7685b6e51cbaf45f8ad3bc86a6906d6464cbf976754a29a29e22",
+      "scriptAndDocumentReferences": 17,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m014",
+      "path": "01_KDL语音观察网页/app/dist-m014",
+      "classification": "historical-build-retained",
+      "fileCount": 38,
+      "sizeBytes": 1289335,
+      "manifestSha256": "09c63a56dee3800d64ac9ef11a5fc81d2bc8c04ac793e62ecf28fc940e2b7a86",
+      "scriptAndDocumentReferences": 5,
+      "workflowReferences": 66,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m014-local",
+      "path": "01_KDL语音观察网页/app/dist-m014-local",
+      "classification": "configured-live-build-protected",
+      "fileCount": 133,
+      "sizeBytes": 3397544,
+      "manifestSha256": "1c829b90257858c88b6efed4ac2c9efcbc8b4654de975690d013ca3a1082ae17",
+      "scriptAndDocumentReferences": 8,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m015",
+      "path": "01_KDL语音观察网页/app/dist-m015",
+      "classification": "historical-build-retained",
+      "fileCount": 27,
+      "sizeBytes": 1222080,
+      "manifestSha256": "53253b948ba233f9625e170a08893b2472ff1880aacd5bb94bb0acf9f7ab8379",
+      "scriptAndDocumentReferences": 6,
+      "workflowReferences": 56,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m015-local",
+      "path": "01_KDL语音观察网页/app/dist-m015-local",
+      "classification": "historical-build-retained",
+      "fileCount": 65,
+      "sizeBytes": 2826750,
+      "manifestSha256": "775666ab0294e13e8b7a5ec46550c44b1ce0687d4b7dba7d569ba681f27aa5d7",
+      "scriptAndDocumentReferences": 4,
+      "workflowReferences": 24,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m016",
+      "path": "01_KDL语音观察网页/app/dist-m016",
+      "classification": "historical-build-retained",
+      "fileCount": 20,
+      "sizeBytes": 1108982,
+      "manifestSha256": "e9f8e5725a5520723421417d5c9c09edc5af2c7ae1318268648312a3a19d1020",
+      "scriptAndDocumentReferences": 6,
+      "workflowReferences": 86,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m016-local",
+      "path": "01_KDL语音观察网页/app/dist-m016-local",
+      "classification": "historical-build-retained",
+      "fileCount": 66,
+      "sizeBytes": 2840387,
+      "manifestSha256": "fba181f455fe9d9847b85a4aca48748bfdf507bf4f3fb14c7ffbc6b4efa9d877",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 36,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m017",
+      "path": "01_KDL语音观察网页/app/dist-m017",
+      "classification": "historical-build-retained",
+      "fileCount": 24,
+      "sizeBytes": 1124830,
+      "manifestSha256": "3cceb32e18ac1c5f93b5bf72e8e371bb3432961c72528318423f8bdc0de61552",
+      "scriptAndDocumentReferences": 5,
+      "workflowReferences": 68,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m017-local",
+      "path": "01_KDL语音观察网页/app/dist-m017-local",
+      "classification": "historical-build-retained",
+      "fileCount": 70,
+      "sizeBytes": 2900160,
+      "manifestSha256": "cb9d0a4d6ebe4ca7e21c0011e563074ba8e07af68e7c56d2acf29d98e75b1cae",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m018",
+      "path": "01_KDL语音观察网页/app/dist-m018",
+      "classification": "historical-build-retained",
+      "fileCount": 26,
+      "sizeBytes": 1130128,
+      "manifestSha256": "9385878d7f134c67b07ad00d68ce9d546dfb5e0e311ca4993a545ad47d67b87d",
+      "scriptAndDocumentReferences": 5,
+      "workflowReferences": 32,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m018-local",
+      "path": "01_KDL语音观察网页/app/dist-m018-local",
+      "classification": "historical-build-retained",
+      "fileCount": 73,
+      "sizeBytes": 2910785,
+      "manifestSha256": "4bf16df82f97f848ff58940e56ce6d01f868ee6c5f13cba9ea6feb85ef568ee3",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m019",
+      "path": "01_KDL语音观察网页/app/dist-m019",
+      "classification": "historical-build-retained",
+      "fileCount": 28,
+      "sizeBytes": 1137447,
+      "manifestSha256": "a18507245a80f653c3ce0d68ae2317c193db6684af38ae17d5a01d9c68d5c190",
+      "scriptAndDocumentReferences": 5,
+      "workflowReferences": 32,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m019-local",
+      "path": "01_KDL语音观察网页/app/dist-m019-local",
+      "classification": "historical-build-retained",
+      "fileCount": 77,
+      "sizeBytes": 2927533,
+      "manifestSha256": "5e84668cf32a541e1104533370af675e2723164b3ebed405908835267533e6b6",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m020",
+      "path": "01_KDL语音观察网页/app/dist-m020",
+      "classification": "historical-build-retained",
+      "fileCount": 40,
+      "sizeBytes": 1280392,
+      "manifestSha256": "3f3320dd520fc9ff847f2bebc84fe25a169fa5fca52f957d78c07b0dd831aa76",
+      "scriptAndDocumentReferences": 6,
+      "workflowReferences": 58,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m020-local",
+      "path": "01_KDL语音观察网页/app/dist-m020-local",
+      "classification": "historical-build-retained",
+      "fileCount": 78,
+      "sizeBytes": 2929409,
+      "manifestSha256": "eacf3040cf46fc34288e8943c428df59113e300d94f11518f9afc6d3b20f5746",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021",
+      "path": "01_KDL语音观察网页/app/dist-m021",
+      "classification": "historical-build-retained",
+      "fileCount": 36,
+      "sizeBytes": 1217659,
+      "manifestSha256": "fa9de9ee8813eba8b3cd07d25ccf7d9448221f53819e7930429ebda47af0f63b",
+      "scriptAndDocumentReferences": 16,
+      "workflowReferences": 68,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-local",
+      "classification": "historical-build-retained",
+      "fileCount": 76,
+      "sizeBytes": 2862729,
+      "manifestSha256": "ffbf85535c43e885bcbdc72c75dacad6663a3e4944c9e081a85202d2a45907dd",
+      "scriptAndDocumentReferences": 6,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r4",
+      "path": "01_KDL语音观察网页/app/dist-m021-r4",
+      "classification": "historical-build-retained",
+      "fileCount": 37,
+      "sizeBytes": 1225016,
+      "manifestSha256": "36a24a4aaa0992cfa2e5a9ad8d9d334656bc5067b7dcd411343e7547de1ba995",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 32,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r6",
+      "path": "01_KDL语音观察网页/app/dist-m021-r6",
+      "classification": "historical-build-retained",
+      "fileCount": 41,
+      "sizeBytes": 1267603,
+      "manifestSha256": "fa82a8966ead56f4dc040b208aaa5a4ba7e34a515515ec0a2e68818712f36a86",
+      "scriptAndDocumentReferences": 17,
+      "workflowReferences": 148,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r6-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r6-local",
+      "classification": "historical-build-retained",
+      "fileCount": 82,
+      "sizeBytes": 2910655,
+      "manifestSha256": "db0ed34d5911d5891d383f9fcd0eda5fcd36bf927af61d52270d9f5fe42dae7e",
+      "scriptAndDocumentReferences": 4,
+      "workflowReferences": 30,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r7",
+      "path": "01_KDL语音观察网页/app/dist-m021-r7",
+      "classification": "historical-build-retained",
+      "fileCount": 41,
+      "sizeBytes": 1269273,
+      "manifestSha256": "106f17a977f3d9ff4fc2d84127921e14e2655969e2526033288c2af12431c3b7",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 8,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r7-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r7-local",
+      "classification": "historical-build-retained",
+      "fileCount": 82,
+      "sizeBytes": 2912059,
+      "manifestSha256": "1fdd5a902463c9ecf685b9658fc3e789c461c282780401033a2759a0ff93e17f",
+      "scriptAndDocumentReferences": 6,
+      "workflowReferences": 54,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1274784,
+      "manifestSha256": "f06249dd8494381e37d64b46e4f93ba84af4e1828f518bca13247243395f44ab",
+      "scriptAndDocumentReferences": 5,
+      "workflowReferences": 80,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-close-speed-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-close-speed-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2920115,
+      "manifestSha256": "5a82754139fbb2cded853490b0f48053f6f6b95df37d7f2bbe79a2aa400ee54e",
+      "scriptAndDocumentReferences": 0,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-finger",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-finger",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1276771,
+      "manifestSha256": "3be5fb94902b6f135e6d1985fd95b2546b29d8151043e675ed28de7cac64be49",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-finger-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-finger-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2919953,
+      "manifestSha256": "a9edda6a2d2b91fcc2e04423d43792e47cfa09724f9b1333562d4c63d1c47890",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2917570,
+      "manifestSha256": "8013b9643401e3b039a934d602e1386f9d40954d6316fbd7caf724a27109bd56",
+      "scriptAndDocumentReferences": 7,
+      "workflowReferences": 18,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-mic-readiness-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-mic-readiness-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2923068,
+      "manifestSha256": "77bf9b3c1968e7975f3028eeeb964fa787c45d2b817e9def8e53e0d9ba90fe7d",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-permission-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-permission-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2918153,
+      "manifestSha256": "1d05411f867908c0452f22a5f7747865af34565e2506b55fa11b837d6af94929",
+      "scriptAndDocumentReferences": 4,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-playback",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-playback",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1277461,
+      "manifestSha256": "744a8e980de4d01f89a9a659dae7fc4e62f6ce94d09c6c843ae213ba012ae5e7",
+      "scriptAndDocumentReferences": 4,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-playback-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-playback-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2920643,
+      "manifestSha256": "8bb104b0eba1cf47deec40b544484a06fea7227ec8601f0ca9474eeb664c0e2e",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-position",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-position",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1274987,
+      "manifestSha256": "34613ef4cd7073416a46ad3dba6654c383db5f5f9f31c8505db31cd24cb6257d",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-position-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-position-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2918021,
+      "manifestSha256": "6e78ecfc491571add1b810de9dbc27b350caffb4a193fe29a43c01161272b736",
+      "scriptAndDocumentReferences": 4,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-preparation-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-preparation-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2918301,
+      "manifestSha256": "c6abeda3df253896587fe0010a83091caec6e6e17c911b2542e34db00fb92aa5",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-rerecord-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-rerecord-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2917818,
+      "manifestSha256": "cce5cbbb1f00685ff442f2e8677b73d3a6625a256f8bd09079615e1f03b7aeff",
+      "scriptAndDocumentReferences": 4,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-restore-list",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-restore-list",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1276866,
+      "manifestSha256": "5b9d5d5d774fd77a5acba696a8995d5587f033089fc7992e99f286c3f7896088",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-restore-list-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-restore-list-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2920048,
+      "manifestSha256": "0d022ad89b404e61b6aec22f34472c0382be06f5589783fd876633a858a60299",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-timing",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-timing",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1275177,
+      "manifestSha256": "7b0135cfe1995f0cfac2be5eeb248c5549eed2c3baa9e4d616ebfad7da94a785",
+      "scriptAndDocumentReferences": 1,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-timing-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-timing-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2918359,
+      "manifestSha256": "80dfc202f884b0d3f3a3cb9b009f832d47a25bb2fcc61d116c7adf521031d836",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-video-jump",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-video-jump",
+      "classification": "historical-build-retained",
+      "fileCount": 42,
+      "sizeBytes": 1277886,
+      "manifestSha256": "a225d440df72b2842aa57fd9f9664da3775fb47f9d2a95c61c6d43f39bc2018f",
+      "scriptAndDocumentReferences": 3,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m021-r8-video-jump-local",
+      "path": "01_KDL语音观察网页/app/dist-m021-r8-video-jump-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2921068,
+      "manifestSha256": "1d265a2119e1092ea29d672b60adda9dc2f257fcc85b15d14fabae4503c11777",
+      "scriptAndDocumentReferences": 1,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m024-android-final-data-local",
+      "path": "01_KDL语音观察网页/app/dist-m024-android-final-data-local",
+      "classification": "historical-build-retained",
+      "fileCount": 83,
+      "sizeBytes": 2923331,
+      "manifestSha256": "54369f44fe44fdf0bb22c48cc5a2b8239cf7e982790fabf002e0357cf5435b4c",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m025-demo",
+      "path": "01_KDL语音观察网页/app/dist-m025-demo",
+      "classification": "legacy-team-build-retained",
+      "fileCount": 29,
+      "sizeBytes": 1156593,
+      "manifestSha256": "635c1bc0842946ab20d8fd2bc8d603d759cf9413f0622b6e20ad9ea6a9f1bfe5",
+      "scriptAndDocumentReferences": 0,
+      "workflowReferences": 38,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m025-filing-20260927",
+      "path": "01_KDL语音观察网页/app/dist-m025-filing-20260927",
+      "classification": "legacy-team-build-retained",
+      "fileCount": 88,
+      "sizeBytes": 2929652,
+      "manifestSha256": "d6b5c1982d2c6aa46ee578801ef28afbe5b629ec3263e7eeddac60ad8fbdf714",
+      "scriptAndDocumentReferences": 0,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m025-filing-20260927-r2",
+      "path": "01_KDL语音观察网页/app/dist-m025-filing-20260927-r2",
+      "classification": "legacy-team-build-retained",
+      "fileCount": 88,
+      "sizeBytes": 2929598,
+      "manifestSha256": "1899110128c78c902d38d127a1b6ee7f91b1a304c62b7300b129f9883b38b5b4",
+      "scriptAndDocumentReferences": 0,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m025-filing-20260927-r3",
+      "path": "01_KDL语音观察网页/app/dist-m025-filing-20260927-r3",
+      "classification": "legacy-team-build-retained",
+      "fileCount": 87,
+      "sizeBytes": 2930044,
+      "manifestSha256": "fcc36218b62ef57634f5917c5ba1f3ce4c4c5291ca886bc36b9b999de5abaa84",
+      "scriptAndDocumentReferences": 0,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m025-team",
+      "path": "01_KDL语音观察网页/app/dist-m025-team",
+      "classification": "legacy-team-build-retained",
+      "fileCount": 84,
+      "sizeBytes": 2924310,
+      "manifestSha256": "f10d1d3b0c3712fdee0c2bf26a3b8ef98bf50d76e101b9e3adc83822e4f6e806",
+      "scriptAndDocumentReferences": 10,
+      "workflowReferences": 0,
+      "action": "Keep original path; no move or deletion."
+    },
+    {
+      "name": "dist-m027-demo",
+      "path": "01_KDL语音观察网页/app/dist-m027-demo",
+      "classification": "historical-design-preview-retained",
+      "fileCount": 44,
+      "sizeBytes": 1306501,
+      "manifestSha256": "a4bfd6918e5f10e978ea0b49352e7a5ead64300ccb1db9e84f8094341cc29e95",
+      "scriptAndDocumentReferences": 2,
+      "workflowReferences": 5922,
+      "action": "Keep original path; no move or deletion."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "01_KDL语音观察网页/app/evidence",
+      "classification": "local-evidence-private-storage-may-be-present",
+      "fileCount": 4658,
+      "sizeBytes": 476305737,
+      "groups": [
+        {
+          "name": "filing-20260927",
+          "fileCount": 24,
+          "sizeBytes": 3340909
+        },
+        {
+          "name": "m008",
+          "fileCount": 10,
+          "sizeBytes": 522621
+        },
+        {
+          "name": "m008-motion",
+          "fileCount": 19,
+          "sizeBytes": 1244839
+        },
+        {
+          "name": "m009",
+          "fileCount": 50,
+          "sizeBytes": 6366463
+        },
+        {
+          "name": "m009-baseline",
+          "fileCount": 1,
+          "sizeBytes": 537
+        },
+        {
+          "name": "m009-goal",
+          "fileCount": 1,
+          "sizeBytes": 800
+        },
+        {
+          "name": "m009-r2",
+          "fileCount": 58,
+          "sizeBytes": 6161024
+        },
+        {
+          "name": "m009-r3",
+          "fileCount": 65,
+          "sizeBytes": 13495776
+        },
+        {
+          "name": "m009-r4",
+          "fileCount": 56,
+          "sizeBytes": 5116444
+        },
+        {
+          "name": "m009-r5",
+          "fileCount": 64,
+          "sizeBytes": 7757217
+        },
+        {
+          "name": "m009-r6",
+          "fileCount": 70,
+          "sizeBytes": 8284127
+        },
+        {
+          "name": "m009-r7",
+          "fileCount": 76,
+          "sizeBytes": 10275354
+        },
+        {
+          "name": "m009-r8",
+          "fileCount": 94,
+          "sizeBytes": 16951433
+        },
+        {
+          "name": "m009-r9",
+          "fileCount": 77,
+          "sizeBytes": 13000419
+        },
+        {
+          "name": "m010",
+          "fileCount": 5,
+          "sizeBytes": 132422
+        },
+        {
+          "name": "m011",
+          "fileCount": 45,
+          "sizeBytes": 3597767
+        },
+        {
+          "name": "m011-local",
+          "fileCount": 12,
+          "sizeBytes": 284838
+        },
+        {
+          "name": "m011-r3",
+          "fileCount": 60,
+          "sizeBytes": 12887853
+        },
+        {
+          "name": "m011-r5",
+          "fileCount": 88,
+          "sizeBytes": 18404411
+        },
+        {
+          "name": "m011-r6",
+          "fileCount": 9,
+          "sizeBytes": 254561
+        },
+        {
+          "name": "m011-r7",
+          "fileCount": 2,
+          "sizeBytes": 41212
+        },
+        {
+          "name": "m011-r8",
+          "fileCount": 79,
+          "sizeBytes": 15400459
+        },
+        {
+          "name": "m011-r9",
+          "fileCount": 100,
+          "sizeBytes": 11517846
+        },
+        {
+          "name": "m011-reopen-20260908",
+          "fileCount": 2,
+          "sizeBytes": 63
+        },
+        {
+          "name": "m011-resume-20260907-0936",
+          "fileCount": 4,
+          "sizeBytes": 125
+        },
+        {
+          "name": "m011-review-20260908",
+          "fileCount": 94,
+          "sizeBytes": 11818615
+        },
+        {
+          "name": "m012-input-fix",
+          "fileCount": 12,
+          "sizeBytes": 237529
+        },
+        {
+          "name": "m012-iphone-lan",
+          "fileCount": 13,
+          "sizeBytes": 291665
+        },
+        {
+          "name": "m012-local-build.json",
+          "fileCount": 1,
+          "sizeBytes": 5245
+        },
+        {
+          "name": "m012-r1",
+          "fileCount": 57,
+          "sizeBytes": 5116880
+        },
+        {
+          "name": "m012-r1-progress",
+          "fileCount": 29,
+          "sizeBytes": 1009276
+        },
+        {
+          "name": "m012-real",
+          "fileCount": 48,
+          "sizeBytes": 1205831
+        },
+        {
+          "name": "m013-r1",
+          "fileCount": 10,
+          "sizeBytes": 107826
+        },
+        {
+          "name": "m014-iphone",
+          "fileCount": 4,
+          "sizeBytes": 45185
+        },
+        {
+          "name": "m014-iphone-decode",
+          "fileCount": 14,
+          "sizeBytes": 222841
+        },
+        {
+          "name": "m014-iphone-media",
+          "fileCount": 6,
+          "sizeBytes": 104379
+        },
+        {
+          "name": "m014-live",
+          "fileCount": 1,
+          "sizeBytes": 1306
+        },
+        {
+          "name": "m014-local",
+          "fileCount": 25,
+          "sizeBytes": 328815
+        },
+        {
+          "name": "m014-r1",
+          "fileCount": 38,
+          "sizeBytes": 1676023
+        },
+        {
+          "name": "m015-r1",
+          "fileCount": 15,
+          "sizeBytes": 622193
+        },
+        {
+          "name": "m015-real",
+          "fileCount": 6,
+          "sizeBytes": 291521
+        },
+        {
+          "name": "m016-r1",
+          "fileCount": 9,
+          "sizeBytes": 541159
+        },
+        {
+          "name": "m016-real",
+          "fileCount": 7,
+          "sizeBytes": 190514
+        },
+        {
+          "name": "m017-r1",
+          "fileCount": 17,
+          "sizeBytes": 986337
+        },
+        {
+          "name": "m017-real",
+          "fileCount": 20,
+          "sizeBytes": 628530
+        },
+        {
+          "name": "m017-regression",
+          "fileCount": 10,
+          "sizeBytes": 273263
+        },
+        {
+          "name": "m018-r1",
+          "fileCount": 17,
+          "sizeBytes": 1008050
+        },
+        {
+          "name": "m018-real",
+          "fileCount": 12,
+          "sizeBytes": 261364
+        },
+        {
+          "name": "m018-regression",
+          "fileCount": 6,
+          "sizeBytes": 27836
+        },
+        {
+          "name": "m019-build.json",
+          "fileCount": 1,
+          "sizeBytes": 6970
+        },
+        {
+          "name": "m019-r1",
+          "fileCount": 16,
+          "sizeBytes": 970249
+        },
+        {
+          "name": "m019-real",
+          "fileCount": 11,
+          "sizeBytes": 170305
+        },
+        {
+          "name": "m019-regression",
+          "fileCount": 15,
+          "sizeBytes": 542170
+        },
+        {
+          "name": "m020-android-duration",
+          "fileCount": 1,
+          "sizeBytes": 1107
+        },
+        {
+          "name": "m020-cleanup-real",
+          "fileCount": 5,
+          "sizeBytes": 168394
+        },
+        {
+          "name": "m020-export-demo",
+          "fileCount": 16,
+          "sizeBytes": 905320
+        },
+        {
+          "name": "m020-layout",
+          "fileCount": 25,
+          "sizeBytes": 1313174
+        },
+        {
+          "name": "m020-observation-demo",
+          "fileCount": 11,
+          "sizeBytes": 631208
+        },
+        {
+          "name": "m020-phone-desktop",
+          "fileCount": 6,
+          "sizeBytes": 196009
+        },
+        {
+          "name": "m020-redownload",
+          "fileCount": 2,
+          "sizeBytes": 2451
+        },
+        {
+          "name": "m020-regression",
+          "fileCount": 23,
+          "sizeBytes": 579683
+        },
+        {
+          "name": "m020-runtime",
+          "fileCount": 5,
+          "sizeBytes": 445
+        },
+        {
+          "name": "m020-transcription",
+          "fileCount": 6,
+          "sizeBytes": 191047
+        },
+        {
+          "name": "m021-asr-class-switch",
+          "fileCount": 9,
+          "sizeBytes": 77296
+        },
+        {
+          "name": "m021-asr-monitor",
+          "fileCount": 5,
+          "sizeBytes": 33611
+        },
+        {
+          "name": "m021-final-check",
+          "fileCount": 3,
+          "sizeBytes": 35889
+        },
+        {
+          "name": "m021-r1",
+          "fileCount": 27,
+          "sizeBytes": 1698335
+        },
+        {
+          "name": "m021-r2",
+          "fileCount": 28,
+          "sizeBytes": 1768132
+        },
+        {
+          "name": "m021-r3",
+          "fileCount": 39,
+          "sizeBytes": 2391607
+        },
+        {
+          "name": "m021-r4",
+          "fileCount": 5,
+          "sizeBytes": 89588
+        },
+        {
+          "name": "m021-r6",
+          "fileCount": 83,
+          "sizeBytes": 9503502
+        },
+        {
+          "name": "m021-r6-real",
+          "fileCount": 30,
+          "sizeBytes": 580282
+        },
+        {
+          "name": "m021-r7",
+          "fileCount": 8,
+          "sizeBytes": 169661
+        },
+        {
+          "name": "m021-r7-real",
+          "fileCount": 35,
+          "sizeBytes": 710133
+        },
+        {
+          "name": "m021-r8",
+          "fileCount": 19,
+          "sizeBytes": 2885118
+        },
+        {
+          "name": "m021-r8-close-speed-real",
+          "fileCount": 7,
+          "sizeBytes": 1381
+        },
+        {
+          "name": "m021-r8-finger",
+          "fileCount": 6,
+          "sizeBytes": 1140495
+        },
+        {
+          "name": "m021-r8-finger-real",
+          "fileCount": 10,
+          "sizeBytes": 15996
+        },
+        {
+          "name": "m021-r8-mic-readiness",
+          "fileCount": 12,
+          "sizeBytes": 90560
+        },
+        {
+          "name": "m021-r8-permission-real",
+          "fileCount": 8,
+          "sizeBytes": 10214
+        },
+        {
+          "name": "m021-r8-playback-real",
+          "fileCount": 11,
+          "sizeBytes": 11426
+        },
+        {
+          "name": "m021-r8-position",
+          "fileCount": 5,
+          "sizeBytes": 1083776
+        },
+        {
+          "name": "m021-r8-position-real",
+          "fileCount": 16,
+          "sizeBytes": 293254
+        },
+        {
+          "name": "m021-r8-preparation-real",
+          "fileCount": 10,
+          "sizeBytes": 79349
+        },
+        {
+          "name": "m021-r8-real",
+          "fileCount": 33,
+          "sizeBytes": 690606
+        },
+        {
+          "name": "m021-r8-rerecord",
+          "fileCount": 16,
+          "sizeBytes": 260599
+        },
+        {
+          "name": "m021-r8-restore-list",
+          "fileCount": 3,
+          "sizeBytes": 70629
+        },
+        {
+          "name": "m021-r8-restore-list-real",
+          "fileCount": 9,
+          "sizeBytes": 6195
+        },
+        {
+          "name": "m021-r8-timing",
+          "fileCount": 5,
+          "sizeBytes": 1079429
+        },
+        {
+          "name": "m021-r8-timing-real",
+          "fileCount": 6,
+          "sizeBytes": 7878
+        },
+        {
+          "name": "m021-r8-video-jump",
+          "fileCount": 18,
+          "sizeBytes": 1198445
+        },
+        {
+          "name": "m021-real",
+          "fileCount": 20,
+          "sizeBytes": 270206
+        },
+        {
+          "name": "m021-unlimited",
+          "fileCount": 4,
+          "sizeBytes": 5092
+        },
+        {
+          "name": "m022-doubao",
+          "fileCount": 1,
+          "sizeBytes": 1159
+        },
+        {
+          "name": "m023",
+          "fileCount": 18,
+          "sizeBytes": 424105
+        },
+        {
+          "name": "m024",
+          "fileCount": 18,
+          "sizeBytes": 208146
+        },
+        {
+          "name": "m025",
+          "fileCount": 49,
+          "sizeBytes": 192526669
+        },
+        {
+          "name": "m027-asr-unlimited-20261003",
+          "fileCount": 1,
+          "sizeBytes": 5488
+        },
+        {
+          "name": "m027-auto-preparation-20261003",
+          "fileCount": 127,
+          "sizeBytes": 3504510
+        },
+        {
+          "name": "m027-demo-r1",
+          "fileCount": 19,
+          "sizeBytes": 870309
+        },
+        {
+          "name": "m027-demo-r2",
+          "fileCount": 23,
+          "sizeBytes": 1014077
+        },
+        {
+          "name": "m027-demo-r3",
+          "fileCount": 25,
+          "sizeBytes": 1124780
+        },
+        {
+          "name": "m027-demo-r4",
+          "fileCount": 24,
+          "sizeBytes": 1072828
+        },
+        {
+          "name": "m027-demo-r5",
+          "fileCount": 24,
+          "sizeBytes": 1072177
+        },
+        {
+          "name": "m027-demo-r5-motion",
+          "fileCount": 9,
+          "sizeBytes": 442553
+        },
+        {
+          "name": "m027-demo-r6",
+          "fileCount": 26,
+          "sizeBytes": 945457
+        },
+        {
+          "name": "m027-demo-r6-controls",
+          "fileCount": 7,
+          "sizeBytes": 258829
+        },
+        {
+          "name": "m027-demo-r6-motion",
+          "fileCount": 10,
+          "sizeBytes": 442078
+        },
+        {
+          "name": "m027-formal-panel-browser",
+          "fileCount": 3,
+          "sizeBytes": 147353
+        },
+        {
+          "name": "m027-fusion-service",
+          "fileCount": 1,
+          "sizeBytes": 1685
+        },
+        {
+          "name": "m027-fusion-sync-browser",
+          "fileCount": 2,
+          "sizeBytes": 9487
+        },
+        {
+          "name": "m027-grammar-all35-20261002",
+          "fileCount": 130,
+          "sizeBytes": 3541477
+        },
+        {
+          "name": "m027-mobile-live-20260929",
+          "fileCount": 24,
+          "sizeBytes": 843417
+        },
+        {
+          "name": "m027-number-fixes-20261003",
+          "fileCount": 131,
+          "sizeBytes": 3663847
+        },
+        {
+          "name": "m027-phone-entry-fix-20260929",
+          "fileCount": 10,
+          "sizeBytes": 220543
+        },
+        {
+          "name": "m027-phone-reopen-20260929",
+          "fileCount": 1,
+          "sizeBytes": 648
+        },
+        {
+          "name": "m027-processing-progress-20261003",
+          "fileCount": 129,
+          "sizeBytes": 3475414
+        },
+        {
+          "name": "m027-protocol-step4",
+          "fileCount": 55,
+          "sizeBytes": 396139
+        },
+        {
+          "name": "m027-result-diagnostics-20261003",
+          "fileCount": 123,
+          "sizeBytes": 3465860
+        },
+        {
+          "name": "m027-resume-20261002",
+          "fileCount": 5,
+          "sizeBytes": 40919
+        },
+        {
+          "name": "m027-safari-entry-20261002",
+          "fileCount": 16,
+          "sizeBytes": 797251
+        },
+        {
+          "name": "m027-touch-cards-20260929",
+          "fileCount": 6,
+          "sizeBytes": 260674
+        },
+        {
+          "name": "m027-u031-live-20260927",
+          "fileCount": 109,
+          "sizeBytes": 334081
+        },
+        {
+          "name": "m027-u031-result-view-20261002",
+          "fileCount": 130,
+          "sizeBytes": 3658067
+        },
+        {
+          "name": "m027-ui-alignment-20260929",
+          "fileCount": 25,
+          "sizeBytes": 635566
+        },
+        {
+          "name": "m028-coverage-guidance-20261003",
+          "fileCount": 141,
+          "sizeBytes": 3795996
+        },
+        {
+          "name": "m028-observation-layout-20261005",
+          "fileCount": 282,
+          "sizeBytes": 7383056
+        },
+        {
+          "name": "m028-simple-guidance-20261004",
+          "fileCount": 271,
+          "sizeBytes": 7109543
+        },
+        {
+          "name": "m028-ui-annotations-20261006",
+          "fileCount": 310,
+          "sizeBytes": 8967526
+        },
+        {
+          "name": "ui-atlas-20261005",
+          "fileCount": 198,
+          "sizeBytes": 9665104
+        }
+      ],
+      "action": "Keep original path and private backup; do not upload raw contents or delete browser storage."
+    },
+    {
+      "path": "01_KDL语音观察网页/体测登记/evidence",
+      "classification": "local-evidence-private-storage-may-be-present",
+      "fileCount": 12258,
+      "sizeBytes": 608844094,
+      "groups": [
+        {
+          "name": "add-liu-zidong-live.json",
+          "fileCount": 1,
+          "sizeBytes": 310
+        },
+        {
+          "name": "add-liu-zidong.json",
+          "fileCount": 1,
+          "sizeBytes": 247
+        },
+        {
+          "name": "add-zhang-haoyu-live.json",
+          "fileCount": 1,
+          "sizeBytes": 310
+        },
+        {
+          "name": "add-zhang-haoyu.json",
+          "fileCount": 1,
+          "sizeBytes": 245
+        },
+        {
+          "name": "cards-attendance",
+          "fileCount": 76,
+          "sizeBytes": 1095529
+        },
+        {
+          "name": "class-isolation",
+          "fileCount": 17,
+          "sizeBytes": 257553
+        },
+        {
+          "name": "classes-datasets",
+          "fileCount": 30,
+          "sizeBytes": 374686
+        },
+        {
+          "name": "collaboration",
+          "fileCount": 42,
+          "sizeBytes": 1081891
+        },
+        {
+          "name": "connection-recovery",
+          "fileCount": 16,
+          "sizeBytes": 54360
+        },
+        {
+          "name": "connection-status",
+          "fileCount": 11,
+          "sizeBytes": 87015
+        },
+        {
+          "name": "deletion-management",
+          "fileCount": 40,
+          "sizeBytes": 662387
+        },
+        {
+          "name": "deployment-v10.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v11.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v12.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v13.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v14.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v15.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v16.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v17.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v18.json",
+          "fileCount": 1,
+          "sizeBytes": 400
+        },
+        {
+          "name": "deployment-v2.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v3.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v4.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v5.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v6.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v7.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v8.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "deployment-v9.json",
+          "fileCount": 1,
+          "sizeBytes": 370
+        },
+        {
+          "name": "first-confirm",
+          "fileCount": 10,
+          "sizeBytes": 101023
+        },
+        {
+          "name": "fixed-screen",
+          "fileCount": 18,
+          "sizeBytes": 213795
+        },
+        {
+          "name": "four-projects",
+          "fileCount": 11,
+          "sizeBytes": 192989
+        },
+        {
+          "name": "horizontal-projects",
+          "fileCount": 15,
+          "sizeBytes": 102503
+        },
+        {
+          "name": "live",
+          "fileCount": 1123,
+          "sizeBytes": 62035499
+        },
+        {
+          "name": "live-collaboration",
+          "fileCount": 1,
+          "sizeBytes": 971
+        },
+        {
+          "name": "live-connection-probe.json",
+          "fileCount": 1,
+          "sizeBytes": 575
+        },
+        {
+          "name": "live-four-projects",
+          "fileCount": 481,
+          "sizeBytes": 23178187
+        },
+        {
+          "name": "live-reset",
+          "fileCount": 2,
+          "sizeBytes": 23855
+        },
+        {
+          "name": "live-scroll",
+          "fileCount": 1,
+          "sizeBytes": 643
+        },
+        {
+          "name": "live-v10",
+          "fileCount": 2,
+          "sizeBytes": 51295
+        },
+        {
+          "name": "live-v11",
+          "fileCount": 2,
+          "sizeBytes": 51295
+        },
+        {
+          "name": "live-v11-voice",
+          "fileCount": 952,
+          "sizeBytes": 47049824
+        },
+        {
+          "name": "live-v12",
+          "fileCount": 3,
+          "sizeBytes": 93579
+        },
+        {
+          "name": "live-v13",
+          "fileCount": 1,
+          "sizeBytes": 465
+        },
+        {
+          "name": "live-v14",
+          "fileCount": 3,
+          "sizeBytes": 94137
+        },
+        {
+          "name": "live-v15",
+          "fileCount": 3,
+          "sizeBytes": 94184
+        },
+        {
+          "name": "live-v16",
+          "fileCount": 3,
+          "sizeBytes": 93437
+        },
+        {
+          "name": "live-v17",
+          "fileCount": 4,
+          "sizeBytes": 124268
+        },
+        {
+          "name": "live-v18",
+          "fileCount": 3,
+          "sizeBytes": 51898
+        },
+        {
+          "name": "live-v4",
+          "fileCount": 663,
+          "sizeBytes": 34113005
+        },
+        {
+          "name": "live-v5",
+          "fileCount": 481,
+          "sizeBytes": 23155899
+        },
+        {
+          "name": "local",
+          "fileCount": 5272,
+          "sizeBytes": 269471462
+        },
+        {
+          "name": "one-shot",
+          "fileCount": 13,
+          "sizeBytes": 148461
+        },
+        {
+          "name": "project-connection",
+          "fileCount": 24,
+          "sizeBytes": 131662
+        },
+        {
+          "name": "reset",
+          "fileCount": 5,
+          "sizeBytes": 31299
+        },
+        {
+          "name": "roster-renumber-live.json",
+          "fileCount": 1,
+          "sizeBytes": 162
+        },
+        {
+          "name": "roster-renumber.json",
+          "fileCount": 1,
+          "sizeBytes": 161
+        },
+        {
+          "name": "roster-source-verification.json",
+          "fileCount": 1,
+          "sizeBytes": 276
+        },
+        {
+          "name": "scroll",
+          "fileCount": 14,
+          "sizeBytes": 230844
+        },
+        {
+          "name": "test-data-reset.json",
+          "fileCount": 1,
+          "sizeBytes": 338
+        },
+        {
+          "name": "v10-regression",
+          "fileCount": 526,
+          "sizeBytes": 26336766
+        },
+        {
+          "name": "v12-regression",
+          "fileCount": 2351,
+          "sizeBytes": 117950225
+        },
+        {
+          "name": "wheels",
+          "fileCount": 13,
+          "sizeBytes": 98019
+        }
+      ],
+      "action": "Keep original path and private backup; do not upload raw contents or delete browser storage."
+    }
+  ],
+  "buildInventoryScope": "49 preexisting directories. The new current-observation output was generated after the initial classification and is recorded separately.",
+  "currentDevelopmentBuild": {
+    "path": "01_KDL语音观察网页/app/dist-current-observation",
+    "classification": "new-static-development-output",
+    "fileCount": 132,
+    "sizeBytes": 3383689,
+    "manifestSha256": "1c829b90257858c88b6efed4ac2c9efcbc8b4654de975690d013ca3a1082ae17",
+    "action": "Generated separately; no legacy build overwritten."
+  }
+}

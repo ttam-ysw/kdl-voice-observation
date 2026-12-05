@@ -1,0 +1,28 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/index.html",
+    "public/app.js",
+    "public/fixed-screen.css",
+    "public/recorder-bridge.js",
+    "public/microphone.js",
+    "public/library-ui.css"
+  ],
+  "adjustments": [
+    "项目恢复原四卡片，自定义项目继续原卡片并仅在卡片区域滚动。",
+    "取消前后测选择与显示；保留课堂选择、统一当前成绩和原完整历史。",
+    "导出页增加每课独立签到Excel，沿用原圆角、tokens和短过渡。",
+    "小屏手动输入压缩高度，保持固定屏幕和录音按钮可交互。",
+    "原冻结品牌、录音按钮、颜料动效资源及实际录音adapter保持。"
+  ],
+  "verificationRefs": [
+    "evidence/cards-attendance/verification.json",
+    "evidence/cards-attendance/project-cards.png",
+    "evidence/cards-attendance/exports.png",
+    "evidence/cards-attendance/export-verification.json",
+    "evidence/v12-regression/verification.json",
+    "evidence/connection-recovery/verification.json",
+    "evidence/live-v12/verification.json",
+    "evidence/deployment-v12.json"
+  ]
+}

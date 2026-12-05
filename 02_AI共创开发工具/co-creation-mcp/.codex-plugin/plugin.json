@@ -1,0 +1,38 @@
+{
+  "name": "co-creation-mcp",
+  "version": "0.2.0",
+  "description": "Project-local plans, verified Git version logs, sourced decisions, selected-file recovery and optional acceptance.",
+  "author": {
+    "name": "Local developer"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "co-creation",
+    "workflow",
+    "ui-acceptance",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AI共创计划与日志",
+    "shortDescription": "用共创计划推进开发，每项改动测好后保存本地 Git 版本。",
+    "longDescription": "新目标按完整可用成果组织，设计、实现、测试和关联修改连续完成，不设固定阶段审批。计划指路、日志记账，技术交付与用户验收分开记录；验收页按需开启且不锁住修改。旧目标策略和历史不自动迁移。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Project plans and progress logs",
+      "Continuous outcome-sized delivery",
+      "Optional human acceptance",
+      "Sourced decision indexes",
+      "Selected-file version recovery",
+      "Local Git commits and verified version history"
+    ],
+    "defaultPrompt": [
+      "查看当前共创目标和最近保存的 Git 版本。",
+      "按已定技术方向继续开发，每完成并测好一项改动就提交并登记。",
+      "检查当前成果是否具备发起用户验收的条件。"
+    ],
+    "brandColor": "#315C4B"
+  }
+}

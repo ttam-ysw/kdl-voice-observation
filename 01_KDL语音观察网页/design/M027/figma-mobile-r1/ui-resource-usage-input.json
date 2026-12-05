@@ -1,0 +1,33 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/index.html",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/prototype.js",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/prototype.css",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/slider-preview.js",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/slider-preview.css",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/original-recorder.html",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/original-recorder.js",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/original-recorder.css",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/serve-preview.mjs"
+  ],
+  "adjustments": [
+    "Preserved original KDL logo and green-blue-red foundation colors in editable Figma and local preview.",
+    "Used source glide/land timing for user-requested new blinds, fan and 3D card movements; these card compositions are new design work, not existing baseline animations.",
+    "Directly imported original history-popover-motion.js with its source spring and 1.5 exit speed; changed target bounds to a floating phone panel and retained background.",
+    "Original recorder and paint modules are served read-only through /_source and connected only to the original fictional memory mock.",
+    "User feedback replaces whole-deck swap and 3-turn fullscreen review with five persistent two-sided cards, staggered lift plus 180-degree turn, upright right-edge deal, and a bounded object-record back; original recorder and three-dot motion remain direct source imports.",
+    "Persistent workbench nodes now replay only changed content: creation deals only candidate cards at 560ms with 70ms stagger, while full entry overlaps classroom tabs with body arrivals. Candidate removal updates the active pool without removing historical subjects or records.",
+    "Accelerated each independent 180-degree candidate turn to 600ms with 85ms stagger; rotation starts 24ms into the lift and the former top hover is removed.",
+    "Restored the original interaction-motion.js GO button parameters: scale 1 to 1.24, opacity 1 to 0, duration 260ms, with the original directly imported interaction-tokens.js glide easing. The rest of the new card composition remains custom design work.",
+    "Added a damped vertical impulse when the direction thumb crosses each detent, with a hysteresis band to suppress pointer jitter and a reduced-motion fallback. Continuous color and discrete business values remain.",
+    "Follow-up on the object-review cards: removed the initial and final angular hold, start expansion and 180-degree rotation together, and apply a 1.15 speed multiplier to both opening (850/1.15 ms) and return (480/1.15 ms). Re-ran the affected motion suite; the other four reports are retained from the preceding checkpoint."
+  ],
+  "verificationRefs": [
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/evidence/verification.json",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/evidence/card-selection-verification.json",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/evidence/flip-popover-verification.json",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/evidence/card-motion-r2-verification.json",
+    "01_KDL语音观察网页/design/M027/figma-mobile-r1/evidence/local-updates-r3-verification.json"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "NodeNext", "moduleResolution": "NodeNext",
+    "lib": ["ES2022"], "types": ["node"], "typeRoots": ["../../../app/node_modules/@types"],
+    "strict": true, "allowJs": true, "checkJs": false, "noEmit": true,
+    "allowImportingTsExtensions": true, "verbatimModuleSyntax": true, "skipLibCheck": false
+  },
+  "files": ["start-preview.mts"]
+}

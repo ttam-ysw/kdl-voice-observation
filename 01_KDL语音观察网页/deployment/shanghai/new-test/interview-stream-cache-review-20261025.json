@@ -1,0 +1,15 @@
+{
+  "schema": "kdl.preview.stream.review.v1",
+  "changes": {
+    "api": [
+      "backend/core/interview-store.mts",
+      "backend/core/online-classroom-store.mts",
+      "backend/types/interview-store.ts",
+      "backend/types/online-store.ts"
+    ],
+    "frontend": []
+  },
+  "addedSchema": [],
+  "oldManifest": "093354c19701dc54747c175615d7ffe64f2e564097ddb2541c39e80f8a25983d",
+  "newManifest": "0ba146a25022c8e8033834eee4c059c0cf95bcf643301ee347edac91324af101"
+}

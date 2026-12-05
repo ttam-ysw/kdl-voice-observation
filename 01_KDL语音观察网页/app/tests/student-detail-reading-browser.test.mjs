@@ -1,0 +1,39 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import {createRequire} from 'node:module';
+import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {resolve,posix} from 'node:path';
+import {createHash} from 'node:crypto';
+import {browserVueBundle} from './fixtures/browser-vue-bundle.mjs';
+import {installNuxtPhonePreview} from '../scripts/phone-preview-frame.mjs';
+const fixture='/tests/fixtures/student-detail-reading.mjs',folder='evidence/nuxt-handover-6f-20261018',run=new Date().toISOString().replace(/[:.]/g,'-')+'-'+process.pid;
+const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
+test('real Chrome student detail keeps reading insets and a flat settled text plane while retaining the original card flip', {timeout:120000},async t=>{
+  const {sources,fingerprints,styles:componentStyles}=await browserVueBundle(fixture);
+  const styles=new Map(),checks=[],screenshots=[],errors=[],external=[];
+  async function css(path){if(styles.has(path))return;const bytes=await readFile(resolve('.'+path));fingerprints[path]=hash(bytes);const source=bytes.toString();styles.set(path,source);for(const match of source.matchAll(/@import\s+['"]([^'"]+)['"]/g))await css(posix.resolve(posix.dirname(path),match[1]));}
+  await css('/frontend-pilot/app/assets/pilot-entry.css');
+  const html='<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/frontend-pilot/app/assets/pilot-entry.css"><style>#mount{height:100%}'+componentStyles+'</style><body class="fusion-demo-body fusion-card-body"><div id="__nuxt"><main class="nuxt-preview-device" data-testid="preview-device"><div class="nuxt-preview-label"><strong data-preview-role>KDL · 观察端</strong><span>390 × 844</span></div><div class="nuxt-preview-phone" data-testid="preview-phone"><div id="app" class="fusion-phone-app" data-nuxt-route="/fictional-detail"><div id="mount"></div></div></div></main></div>';
+  const server=createServer((req,res)=>{const path=new URL(req.url,'http://fixture').pathname;if(path==='/'){res.setHeader('content-type','text/html');res.end(html);return;}if(styles.has(path)){res.setHeader('content-type','text/css');res.end(styles.get(path));return;}if(sources.has(path)){res.setHeader('content-type','text/javascript');res.end(sources.get(path));return;}res.writeHead(404);res.end();});await new Promise(done=>server.listen(0,'127.0.0.1',done));t.after(()=>new Promise(done=>{server.close(done);server.closeAllConnections();}));
+  const require=createRequire(import.meta.url),{chromium}=require(resolve(process.env.KDL_TEST_MODULES||'C:/Users/30878/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules','playwright'));
+  const browser=await chromium.launch({executablePath:process.env.KDL_TEST_BROWSER||'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--no-proxy-server']});t.after(()=>browser.close());const context=await browser.newContext({serviceWorkers:'block',viewport:{width:390,height:844}});t.after(()=>context.close());const origin='http://127.0.0.1:'+server.address().port;
+  await context.route('**/*',route=>{const url=new URL(route.request().url());if(url.origin===origin&&route.request().method()==='GET')return route.continue();external.push(url.origin);return route.abort();});const page=await context.newPage();page.on('pageerror',error=>errors.push(error.message));
+  const call=(method,...args)=>page.evaluate(async({fixture,method,args})=>(await import(fixture))[method](...args),{fixture,method,args});
+  const check=(name,passed,detail)=>{checks.push({name,passed:!!passed,detail});assert.ok(passed,name);};await mkdir(folder,{recursive:true});
+  t.after(async()=>{for(const[path,digest]of Object.entries(fingerprints))assert.equal(hash(await readFile(resolve('.'+path))),digest,path+' changed during check');await writeFile(folder+'/student-detail-reading-'+run+'.json',JSON.stringify({schema:'kdl.student-detail-reading-checks.v1',checks,fingerprints,screenshots,errors,external,passed:checks.length>0&&checks.every(c=>c.passed)&&errors.length===0&&external.length===0,scope:'real Chrome components and CSS; fictional content; no API mic or production'},null,2));});
+  for(const width of[320,390,430]){await page.setViewportSize({width,height:844});await page.goto(origin);await call('mount');const opened=await call('open'),samples=await call('sampleOpening'),view=samples.final;
+    check(width+' actual shared Reka dialog uses the one phone host without a native dialog fallback',opened.actualHost&&opened.role==='dialog'&&opened.nativeDialogs===0);
+    check(width+' detail keeps the exact original physical card',opened.same&&view.same);
+    check(width+' reading header and text retain deliberate horizontal insets',view.headerInset>=15&&view.textInset>=24&&view.textRightInset>=24,view);
+    check(width+' settled reading text leaves 3D compositing and blur behind',view.reading==='flat'&&view.rotorTransform==='none'&&view.rotorStyle==='flat'&&view.backTransform==='none'&&view.filter==='none');
+    check(width+' entry still visibly grows and turns through the original card back',samples.samples.some(s=>s.rotation<-.7)&&samples.samples.some(s=>s.rotation>.2)&&Math.max(...samples.samples.map(s=>s.rect.width))-Math.min(...samples.samples.map(s=>s.rect.width))>30);
+    check(width+' detail remains inside the visible single screen',view.dialog.left>=-1&&view.dialog.right<=width+1&&view.dialog.top>=-1&&view.dialog.bottom<=844+1);
+    const name='student-detail-'+width+'-'+run+'.png';await page.screenshot({path:folder+'/'+name,fullPage:true});screenshots.push(name);const closed=await call('close');check(width+' reverse flip restores same original card with no start jump',closed.same&&closed.focus&&closed.jump<1.5&&closed.samples.some(s=>s.rotation>.4));await call('destroy');}
+  await page.setViewportSize({width:1000,height:980});await page.goto(origin);await page.evaluate(installNuxtPhonePreview,'observer');await call('mount');await call('open');const preview=await call('read');check('centered phone preview retains insets and an untransformed text plane',preview.reading==='flat'&&preview.headerInset>=15&&preview.textInset>=24);
+  const phone=await page.getByTestId('preview-phone').boundingBox();check('phone frame remains horizontally and vertically centered',Math.abs(phone.x+phone.width/2-500)<2&&Math.abs(phone.y+phone.height/2-490)<2);
+  const screen=await page.locator('#app').boundingBox();check('top-layer student detail stays inside the actual phone screen instead of covering its frame',preview.dialog.left>=screen.x&&preview.dialog.right<=screen.x+screen.width&&preview.dialog.top>=screen.y&&preview.dialog.bottom<=screen.y+screen.height);
+  const framed='student-detail-phone-frame-'+run+'.png';await page.screenshot({path:folder+'/'+framed,fullPage:true});screenshots.push(framed);await call('close');await call('destroy');assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+  await page.setViewportSize({width:390,height:844});await page.goto(origin);await call('mount');await call('open');await page.waitForTimeout(90);const reversed=await call('close');check('closing while expansion is still running preserves its sampled pose and original node',reversed.same&&reversed.jump<1.5);await call('destroy');
+  await page.emulateMedia({reducedMotion:'reduce'});await page.goto(origin);await call('mount');await call('open');const reduced=await call('read');check('reduced motion retains the same readable flat back and original inset',reduced.reading==='flat'&&reduced.headerInset>=15&&reduced.same);check('reduced-motion close preserves the exact original card',(await call('close')).same);await call('destroy');assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
+});

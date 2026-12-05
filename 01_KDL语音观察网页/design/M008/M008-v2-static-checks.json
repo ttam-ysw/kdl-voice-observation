@@ -1,0 +1,116 @@
+{
+  "kind": "static-design-check-only",
+  "artifacts": [
+    {
+      "file": "M008-v2-主要界面.png",
+      "width": 1120,
+      "height": 1136
+    },
+    {
+      "file": "M008-v2-状态与导出.png",
+      "width": 1120,
+      "height": 1136
+    }
+  ],
+  "logoSha256": "225e09df683ae42b6065b7171125ab48dce2f756c4b81a4956ef52efa4a7c095",
+  "contrastChecks": [
+    {
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 15.94,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "text",
+      "bg": "canvas",
+      "ratio": 14.97,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "textSecondary",
+      "bg": "canvas",
+      "ratio": 6.06,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "textSecondary",
+      "bg": "surface",
+      "ratio": 6.46,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "surface",
+      "bg": "primary",
+      "ratio": 5.94,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "surface",
+      "bg": "recording",
+      "ratio": 6.57,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "success",
+      "bg": "successSoft",
+      "ratio": 5.92,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "warning",
+      "bg": "warningSoft",
+      "ratio": 5.8,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "danger",
+      "bg": "dangerSoft",
+      "ratio": 5.93,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "disabledText",
+      "bg": "disabledBg",
+      "ratio": 5.29,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "borderStrong",
+      "bg": "surface",
+      "ratio": 3.74,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "fg": "borderStrong",
+      "bg": "canvas",
+      "ratio": 3.51,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "fg": "focus",
+      "bg": "surface",
+      "ratio": 5.98,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "fg": "focus",
+      "bg": "canvas",
+      "ratio": 5.62,
+      "min": 3,
+      "pass": true
+    }
+  ]
+}

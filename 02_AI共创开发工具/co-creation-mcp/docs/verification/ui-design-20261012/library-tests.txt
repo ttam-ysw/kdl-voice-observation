@@ -1,0 +1,52 @@
+
+> test
+> node --test scripts/library.test.mjs
+
+✔ 35 original assets, exactly two content categories (1.5031ms)
+✔ unchanged deployed source: tokens.css (4.3054ms)
+✔ unchanged deployed source: styles.css (1.4844ms)
+✔ unchanged deployed source: observation.css (1.3071ms)
+✔ unchanged deployed source: export.css (2.0802ms)
+✔ unchanged deployed source: interaction.css (1.2685ms)
+✔ unchanged deployed source: m011.css (1.1653ms)
+✔ unchanged deployed source: fixed-layout.css (1.0469ms)
+✔ unchanged deployed source: m012.css (1.1785ms)
+✔ unchanged deployed source: m014.css (1.1951ms)
+✔ unchanged deployed source: m015.css (1.0721ms)
+✔ unchanged deployed source: m019.css (1.1038ms)
+✔ unchanged deployed source: m021.css (0.9878ms)
+✔ unchanged deployed source: m016.css (1.0837ms)
+✔ unchanged deployed source: m017.css (0.9213ms)
+✔ unchanged deployed source: m018.css (0.7934ms)
+✔ unchanged deployed source: brand-asset.js (1.0254ms)
+✔ unchanged deployed source: assets/kdl-logo-hd.png (2.4236ms)
+✔ unchanged deployed source: components.js (1.4921ms)
+✔ unchanged deployed source: home-page.js (1.1618ms)
+✔ unchanged deployed source: m021-workspace.js (12.4289ms)
+✔ unchanged deployed source: m021-dialog.js (12.1308ms)
+✔ unchanged deployed source: compact-dialog.js (10.7431ms)
+✔ unchanged deployed source: home-intro.js (10.5795ms)
+✔ unchanged deployed source: motion-tokens.js (1.4327ms)
+✔ unchanged deployed source: interaction-tokens.js (1.282ms)
+✔ unchanged deployed source: interaction-motion.js (12.0732ms)
+✔ unchanged deployed source: letter-flight.js (1.8941ms)
+✔ unchanged deployed source: history-popover-motion.js (11.5732ms)
+✔ unchanged deployed source: m021-recorder.js (11.037ms)
+✔ unchanged deployed source: m021-paint.js (13.0973ms)
+✔ unchanged deployed source: m021-paint-card.js (1.4118ms)
+✔ unchanged deployed source: m021-pigment-mesh.js (10.8385ms)
+✔ unchanged deployed source: m021-capture-rules.js (1.0288ms)
+✔ unchanged deployed source: m021-record-exit.js (9.629ms)
+✔ unchanged deployed source: m021-edit-reveal.js (10.2583ms)
+✔ JS imports and logo dependency close over the snapshot (4.6396ms)
+✔ sample preserves the exact deployed stylesheet order (0.7186ms)
+✔ export restores dependencies without modifying originals or overwriting an existing directory (225.175ms)
+✔ only allowlisted local assets served; writes, traversal and business services denied (398.6428ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 864.8409

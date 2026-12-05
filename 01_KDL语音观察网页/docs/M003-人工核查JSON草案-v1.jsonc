@@ -1,0 +1,462 @@
+// M003 人工核查 JSON 草案 v1.4
+// 说明：这是 JSONC（带中文注释的 JSON），用于人工审查，不是最终供程序直接读取的严格 JSON。
+// 正式实现时保留英文键名和英文枚举值，删除所有 // 中文注释。
+// 本例是一节已经结束的课堂，故 activeCapture=null、pendingCaptures=[]；正在录音和后台待识别结构见配套中文说明。
+// 本例覆盖：正常识别、异常后手打、过短后手打、无原音手打特例、25秒受控停止、修改/撤销/恢复历史。
+
+{
+  "schemaVersion": "1.3", // schemaVersion：数据结构版本；1.3：新增原音导出确认、7天提醒和本地删除状态
+  "errorCatalogVersion": "1.1", // errorCatalogVersion：错误码目录版本；1.1：支持待处理清单和问题解决事件
+
+  "observationContext": { // observationContext：整场观察共用的信息，开始观察后锁定
+    "observer": "zls", // observer：观察者姓名的拼音简称
+    "observationTarget": "黄3" // observationTarget：颜色加阿拉伯数字编号
+  },
+
+  "configSnapshot": { // configSnapshot：本节课开始时从统一设置中心复制的规则
+    "configVersion": "capture-policy-1.0", // configVersion：设置结构版本
+    "minValidDurationMs": 800, // minValidDurationMs：最低有效录音时长；800毫秒=0.8秒
+    "maxCaptureDurationMs": 25000, // maxCaptureDurationMs：单条最长时长；25000毫秒=25秒
+    "audioCleanupReminderDays": 7, // audioCleanupReminderDays：用户确认两份导出可打开后，第7天提醒清理
+    "autoDeleteLocalAudio": false // autoDeleteLocalAudio：false：网页永不按天数自动删除原音
+  },
+
+  "session": { // session：本次完整课堂观察的整体状态
+    "sessionId": "20260903-102000-A7F3", // sessionId：唯一的本次课堂编号，也是所有记录和音频编号的前缀
+    "sessionStatus": "ended", // sessionStatus：ended：全部未完成事项解决后已封存
+    "recorderReadinessStatus": "ready", // recorderReadinessStatus：开始前自检已通过
+    "contextLockedAt": "2026-09-03T10:20:00+08:00", // contextLockedAt：观察者和观察对象开始锁定的时间
+    "startedAt": "2026-09-03T10:20:00+08:00", // startedAt：本次观察开始时间
+    "endedAt": "2026-09-03T10:40:00+08:00", // endedAt：全部未完成事项清空后的结束时间
+    "updatedAt": "2026-09-03T10:42:00+08:00", // updatedAt：本地状态最近更新时间
+    "endEligibility": { // endEligibility：点击结束时由程序计算的硬门槛结果
+      "canEnd": true, // canEnd：true：没有录音、保存、转写、手打或重录待处理
+      "pendingItems": [] // pendingItems：尚未完成事项；为空才允许结束
+    },
+    "activeCapture": null, // activeCapture：当前正在录制或等待用户操作的唯一观察；null：当前没有前台草稿
+    "pendingCaptures": [], // pendingCaptures：已安全保存、正在后台识别或等待按顺序归档的观察；会话结束时必须为空
+    "errorCode": null, // errorCode：当前最需要先处理的问题；null：没有当前问题
+    "activeIssues": [], // activeIssues：所有仍未解决的问题；为空才可没有主错误
+    "errorHistory": [] // errorHistory：只追加的会话级问题发生/解决历史
+  },
+
+  "records": [ // records：唯一正式账本区域；这里不能出现录音中、保存中或等待选择的草稿
+    {
+      "recordId": "20260903-102000-A7F3-record-001", // recordId：带课堂编号前缀的稳定编号
+      "finalizeId": "20260903-102000-A7F3-finalize-001", // finalizeId：刷新恢复时防止同一观察归档两次的唯一存根
+      "sourceAttemptId": "20260903-102000-A7F3-capture-001-01", // sourceAttemptId：最终被选作原音的录音尝试
+      "captureOrder": 1, // captureOrder：按下录音时取得的采集顺序；防止识别返回先后打乱课堂顺序
+      "captureAttemptHistory": [ // captureAttemptHistory：归档后保留尝试元数据；不在这里保存临时音频本身
+        { "attemptId": "20260903-102000-A7F3-capture-001-01", "attemptSequence": 1, "outcome": "selected_as_source", "temporaryAudioDisposition": "promoted_to_formal_audio" }
+      ],
+      "sequence": 1, // sequence：页面显示“第1条”
+      "capturedAt": "2026-09-03T10:25:31+08:00", // capturedAt：该次录音成功开始时间
+      "captureStatus": "completed", // captureStatus：正常完成录音
+      "endReason": "released", // endReason：用户正常松手
+      "audioIntegrity": "complete", // audioIntegrity：音频完整、可播放且回读一致
+      "captureResolution": "not_required", // captureResolution：不需要异常后二选一处理
+      "needsReview": false, // needsReview：归档后没有明确技术复核风险
+      "reviewReasons": [], // reviewReasons：复核原因；needsReview=false时必须为空
+      "recordStorageStatus": "saved", // recordStorageStatus：正式记录已安全保存并回读
+      "audioStorageStatus": "saved", // audioStorageStatus：原音已安全保存并回读
+      "audioEvidenceStatus": "present_local", // audioEvidenceStatus：原音当前仍在本机网页中
+      "transcriptionStatus": "completed", // transcriptionStatus：首次原始转写已保存
+      "audioId": "20260903-102000-A7F3-audio-001", // audioId：对应原音编号
+      "rawText": "黄三第一次没有接到球。", // rawText：第一次进入账本的原始转写，永不覆盖
+      "textSource": "asr", // textSource：asr：来自国产语音识别服务
+      "manualEntryReason": null, // manualEntryReason：不是手打，故为空
+      "editedText": "黄3第一次没有接到球。", // editedText：老师后来修正后的当前文字
+      "revisionHistory": [ // revisionHistory：每次修改只追加历史
+        {
+          "revisionId": "20260903-102000-A7F3-revision-001",
+          "action": "edit", // action：edit：修改文字
+          "occurredAt": "2026-09-03T10:26:10+08:00",
+          "beforeText": "黄三第一次没有接到球。",
+          "afterText": "黄3第一次没有接到球。"
+        }
+      ],
+      "revoked": false, // revoked：当前有效
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": []
+    },
+
+    {
+      "recordId": "20260903-102000-A7F3-record-002",
+      "finalizeId": "20260903-102000-A7F3-finalize-002",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-002-01",
+      "captureOrder": 2,
+      "captureAttemptHistory": [
+        { "attemptId": "20260903-102000-A7F3-capture-002-01", "attemptSequence": 1, "outcome": "selected_as_source", "temporaryAudioDisposition": "promoted_to_formal_audio" }
+      ],
+      "sequence": 2,
+      "capturedAt": "2026-09-03T10:27:08+08:00",
+      "captureStatus": "interrupted", // captureStatus：当时异常中断，但用户后来已手打确认
+      "endReason": "page_hidden", // endReason：录音时页面进入后台
+      "audioIntegrity": "partial", // audioIntegrity：取得可播放但可能被截断的片段
+      "captureResolution": "manual_entry", // captureResolution：用户已用手动输入解决
+      "needsReview": false, // needsReview：已完整归档且没有剩余技术复核信号
+      "reviewReasons": [],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "skipped_by_user", // transcriptionStatus：用户选择手打，没有把异常音频送去识别
+      "audioId": "20260903-102000-A7F3-audio-002",
+      "rawText": "黄三第二次接球成功。", // rawText：首次确认的手动输入原文
+      "textSource": "manual", // textSource：manual：由用户手动输入
+      "manualEntryReason": "capture_interrupted", // manualEntryReason：原因是录音异常中断
+      "editedText": null,
+      "revisionHistory": [ // 示例：撤销后又恢复，原文和原音都没有删除
+        {
+          "revisionId": "20260903-102000-A7F3-revision-002",
+          "action": "revoke", // action：revoke：撤销这条记录
+          "occurredAt": "2026-09-03T10:28:00+08:00",
+          "previousRevoked": false,
+          "nextRevoked": true
+        },
+        {
+          "revisionId": "20260903-102000-A7F3-revision-003",
+          "action": "restore", // action：restore：恢复这条记录
+          "occurredAt": "2026-09-03T10:28:20+08:00",
+          "previousRevoked": true,
+          "nextRevoked": false
+        }
+      ],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [ // 同一个问题先发生、后解决，两件事都只追加保留
+        {
+          "eventId": "20260903-102000-A7F3-error-002-01",
+          "issueId": "20260903-102000-A7F3-issue-002-01",
+          "eventType": "raised", // eventType：raised：问题发生
+          "code": "LIFECYCLE_PAGE_HIDDEN",
+          "scope": "record",
+          "phase": "capture",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:27:10+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-002-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-002-02",
+          "issueId": "20260903-102000-A7F3-issue-002-01",
+          "eventType": "resolved", // eventType：resolved：用户手打确认后问题解决
+          "code": "LIFECYCLE_PAGE_HIDDEN",
+          "scope": "record",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:27:35+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-002-01",
+          "resolution": "manual_entry_confirmed"
+        }
+      ]
+    },
+
+    {
+      "recordId": "20260903-102000-A7F3-record-003",
+      "finalizeId": "20260903-102000-A7F3-finalize-003",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-003-01",
+      "captureOrder": 3,
+      "captureAttemptHistory": [
+        { "attemptId": "20260903-102000-A7F3-capture-003-01", "attemptSequence": 1, "outcome": "selected_as_source", "temporaryAudioDisposition": "promoted_to_formal_audio" }
+      ],
+      "sequence": 3,
+      "capturedAt": "2026-09-03T10:29:15+08:00",
+      "captureStatus": "completed",
+      "endReason": "released",
+      "audioIntegrity": "complete",
+      "captureResolution": "manual_entry",
+      "needsReview": false,
+      "reviewReasons": [],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "skipped_by_user",
+      "audioId": "20260903-102000-A7F3-audio-003",
+      "rawText": "黄3抢断。",
+      "textSource": "manual",
+      "manualEntryReason": "audio_too_short", // audio_too_short：实测0.65秒，低于本节课0.8秒设置
+      "editedText": null,
+      "revisionHistory": [],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-003-01",
+          "issueId": "20260903-102000-A7F3-issue-003-01",
+          "eventType": "raised",
+          "code": "AUDIO_TOO_SHORT",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:29:16+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-003-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-003-02",
+          "issueId": "20260903-102000-A7F3-issue-003-01",
+          "eventType": "resolved",
+          "code": "AUDIO_TOO_SHORT",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:29:40+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-003-01",
+          "resolution": "manual_entry_confirmed"
+        }
+      ]
+    },
+
+    {
+      "recordId": "20260903-102000-A7F3-record-004",
+      "finalizeId": "20260903-102000-A7F3-finalize-004",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-004-01",
+      "captureOrder": 4,
+      "captureAttemptHistory": [
+        { "attemptId": "20260903-102000-A7F3-capture-004-01", "attemptSequence": 1, "outcome": "selected_without_audio", "temporaryAudioDisposition": "no_audio_created" }
+      ],
+      "sequence": 4,
+      "capturedAt": "2026-09-03T10:31:05+08:00",
+      "captureStatus": "failed", // captureStatus：录音没有得到可播放原音；这是已确认的唯一放行特例
+      "endReason": "recorder_error",
+      "audioIntegrity": "missing",
+      "captureResolution": "manual_entry",
+      "needsReview": true, // needsReview：已经正式归档，但必须提醒以后无法听原音复核
+      "reviewReasons": ["audio_evidence_missing"],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "missing",
+      "audioEvidenceStatus": "missing_from_capture", // 录音时从未取得原音，不等同于导出后主动删除
+      "transcriptionStatus": "not_applicable",
+      "audioId": null, // audioId：没有原音就必须为空，不创建虚假编号
+      "rawText": "黄3完成一次传球。",
+      "textSource": "manual",
+      "manualEntryReason": "audio_unavailable",
+      "editedText": null,
+      "revisionHistory": [],
+      "revoked": false,
+      "errorCode": null, // 用户已确认按特例归档，故没有仍待处理的主错误
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-004-01",
+          "issueId": "20260903-102000-A7F3-issue-004-01",
+          "eventType": "raised",
+          "code": "RECORDER_NO_DATA",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "error",
+          "occurredAt": "2026-09-03T10:31:06+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-004-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-004-02",
+          "issueId": "20260903-102000-A7F3-issue-004-01",
+          "eventType": "resolved",
+          "code": "RECORDER_NO_DATA",
+          "scope": "audio",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:31:35+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-004-01",
+          "resolution": "manual_entry_without_audio_confirmed"
+        }
+      ]
+    },
+
+    {
+      "recordId": "20260903-102000-A7F3-record-005",
+      "finalizeId": "20260903-102000-A7F3-finalize-005",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-005-02", // 第1次异常后重录，最终采用第2次
+      "captureOrder": 5,
+      "captureAttemptHistory": [
+        { "attemptId": "20260903-102000-A7F3-capture-005-01", "attemptSequence": 1, "outcome": "superseded_after_rerecord", "endReason": "pointer_cancelled", "audioIntegrity": "partial", "temporaryAudioDisposition": "deleted_after_formal_archive" },
+        { "attemptId": "20260903-102000-A7F3-capture-005-02", "attemptSequence": 2, "outcome": "selected_as_source", "endReason": "max_duration_reached", "audioIntegrity": "complete", "temporaryAudioDisposition": "promoted_to_formal_audio" }
+      ],
+      "sequence": 5,
+      "capturedAt": "2026-09-03T10:33:00+08:00",
+      "captureStatus": "completed", // captureStatus：25秒由程序受控停止并取得完整音频
+      "endReason": "max_duration_reached",
+      "audioIntegrity": "complete",
+      "captureResolution": "not_required",
+      "needsReview": true, // needsReview：可能有尾句被25秒边界截断，需要课后听原音核对
+      "reviewReasons": ["max_duration_reached"],
+      "recordStorageStatus": "saved",
+      "audioStorageStatus": "saved",
+      "audioEvidenceStatus": "present_local",
+      "transcriptionStatus": "completed",
+      "audioId": "20260903-102000-A7F3-audio-005",
+      "rawText": "黄3连续完成传球并回到防守位置。",
+      "textSource": "asr",
+      "manualEntryReason": null,
+      "editedText": null,
+      "revisionHistory": [],
+      "revoked": false,
+      "errorCode": null,
+      "activeIssues": [],
+      "errorHistory": [
+        {
+          "eventId": "20260903-102000-A7F3-error-005-01",
+          "issueId": "20260903-102000-A7F3-issue-005-01",
+          "eventType": "raised",
+          "code": "INPUT_POINTER_CANCELLED",
+          "scope": "record",
+          "phase": "capture",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:32:20+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-01"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-005-02",
+          "issueId": "20260903-102000-A7F3-issue-005-01",
+          "eventType": "resolved",
+          "code": "INPUT_POINTER_CANCELLED",
+          "scope": "record",
+          "phase": "capture",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:32:50+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-01",
+          "resolution": "rerecorded_successfully"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-005-03",
+          "issueId": "20260903-102000-A7F3-issue-005-02",
+          "eventType": "raised",
+          "code": "RECORDER_MAX_DURATION_REACHED",
+          "scope": "record",
+          "phase": "finalize",
+          "severity": "warning",
+          "occurredAt": "2026-09-03T10:33:25+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-02"
+        },
+        {
+          "eventId": "20260903-102000-A7F3-error-005-04",
+          "issueId": "20260903-102000-A7F3-issue-005-02",
+          "eventType": "resolved",
+          "code": "RECORDER_MAX_DURATION_REACHED",
+          "scope": "record",
+          "phase": "finalize",
+          "severity": "info",
+          "occurredAt": "2026-09-03T10:33:29+08:00",
+          "attemptId": "20260903-102000-A7F3-capture-005-02",
+          "resolution": "archived_with_review_reason"
+        }
+      ]
+    }
+  ],
+
+  "audioAssets": [ // audioAssets：实际存在的原音索引；第4条无原音，因此这里没有伪造第4份音频
+    {
+      "audioId": "20260903-102000-A7F3-audio-001",
+      "recordId": "20260903-102000-A7F3-record-001",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-001-01",
+      "storageKey": "audio/20260903-102000-A7F3/audio-001",
+      "localAvailability": "present", // localAvailability：原音Blob当前仍可在本机读取
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/webm;codecs=opus",
+      "fileExtension": "webm",
+      "byteLength": 124800,
+      "durationMs": 4200,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-001.webm"
+    },
+    {
+      "audioId": "20260903-102000-A7F3-audio-002",
+      "recordId": "20260903-102000-A7F3-record-002",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-002-01",
+      "storageKey": "audio/20260903-102000-A7F3/audio-002",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/webm;codecs=opus",
+      "fileExtension": "webm",
+      "byteLength": 58400,
+      "durationMs": 1900,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-002.webm"
+    },
+    {
+      "audioId": "20260903-102000-A7F3-audio-003",
+      "recordId": "20260903-102000-A7F3-record-003",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-003-01",
+      "storageKey": "audio/20260903-102000-A7F3/audio-003",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/mp4",
+      "fileExtension": "m4a",
+      "byteLength": 16800,
+      "durationMs": 650,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-003.m4a"
+    },
+    {
+      "audioId": "20260903-102000-A7F3-audio-005",
+      "recordId": "20260903-102000-A7F3-record-005",
+      "sourceAttemptId": "20260903-102000-A7F3-capture-005-02",
+      "storageKey": "audio/20260903-102000-A7F3/audio-005",
+      "localAvailability": "present",
+      "deletedAt": null,
+      "deletionReason": null,
+      "mimeType": "audio/webm;codecs=opus",
+      "fileExtension": "webm",
+      "byteLength": 716000,
+      "durationMs": 25000,
+      "checksum": null,
+      "exportedFileName": "20260903-102000-A7F3-record-005.webm"
+    }
+  ],
+
+  "exportManifest": { // exportManifest：第一份账本内的固定清单，不预言第二份音频是否下载成功
+    "exportSetId": "20260903-102000-A7F3-export-001", // exportSetId：两份文件共同的“本批导出编号”
+    "ledgerSnapshotId": "20260903-102000-A7F3-ledger-snapshot-001", // ledgerSnapshotId：这次账本快照编号
+    "snapshotCreatedAt": "2026-09-03T10:41:00+08:00",
+    "audioInventory": [ // audioInventory：每条记录应有何种原音证据
+      { "recordId": "20260903-102000-A7F3-record-001", "audioId": "20260903-102000-A7F3-audio-001", "expectedFileName": "20260903-102000-A7F3-record-001.webm", "evidenceStatus": "present" },
+      { "recordId": "20260903-102000-A7F3-record-002", "audioId": "20260903-102000-A7F3-audio-002", "expectedFileName": "20260903-102000-A7F3-record-002.webm", "evidenceStatus": "present" },
+      { "recordId": "20260903-102000-A7F3-record-003", "audioId": "20260903-102000-A7F3-audio-003", "expectedFileName": "20260903-102000-A7F3-record-003.m4a", "evidenceStatus": "present" },
+      { "recordId": "20260903-102000-A7F3-record-004", "audioId": null, "expectedFileName": null, "evidenceStatus": "missing_by_confirmed_exception" },
+      { "recordId": "20260903-102000-A7F3-record-005", "audioId": "20260903-102000-A7F3-audio-005", "expectedFileName": "20260903-102000-A7F3-record-005.webm", "evidenceStatus": "present" }
+    ]
+  },
+
+  "exportRuntime": { // exportRuntime：只保存在当前手机网页本地，不写进已经导出的账本快照
+    "localOnly": true, // localOnly：提醒程序本区不能进入第一份账本
+    "exportSetId": "20260903-102000-A7F3-export-001",
+    "status": "completed", // status：completed：网页本地确认两份文件都已交给下载或分享
+    "ledger": {
+      "deliveryStatus": "handed_off",
+      "fileName": "KDL-20260903-102000-A7F3-ledger.zip", // 已确认：第一次下载为账本ZIP，内含TXT与JSON
+      "contains": ["ledger.txt", "ledger.json"],
+      "createdAt": "2026-09-03T10:41:00+08:00"
+    },
+    "audio": {
+      "deliveryStatus": "handed_off",
+      "fileName": "KDL-20260903-102000-A7F3-audio.zip", // 已确认：第二次下载为原音ZIP，内含原音与音频索引
+      "contains": [
+        "20260903-102000-A7F3-record-001.webm",
+        "20260903-102000-A7F3-record-002.webm",
+        "20260903-102000-A7F3-record-003.m4a",
+        "20260903-102000-A7F3-record-005.webm",
+        "audio-index.json"
+      ],
+      "createdAt": "2026-09-03T10:42:00+08:00"
+    }
+  },
+
+  "retentionRuntime": { // retentionRuntime：本机原音保留和删除进度；不写入已经导出的旧账本快照
+    "localOnly": true,
+    "exportConfirmation": {
+      "status": "confirmed", // status：confirmed：用户已确认账本包和音频包都能打开
+      "exportSetId": "20260903-102000-A7F3-export-001",
+      "confirmedAt": "2026-09-03T10:45:00+08:00",
+      "confirmationMethod": "user_confirmed_files_openable"
+    },
+    "cleanupReminderAt": "2026-09-10T10:45:00+08:00", // 从用户确认时起7天
+    "cleanupReminderStatus": "not_due", // not_due：尚未到提醒时间；到期只提醒，不自动删除
+    "cleanupReminderDelivery": "in_app_on_next_open", // 第一版不申请系统通知；下次打开网页或进入已结束课堂列表时检查并显示
+    "localAudioDeletionStatus": "not_deleted", // not_deleted：本节课原音仍在本机
+    "audioDeletionHistory": [] // 删除后只追加时间、方式和对应导出批次
+  }
+}

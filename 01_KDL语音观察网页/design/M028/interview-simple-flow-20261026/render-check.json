@@ -1,0 +1,574 @@
+{
+  "date": "2026-10-26",
+  "scope": "OFFLINE_DESIGN_PROTOTYPE_ONLY",
+  "realMicrophone": false,
+  "realAudio": false,
+  "cloudCalls": false,
+  "applicationUpdated": false,
+  "tests": [
+    {
+      "name": "Exception board keeps unknown text distinct from saved audio",
+      "passed": true
+    },
+    {
+      "name": "33 state/viewport layouts contain fixed footers and no outer overflow",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Visible buttons/select controls use at least 44px hit areas",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Consecutive teacher and student utterances render as two groups",
+      "passed": true
+    },
+    {
+      "name": "Another utterance by the same speaker retains two groups",
+      "passed": true
+    },
+    {
+      "name": "Speaker change opens exactly one additional group",
+      "passed": true
+    },
+    {
+      "name": "Returning to an earlier speaker does not merge across another speaker",
+      "passed": true
+    },
+    {
+      "name": "Pause changes primary action to continue and exposes playback",
+      "passed": true
+    },
+    {
+      "name": "Editing one utterance leaves its adjacent utterance unchanged",
+      "passed": true
+    },
+    {
+      "name": "Playback from live conversation returns to paused, without auto resume",
+      "passed": true
+    },
+    {
+      "name": "End leads to one archive/export page with explicit content selection",
+      "passed": true
+    },
+    {
+      "name": "Recovery returns to paused, no automatic microphone restart",
+      "passed": true
+    },
+    {
+      "name": "Unknown transcript only offers replay after reconciliation, with fee notice",
+      "passed": true
+    },
+    {
+      "name": "Unknown transcript does not show all text as saved",
+      "passed": true
+    },
+    {
+      "name": "Modal keyboard focus stays inside the sheet",
+      "passed": true
+    },
+    {
+      "name": "Modal tab cycles to the close control",
+      "passed": true
+    },
+    {
+      "name": "Escape returns to paused conversation",
+      "passed": true
+    },
+    {
+      "name": "Admin opens materials view without capture control",
+      "passed": true
+    },
+    {
+      "name": "Admin returns to its own materials list",
+      "passed": true
+    },
+    {
+      "name": "11 production interview components remain byte-identical",
+      "passed": true
+    },
+    {
+      "name": "No script errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No external network requests",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "layouts": [
+    {
+      "screen": "recording",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "paused",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "edit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "list",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "ended",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "archive",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "offline",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "recovery",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "admin",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "transcript",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "leave",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "recording",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "paused",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "edit",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "list",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "ended",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "archive",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "offline",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "recovery",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "admin",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "transcript",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "leave",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "width": 320,
+      "height": 568,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "recording",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "paused",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "edit",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "list",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "ended",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "archive",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "offline",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "recovery",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "admin",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "transcript",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    },
+    {
+      "screen": "leave",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "width": 430,
+      "height": 932,
+      "outerOverflow": false,
+      "footerInside": true,
+      "sheetInside": true,
+      "badWidth": [],
+      "hitTargets": []
+    }
+  ],
+  "errors": [],
+  "externalRequests": 0,
+  "screens": 11,
+  "boards": [
+    "01-main-flow.png",
+    "02-materials-flow.png",
+    "03-exception-states.png"
+  ]
+}

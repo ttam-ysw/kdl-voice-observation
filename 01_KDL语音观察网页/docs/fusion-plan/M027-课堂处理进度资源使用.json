@@ -1,0 +1,11 @@
+{
+  "goalId": "M027",
+  "targets": [
+    "01_KDL语音观察网页/app/frontend/fusion-processing-panel.js",
+    "01_KDL语音观察网页/app/frontend/fusion-processing.css",
+    "01_KDL语音观察网页/app/frontend/fusion-card-portal.js",
+    "01_KDL语音观察网页/app/frontend/fusion-record-detail.js"
+  ],
+  "adjustments": ["沿用手机卡牌v1工作台入口和既有复核浮层动效，新增处理进度列表、筛选和回到来源入口；冻结基准不改"],
+  "verificationRefs": ["01_KDL语音观察网页/app/evidence/m027-processing-progress-20261003/browser-report.json"]
+}

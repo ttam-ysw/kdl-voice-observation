@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "note": "Fill only with fictional or explicitly authorized fixed-set results. Use the same audio bytes for all three arms.",
+  "samples": [
+    {
+      "id": "fictional-kdl-01",
+      "reference": "全体验中采用学练赛评。",
+      "targets": ["全体验", "学练赛评"],
+      "audioPath": null,
+      "audioSha256": null,
+      "baseline": {"status": "failed"},
+      "model": {"status": "failed"},
+      "hotwords": {"status": "failed"}
+    }
+  ]
+}

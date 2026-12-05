@@ -1,0 +1,38 @@
+{
+  "measuredAt": "2026-09-06T16:00:27.722Z",
+  "goalId": "M011",
+  "revision": 240,
+  "units": "JSON character count plus text character count; not tokenizer tokens or quota percent",
+  "snapshotRead": {
+    "before": {
+      "structuredChars": 7094,
+      "textChars": 152,
+      "totalChars": 7246
+    },
+    "after": {
+      "structuredChars": 1627,
+      "textChars": 314,
+      "totalChars": 1941
+    },
+    "totalReductionPercent": 73.2
+  },
+  "mutationReceipt": {
+    "before": {
+      "structuredChars": 7440,
+      "textChars": 227,
+      "totalChars": 7667
+    },
+    "after": {
+      "structuredChars": 1973,
+      "textChars": 389,
+      "totalChars": 2362
+    },
+    "totalReductionPercent": 69.2
+  },
+  "detail": {
+    "structuredChars": 7754,
+    "textChars": 6561,
+    "totalChars": 14315
+  },
+  "productionWrites": false
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "kdl.preview.interview-ui-review.v1",
+  "oldManifest": "ea820ee86c06582737ca333179b654b8d25a49bfe59f355379d132180ad9cfa9",
+  "newManifest": "7402f796f2a8eb4654dc29f4557c5891680ef7f89e72e1e625ac99d843e44f15",
+  "addedSchema": [],
+  "compatibilityUnchanged": true,
+  "legacyUnchanged": true,
+  "changes": {
+    "api": [],
+    "frontend": [
+      "frontend-pilot/src/components/InterviewConversation.vue",
+      "frontend-pilot/src/services/interview-conversation.ts"
+    ]
+  }
+}

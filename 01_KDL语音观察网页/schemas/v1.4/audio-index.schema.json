@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kdl.example/schemas/v1.4/audio-index.schema.json",
+  "title": "M014 1.4 M006 原音包索引",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocolVersion",
+    "sessionId",
+    "exportSetId",
+    "ledgerSnapshotId",
+    "ledgerFiles",
+    "packageComplete",
+    "items"
+  ],
+  "properties": {
+    "protocolVersion": {
+      "const": "M014-1"
+    },
+    "sessionId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exportSetId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ledgerSnapshotId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ledgerFiles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "账本.txt",
+        "账本.json"
+      ],
+      "properties": {
+        "账本.txt": {
+          "$ref": "ledger-snapshot.schema.json#/$defs/sha256"
+        },
+        "账本.json": {
+          "$ref": "ledger-snapshot.schema.json#/$defs/sha256"
+        }
+      }
+    },
+    "packageComplete": {
+      "type": "boolean"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recordId",
+        "audioId",
+        "expectedFileName",
+        "inclusion",
+        "byteLength",
+        "checksum",
+        "revoked"
+      ],
+      "properties": {
+        "recordId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audioId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "expectedFileName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9_-]+\\.[a-z0-9]+$"
+        },
+        "inclusion": {
+          "enum": [
+            "included",
+            "missing_by_confirmed_exception",
+            "unavailable_expected",
+            "included_unplayable"
+          ]
+        },
+        "byteLength": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "checksum": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "ledger-snapshot.schema.json#/$defs/sha256"
+            }
+          ]
+        },
+        "revoked": {
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "inclusion": {
+                "const": "missing_by_confirmed_exception"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "audioId": {
+                "type": "null"
+              },
+              "expectedFileName": {
+                "type": "null"
+              },
+              "byteLength": {
+                "type": "null"
+              },
+              "checksum": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "audioId": {
+                "type": "string"
+              },
+              "expectedFileName": {
+                "type": "string"
+              },
+              "byteLength": {
+                "type": "integer"
+              },
+              "checksum": {
+                "$ref": "ledger-snapshot.schema.json#/$defs/sha256"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

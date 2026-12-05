@@ -1,0 +1,6 @@
+@import "./m018.css";
+.m019-cleanup { margin-top: 16px; }
+.m019-cleanup p { overflow-wrap: anywhere; }
+.m019-cleanup button { min-height:48px; white-space:normal; margin-top:10px; }
+.m019-confirm { padding:12px; border:1px solid #d9a450; border-radius:16px; background:#fff7e6; }
+.m019-confirm[hidden] { display:none; }

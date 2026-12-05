@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.backend.json",
+  "compilerOptions": { "checkJs": false },
+  "files": ["scripts/nuxt-phone-rehearsal.mts"]
+}

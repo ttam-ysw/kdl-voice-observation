@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KDL 录音离线检查</title>
+<link rel="stylesheet" href="/m014-audio-check.css"><script type="module" src="/m014-audio-check.js"></script></head>
+<body><main><p class="eyebrow">KDL · 手机测试</p><h1>录音离线检查</h1>
+<p>先读取这台 iPhone 已保存的测试录音。选择后，只把这一条送到同一局域网的电脑检查；不会调用阿里云，不会修改原音或文字。</p>
+<p id="status" role="status">正在准备连接…</p>
+<button id="inspect">读取已保存录音</button><section id="selection" hidden>
+<label for="clips">选择要检查的录音</label><select id="clips"></select>
+<p id="details"></p><audio id="original" controls preload="none"></audio>
+<button id="check" disabled>在电脑上离线检查这条录音</button></section>
+<section id="result" hidden><h2>检查结果</h2><p id="conclusion"></p><pre id="report"></pre></section>
+<a class="back" href="/local-transcription.html">返回原来的记录页面</a><p class="note">排查期间识别服务已关闭；已保存的录音和文字仍在原地址。</p>
+</main></body></html>

@@ -1,0 +1,1264 @@
+{
+  "files": 12,
+  "localLinks": 233,
+  "errors": [],
+  "protectedFiles": [
+    {
+      "path": ".co-creation/workflow.json",
+      "sha256": "C3500E83BC7CD5B61E09FBFAA0C4168CA9018A6A2D4DE46CC1EAD49A38002DF5",
+      "after": "C3500E83BC7CD5B61E09FBFAA0C4168CA9018A6A2D4DE46CC1EAD49A38002DF5",
+      "unchanged": true
+    },
+    {
+      "path": ".co-creation/workflow.json.bak",
+      "sha256": "B6F9FBEE47DB33CEBE2729C41020A6E9C6CAF306825AAA1717538F2AE5EFDBFD",
+      "after": "B6F9FBEE47DB33CEBE2729C41020A6E9C6CAF306825AAA1717538F2AE5EFDBFD",
+      "unchanged": true
+    },
+    {
+      "path": ".co-creation/ui-resources.json",
+      "sha256": "43A4F3CA319AD708A159AA90AAE3918BE104E6AABC9A353136453D85C841536F",
+      "after": "43A4F3CA319AD708A159AA90AAE3918BE104E6AABC9A353136453D85C841536F",
+      "unchanged": true
+    },
+    {
+      "path": "02_AI共创开发工具/UI资源库/基准/当前UI基准.json",
+      "sha256": "C34374E6D9D69F69FB8FCB458A48902A625BE9D10405F5AFF4F91A34AA2C380A",
+      "after": "C34374E6D9D69F69FB8FCB458A48902A625BE9D10405F5AFF4F91A34AA2C380A",
+      "unchanged": true
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/dist/server.mjs",
+      "sha256": "F392A31BED9E87AF17649EE69C72517B58B10ED552714E12D89FBABB329A5F95",
+      "after": "F392A31BED9E87AF17649EE69C72517B58B10ED552714E12D89FBABB329A5F95",
+      "unchanged": true
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/package.json",
+      "sha256": "005140F10DF3AD74E96098A519AFB62F31EEC3133FA642F15BBFB09EBAE60639",
+      "after": "005140F10DF3AD74E96098A519AFB62F31EEC3133FA642F15BBFB09EBAE60639",
+      "unchanged": true
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/package-lock.json",
+      "sha256": "2DC8F703462EA2FDEBD62952942BD85E46062F028B078304A2D5B3AA6D42F51A",
+      "after": "2DC8F703462EA2FDEBD62952942BD85E46062F028B078304A2D5B3AA6D42F51A",
+      "unchanged": true
+    },
+    {
+      "path": "02_AI共创开发工具/co-creation-mcp/.mcp.json",
+      "sha256": "D4B60AD7E394C3CC122D5184C7022DDE971193BA116B74250CE5C19A657F51D9",
+      "after": "D4B60AD7E394C3CC122D5184C7022DDE971193BA116B74250CE5C19A657F51D9",
+      "unchanged": true
+    },
+    {
+      "path": "01_KDL语音观察网页/app/package.json",
+      "sha256": "14405F37F4F9300D8772F5305048AF9CF2BB853C5C44680510A7493E45545B8E",
+      "after": "14405F37F4F9300D8772F5305048AF9CF2BB853C5C44680510A7493E45545B8E",
+      "unchanged": true
+    },
+    {
+      "path": "01_KDL语音观察网页/app/package-lock.json",
+      "sha256": "0535E90F7079AB31DDD5F8BCE87952C8EC6C322EFEDBB47135473F4EEDC0343F",
+      "after": "0535E90F7079AB31DDD5F8BCE87952C8EC6C322EFEDBB47135473F4EEDC0343F",
+      "unchanged": true
+    },
+    {
+      "path": "01_KDL语音观察网页/app/.node-version",
+      "sha256": "7E8A2FA94951112B894A3DBE3D05EFEF5E9263741FA49125F0A70F40FEDAB4CC",
+      "after": "7E8A2FA94951112B894A3DBE3D05EFEF5E9263741FA49125F0A70F40FEDAB4CC",
+      "unchanged": true
+    },
+    {
+      "path": "01_KDL语音观察网页/app/dist-current-observation-nuxt/build-manifest.json",
+      "sha256": "CA163D8F5B6145759A90E9C64E35AA42019AA0E775420FCFE12311C45DBA4282",
+      "after": "CA163D8F5B6145759A90E9C64E35AA42019AA0E775420FCFE12311C45DBA4282",
+      "unchanged": true
+    }
+  ],
+  "protectedUnchanged": true,
+  "links": [
+    {
+      "file": "AGENTS.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "02_AI共创开发工具/WSL2-本机开发环境.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-助手虚拟宠物形象与动作重做-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-组件统一与观察助手实施-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/app/docs/ui-components.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6F批停写备份接管与详情修复-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6E批备份校验与隔离恢复闭环-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6D批停写核验与阻断收尾-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6C批旧客户端离线设备与外部写者纳管-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6B批安全停写首文确认与一致备份-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt前后端统一迁移实施方案-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第1批工作台与卡牌迁移-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt进入观察与统一弹窗修复-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/app/docs/nuxt-phase0-foundation.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第2A批短观察媒体与仓库迁移-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第2B批录音状态与分块恢复-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第2C批转写与任务恢复-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第2D批访谈与设备占用-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第3A批资料同步导出与剩余存储-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第3B批持久命令传输与控制器收口-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第3C批页面壳与运行装配迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4A批课堂协作后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4E批ASR接口与独立后台任务迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/app/docs/collection-worker.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第5批统一发布校验与回退-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/app/docs/collection-release.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6A批转写持久恢复与安全停写-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4D批证据与课堂提醒后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4C批访谈后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4B批共享资料后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/project-history/前端技术栈约定落实-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/app/docs/collection-backend-contract-v1.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/project-history/README.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "KDL语音观察网页-项目目标与实施计划.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-单屏层级与三色UI重做-20261013.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "exists": true
+    },
+    {
+      "file": "AGENTS.md",
+      "target": "01_KDL语音观察网页/docs/project-history/README.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "README.md",
+      "target": "项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6F批停写备份接管与详情修复-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6E批备份校验与隔离恢复闭环-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6D批停写核验与阻断收尾-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6C批旧客户端离线设备与外部写者纳管-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6B批安全停写首文确认与一致备份-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第6A批转写持久恢复与安全停写-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第5批统一发布校验与回退-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "KDL语音观察网页-项目目标与实施计划.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "AI共创开发日志.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/app/",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/体测登记/README.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/project-history/仓库资料分类索引.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/project-history/仓库整理说明-20261006.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4E批ASR接口与独立后台任务迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/app/docs/collection-worker.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4D批证据与课堂提醒后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4C批访谈后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4B批共享资料后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第4A批课堂协作后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt进入观察与统一弹窗修复-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt第1批工作台与卡牌迁移-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/app/docs/nuxt-phase0-foundation.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-前端试迁移-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本地课堂与资料详情迁移-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本地设置回顾进度迁移-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "01_KDL语音观察网页/app/docs/nuxt-phase0-foundation.md",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "target": "02_AI共创开发工具/WSL2-本机开发环境.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/体测登记/README.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/app/docs/ui-components.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/app/docs/ui-components.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/app/docs/collection-worker.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/app/docs/collection-release.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-Nuxt前后端统一迁移实施方案-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "AGENTS.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-访谈与原额度分类准备实现验证-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md#5-按阶段出现的专用访谈",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/project-history/有效决策索引.md#数据与恢复",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#16-暂缓称号功能",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "AGENTS.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/project-history/README.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/project-history/goals/",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/总体项目计划.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/project-history/goals/M027.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-同课材料共享与补同步实现验证-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/fusion-plan/M028-共享证据分类与来源定位实现验证-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/体测登记/README.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "01_KDL语音观察网页/docs/project-history/README.md",
+      "exists": true
+    },
+    {
+      "file": "KDL语音观察网页-项目目标与实施计划.md",
+      "target": "AGENTS.md#授权与保留",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "../../KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "../../项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "../../README.md#当前观察版开发入口",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "docs/collection-backend-contract-v1.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "docs/ui-components.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "docs/m010-data-layer.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "docs/architecture.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/app/README.md",
+      "target": "docs/ui-baseline-implementation.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "长期技术规划与共创技能复核-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "长期技术规划与开发指导核对-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-组件统一与观察助手实施-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第6F批停写备份接管与详情修复-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第6E批备份校验与隔离恢复闭环-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第6D批停写核验与阻断收尾-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第6C批旧客户端离线设备与外部写者纳管-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第6B批安全停写首文确认与一致备份-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第6A批转写持久恢复与安全停写-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第5批统一发布校验与回退-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "snapshots/20261010-实施文档精简前/有效决策索引-阅读版.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "generated/共创决定索引.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第3B批持久命令传输与控制器收口-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第3A批资料同步导出与剩余存储-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第2D批访谈与设备占用-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第3C批页面壳与运行装配迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第4E批ASR接口与独立后台任务迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第4D批证据与课堂提醒后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第4C批访谈后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第4B批共享资料后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第4A批课堂协作后端迁移-20261017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "用户决定来源-20261006.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../KDL语音观察网页-项目目标与实施计划.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第2C批转写与任务恢复-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第2A批短观察媒体与仓库迁移-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt进入观察与统一弹窗修复-20261016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt第1批工作台与卡牌迁移-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../app/docs/nuxt-phase0-foundation.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt前后端统一迁移实施方案-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-完整前端重做方案-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-前端试迁移-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "前端技术栈约定落实-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-本地课堂与资料详情迁移-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-本地设置回顾进度迁移-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-剩余前端页面完整迁移-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../design/M027/figma-mobile-r1/Figma待同步.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-资料导航与交接动效重构-20261013.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-连续卡牌与波浪翻转修订-20261013.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-Nuxt前后端统一迁移实施方案-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "采集协作后端TypeScript首批-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "课堂协作存储TypeScript检查-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "共享资料存储TypeScript检查-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "访谈存储与ASR类型检查-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "主采集HTTPS网关与其余存储类型检查-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "部署LAN与供应商装配类型检查-20261015.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../app/docs/collection-backend-contract-v1.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../app/docs/collection-backend-payloads-v1.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../app/docs/nuxt-phase0-foundation.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-访谈与原额度分类准备实现验证-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-访谈卡牌风格与动效修正-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-精简观察提醒-20261004.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-语法拆分与35项分析-20261002.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-手机卡牌与真实服务接入.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../项目当前状态.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-正式页面与受控调度接入.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-目标与技术实施计划.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M025.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../M021-按住阈值与取消交互修订.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../M014-账本格式补充提案.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../M014-真实接入与验证.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M016.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M017.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M019.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../AGENTS.md#授权与保留",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M022.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-交互Demo共享候选名单.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-交互Demo页内选择对象.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-交互Demo第二轮修订.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-补传异常收尾与新界面要求衔接-20261011.md#最新文档原文与来源",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-统一课堂卡片与角色界面-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-管理员手机界面修正-20261011.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../design/M021/局部交互设计-v4-颜料录音.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../M021-颜料连续变形修正.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../M021-第7轮最新卡片与撤销入口.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M011.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "goals/M012.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../../../KDL语音观察网页-项目目标与实施计划.md#路线与资料",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "snapshots/20261010-实施文档精简前/有效决策索引-阅读版.md#后续目标顺序",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/覆盖与证据状态标准.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/JEV试点与四题调用设计.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M027-语法拆分与35项分析-20261002.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "target": "../fusion-plan/M028-按钮残留与固定导航修复-20261014.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/长期技术规划与共创技能复核-20261018.md",
+      "target": "长期技术规划与开发指导核对-20261018.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/长期技术规划与共创技能复核-20261018.md",
+      "target": "../../../KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/长期技术规划与共创技能复核-20261018.md",
+      "target": "../../../AGENTS.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/长期技术规划与共创技能复核-20261018.md",
+      "target": "../../app/docs/ui-components.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/长期技术规划与共创技能复核-20261018.md",
+      "target": "../../app/docs/collection-backend-contract-v1.md",
+      "exists": true
+    },
+    {
+      "file": "01_KDL语音观察网页/docs/project-history/长期技术规划与共创技能复核-20261018.md",
+      "target": "../../../02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "target": "基准/M027-手机卡牌-v1/UI基准.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "target": "../../AGENTS.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "target": "页面案例-待改进.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "target": "../../KDL语音观察网页-项目目标与实施计划.md#长期技术方向与后续开发约定",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "target": "../../01_KDL语音观察网页/app/docs/ui-components.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/UI资源库/页面设计规则.md",
+      "target": "../../01_KDL语音观察网页/docs/fusion-plan/M028-单屏层级与三色UI重做-20261013.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "target": "skills/co-creation-workflow/SKILL.md#follow-the-projects-current-technical-direction",
+      "exists": true,
+      "anchorExists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "target": "skills/co-creation-workflow/references/ui-design.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "target": "skills/co-creation-workflow/references/ui-resources.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "target": "skills/co-creation-workflow/references/reading-state.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "target": "docs/上下文分层读取升级-20261010.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/README.md",
+      "target": "skills/co-creation-workflow/references/records.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/reading-state.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/ui-design.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/v4-workflow.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/legacy-goals.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/reading-state.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/records.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/versions.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/ui-design.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/SKILL.md",
+      "target": "references/ui-resources.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/records.md",
+      "target": "reading-state.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/records.md",
+      "target": "../templates/development-log-template.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/records.md",
+      "target": "reading-state.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/records.md",
+      "target": "versions.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/ui-design.md",
+      "target": "ui-resources.md",
+      "exists": true
+    },
+    {
+      "file": "02_AI共创开发工具/co-creation-mcp/skills/co-creation-workflow/references/ui-design.md",
+      "target": "ui-resources.md",
+      "exists": true
+    }
+  ]
+}

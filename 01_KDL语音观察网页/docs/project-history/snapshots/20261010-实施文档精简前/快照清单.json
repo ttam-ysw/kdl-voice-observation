@@ -1,0 +1,1423 @@
+{
+  "createdAt": "2026-10-10T11:31:20.625Z",
+  "purpose": "用户授权的项目规则与实施文档精简；原始字节不改写，阅读副本仅添加历史提示和重定位链接",
+  "files": [
+    {
+      "source": "AGENTS.md",
+      "original": "AGENTS-原始字节.md.txt",
+      "readingCopy": "AGENTS-阅读版.md",
+      "bytes": 6274,
+      "characters": 2644,
+      "sha256": "8303e0a1920f06288a7b6a6e91fab95a16a52d3c0b0ff2cf4c7228107dcf31f9",
+      "readingSha256": "b298ba521a66eefa58eca1960671eab3d4187b5641a4178c75565db45285aef5",
+      "links": []
+    },
+    {
+      "source": "项目当前状态.md",
+      "original": "项目当前状态-原始字节.md.txt",
+      "readingCopy": "项目当前状态-阅读版.md",
+      "bytes": 13212,
+      "characters": 5718,
+      "sha256": "50f4289783a4ced0bb67a9406e3769372adb0c14c0da4bc527ef340542fe2632",
+      "readingSha256": "6d5d0a41d325cee02948c882eb0e6a38a5e729e8e3379e3f29a585220b6ff090",
+      "links": [
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#15-长期贡献段位与在线课堂计分"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md#93-排名段位与称号",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md#93-排名段位与称号",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": "#93-排名段位与称号"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#14-管理员名单与通知流程八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#14-管理员名单与通知流程八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#14-管理员名单与通知流程八项决定"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#12-在线课堂与多人联动批注",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#12-在线课堂与多人联动批注",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#12-在线课堂与多人联动批注"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md#43-多人阶段联动",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md#43-多人阶段联动",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": "#43-多人阶段联动"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#11-访谈待确认与声纹维护八项决定"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-批注界面修改-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-批注界面修改-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-批注界面修改-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/design/UI批注反馈-20261006/修改前后对照.html",
+          "readingCopy": "../../../../design/UI批注反馈-20261006/修改前后对照.html",
+          "target": "01_KDL语音观察网页/design/UI批注反馈-20261006/修改前后对照.html",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#8-参考音频积累与身份确认卡片",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#8-参考音频积累与身份确认卡片",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#8-参考音频积累与身份确认卡片"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#9-发言人纠正范围",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#9-发言人纠正范围",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#9-发言人纠正范围"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#10-团队长期声纹档案纠错权限",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#10-团队长期声纹档案纠错权限",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#10-团队长期声纹档案纠错权限"
+        },
+        {
+          "original": "01_KDL语音观察网页/体测登记/docs/同步连接优化-20261001.md",
+          "readingCopy": "../../../../体测登记/docs/同步连接优化-20261001.md",
+          "target": "01_KDL语音观察网页/体测登记/docs/同步连接优化-20261001.md",
+          "fragment": ""
+        },
+        {
+          "original": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "target": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/snapshots/README.md",
+          "readingCopy": "../README.md",
+          "target": "01_KDL语音观察网页/docs/project-history/snapshots/README.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/仓库整理说明-20261006.md",
+          "readingCopy": "../../仓库整理说明-20261006.md",
+          "target": "01_KDL语音观察网页/docs/project-history/仓库整理说明-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "readingCopy": "../../goals/M028.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "fragment": ""
+        },
+        {
+          "original": "KDL语音观察网页-项目目标与实施计划.md",
+          "readingCopy": "../../../../../KDL语音观察网页-项目目标与实施计划.md",
+          "target": "KDL语音观察网页-项目目标与实施计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+          "readingCopy": "../../有效决策索引.md",
+          "target": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+          "fragment": ""
+        },
+        {
+          "original": "AI共创开发日志.md",
+          "readingCopy": "../../../../../AI共创开发日志.md",
+          "target": "AI共创开发日志.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "readingCopy": "../../goals/M028.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/snapshots/项目当前状态-20261006-阅读版.md",
+          "readingCopy": "../项目当前状态-20261006-阅读版.md",
+          "target": "01_KDL语音观察网页/docs/project-history/snapshots/项目当前状态-20261006-阅读版.md",
+          "fragment": ""
+        }
+      ]
+    },
+    {
+      "source": "KDL语音观察网页-项目目标与实施计划.md",
+      "original": "稳定计划-原始字节.md.txt",
+      "readingCopy": "稳定计划-阅读版.md",
+      "bytes": 12179,
+      "characters": 4855,
+      "sha256": "9705fb137ee4742f94cf9b4a937f8202155477284d27dbcf981eb60ebb262f45",
+      "readingSha256": "64aa0059300e3587becf5c508c9760cd429ca60cbbfde0e50caf008eda837e91",
+      "links": [
+        {
+          "original": "项目当前状态.md",
+          "readingCopy": "../../../../../项目当前状态.md",
+          "target": "项目当前状态.md",
+          "fragment": ""
+        },
+        {
+          "original": "AI共创开发日志.md",
+          "readingCopy": "../../../../../AI共创开发日志.md",
+          "target": "AI共创开发日志.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/snapshots/README.md",
+          "readingCopy": "../README.md",
+          "target": "01_KDL语音观察网页/docs/project-history/snapshots/README.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/体测登记/README.md",
+          "readingCopy": "../../../../体测登记/README.md",
+          "target": "01_KDL语音观察网页/体测登记/README.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#15-长期贡献段位与在线课堂计分"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#11-访谈待确认与声纹维护八项决定"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "target": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/",
+          "readingCopy": "../../goals",
+          "target": "01_KDL语音观察网页/docs/project-history/goals",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/总体项目计划.md",
+          "readingCopy": "../../../fusion-plan/总体项目计划.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/总体项目计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M027.md",
+          "readingCopy": "../../goals/M027.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M027.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/体测登记/docs/同步连接优化-20261001.md",
+          "readingCopy": "../../../../体测登记/docs/同步连接优化-20261001.md",
+          "target": "01_KDL语音观察网页/体测登记/docs/同步连接优化-20261001.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/snapshots/KDL语音观察网页-项目目标与实施计划-20261006-阅读版.md",
+          "readingCopy": "../KDL语音观察网页-项目目标与实施计划-20261006-阅读版.md",
+          "target": "01_KDL语音观察网页/docs/project-history/snapshots/KDL语音观察网页-项目目标与实施计划-20261006-阅读版.md",
+          "fragment": ""
+        }
+      ]
+    },
+    {
+      "source": "AI共创开发日志.md",
+      "original": "开发日志-原始字节.md.txt",
+      "readingCopy": "开发日志-阅读版.md",
+      "bytes": 36907,
+      "characters": 18164,
+      "sha256": "5eee7495948906b4aa84f4e2c4fbaff7d29ee6a9058560ae8e714463b2be5893",
+      "readingSha256": "f38f6c73ce446195c3f0a4574ee087d56acbd1d5e9db44ae1bd8c54588b09463",
+      "links": [
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#15-长期贡献段位与在线课堂计分"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#14-管理员名单与通知流程八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#14-管理员名单与通知流程八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#14-管理员名单与通知流程八项决定"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#11-访谈待确认与声纹维护八项决定"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#9-发言人纠正范围",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#9-发言人纠正范围",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#9-发言人纠正范围"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#10-团队长期声纹档案纠错权限",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#10-团队长期声纹档案纠错权限",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#10-团队长期声纹档案纠错权限"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#71-已确认的发言人纠正规则",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#71-已确认的发言人纠正规则",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": "#71-已确认的发言人纠正规则"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#8-参考音频积累与身份确认卡片",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#8-参考音频积累与身份确认卡片",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#8-参考音频积累与身份确认卡片"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#7-讯飞访谈声纹登记与团队复用",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#7-讯飞访谈声纹登记与团队复用",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#7-讯飞访谈声纹登记与团队复用"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/学生足球视频动作评估技术可行性调研-20261007.md",
+          "readingCopy": "../../../fusion-plan/学生足球视频动作评估技术可行性调研-20261007.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/学生足球视频动作评估技术可行性调研-20261007.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md#6-逐项讨论云端转写选型",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#6-逐项讨论云端转写选型",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#6-逐项讨论云端转写选型"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "readingCopy": "../../goals/M028.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "fragment": ""
+        },
+        {
+          "original": "02_AI共创开发工具/co-creation-mcp/docs/版本决策追溯升级-20261006.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/co-creation-mcp/docs/版本决策追溯升级-20261006.md",
+          "target": "02_AI共创开发工具/co-creation-mcp/docs/版本决策追溯升级-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/generated/共创决定索引.md",
+          "readingCopy": "../../generated/共创决定索引.md",
+          "target": "01_KDL语音观察网页/docs/project-history/generated/共创决定索引.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/仓库整理说明-20261006.md",
+          "readingCopy": "../../仓库整理说明-20261006.md",
+          "target": "01_KDL语音观察网页/docs/project-history/仓库整理说明-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/仓库资料分类索引.md",
+          "readingCopy": "../../仓库资料分类索引.md",
+          "target": "01_KDL语音观察网页/docs/project-history/仓库资料分类索引.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/snapshots/README.md",
+          "readingCopy": "../README.md",
+          "target": "01_KDL语音观察网页/docs/project-history/snapshots/README.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/有效决策索引.md#ui制作方式",
+          "readingCopy": "../../有效决策索引.md#ui制作方式",
+          "target": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+          "fragment": "#ui制作方式"
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-批注界面修改-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-批注界面修改-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-批注界面修改-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/design/UI批注反馈-20261006/修改前后对照.html",
+          "readingCopy": "../../../../design/UI批注反馈-20261006/修改前后对照.html",
+          "target": "01_KDL语音观察网页/design/UI批注反馈-20261006/修改前后对照.html",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-观察页布局与卡牌转场-20261005.md",
+          "readingCopy": "../../../fusion-plan/M028-观察页布局与卡牌转场-20261005.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-观察页布局与卡牌转场-20261005.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/design/UI全界面批注册-20261005/打开批注册.html",
+          "readingCopy": "../../../../design/UI全界面批注册-20261005/打开批注册.html",
+          "target": "01_KDL语音观察网页/design/UI全界面批注册-20261005/打开批注册.html",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-精简观察提醒-20261004.md",
+          "readingCopy": "../../../fusion-plan/M028-精简观察提醒-20261004.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-精简观察提醒-20261004.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M028-证据覆盖与阶段观察提醒-20261003.md",
+          "readingCopy": "../../../fusion-plan/M028-证据覆盖与阶段观察提醒-20261003.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-证据覆盖与阶段观察提醒-20261003.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-课堂处理进度-20261003.md",
+          "readingCopy": "../../../fusion-plan/M027-课堂处理进度-20261003.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-课堂处理进度-20261003.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-自动归属拆分与复核导航-20261003.md",
+          "readingCopy": "../../../fusion-plan/M027-自动归属拆分与复核导航-20261003.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-自动归属拆分与复核导航-20261003.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-转写不限次数与运行入口核对-20261003.md",
+          "readingCopy": "../../../fusion-plan/M027-转写不限次数与运行入口核对-20261003.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-转写不限次数与运行入口核对-20261003.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-号码与模型候选修复-20261003.md",
+          "readingCopy": "../../../fusion-plan/M027-号码与模型候选修复-20261003.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-号码与模型候选修复-20261003.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-Safari连接入口修正-20261002.md",
+          "readingCopy": "../../../fusion-plan/M027-Safari连接入口修正-20261002.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-Safari连接入口修正-20261002.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-测试入口恢复-20261002.md",
+          "readingCopy": "../../../fusion-plan/M027-测试入口恢复-20261002.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-测试入口恢复-20261002.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-U031未涉及结果显示修正.md",
+          "readingCopy": "../../../fusion-plan/M027-U031未涉及结果显示修正.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-U031未涉及结果显示修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-手机触摸与卡牌修正.md",
+          "readingCopy": "../../../fusion-plan/M027-手机触摸与卡牌修正.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-手机触摸与卡牌修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-手机卡牌与真实服务接入.md",
+          "readingCopy": "../../../fusion-plan/M027-手机卡牌与真实服务接入.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-手机卡牌与真实服务接入.md",
+          "fragment": ""
+        },
+        {
+          "original": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "target": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "fragment": ""
+        },
+        {
+          "original": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/入库验证.json",
+          "readingCopy": "../../../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/入库验证.json",
+          "target": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/验证/入库验证.json",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "readingCopy": "../../../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "target": "01_KDL语音观察网页/design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-手机入口与Demo界面对齐.md",
+          "readingCopy": "../../../fusion-plan/M027-手机入口与Demo界面对齐.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-手机入口与Demo界面对齐.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "readingCopy": "../../../fusion-plan/M027-正式页面与受控调度接入.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "readingCopy": "../../../fusion-plan/M027-正式页面与受控调度接入.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "readingCopy": "../../../fusion-plan/M027-正式页面与受控调度接入.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M025-线上版本信息-v1.0.0-20260928.md",
+          "readingCopy": "../../../M025-线上版本信息-v1.0.0-20260928.md",
+          "target": "01_KDL语音观察网页/docs/M025-线上版本信息-v1.0.0-20260928.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M025-语音转写七天续期-20260928.md",
+          "readingCopy": "../../../M025-语音转写七天续期-20260928.md",
+          "target": "01_KDL语音观察网页/docs/M025-语音转写七天续期-20260928.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-活动课堂服务端接入首轮.md",
+          "readingCopy": "../../../fusion-plan/M027-活动课堂服务端接入首轮.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-活动课堂服务端接入首轮.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-本机同步与在线接入边界.md",
+          "readingCopy": "../../../fusion-plan/M027-本机同步与在线接入边界.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-本机同步与在线接入边界.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "readingCopy": "../../../fusion-plan/M027-U031四题真实对照.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "readingCopy": "../../../fusion-plan/M027-U031四题真实对照.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "readingCopy": "../../../fusion-plan/M027-U031四题真实对照.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/网站备案标识与后续维护-20260927.md",
+          "readingCopy": "../../../网站备案标识与后续维护-20260927.md",
+          "target": "01_KDL语音观察网页/docs/网站备案标识与后续维护-20260927.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "readingCopy": "../../../fusion-plan/M027-U031四题真实对照.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-U031四题真实对照.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-四题协议与模型适配首轮.md",
+          "readingCopy": "../../../fusion-plan/M027-四题协议与模型适配首轮.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-四题协议与模型适配首轮.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo竖屏与方向滑条.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo竖屏与方向滑条.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo竖屏与方向滑条.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo素材库动效.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo素材库动效.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo素材库动效.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo页内选择对象.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo页内选择对象.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo页内选择对象.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo共享候选名单.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo共享候选名单.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo共享候选名单.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo第二轮修订.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo第二轮修订.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo第二轮修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo首轮交付.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo首轮交付.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo首轮交付.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-目标与技术实施计划.md",
+          "readingCopy": "../../../fusion-plan/M027-目标与技术实施计划.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-目标与技术实施计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-目标与技术实施计划.md",
+          "readingCopy": "../../../fusion-plan/M027-目标与技术实施计划.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-目标与技术实施计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M027.md",
+          "readingCopy": "../../goals/M027.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M027.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M026.md",
+          "readingCopy": "../../goals/M026.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M026.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/覆盖与证据状态标准.md",
+          "readingCopy": "../../../fusion-plan/覆盖与证据状态标准.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/覆盖与证据状态标准.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M026.md",
+          "readingCopy": "../../goals/M026.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M026.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M025-手机反馈与已知问题接受.md",
+          "readingCopy": "../../../M025-手机反馈与已知问题接受.md",
+          "target": "01_KDL语音观察网页/docs/M025-手机反馈与已知问题接受.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M025-连接中断原因核对.md",
+          "readingCopy": "../../../M025-连接中断原因核对.md",
+          "target": "01_KDL语音观察网页/docs/M025-连接中断原因核对.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M025-二路四路端到端对照.md",
+          "readingCopy": "../../../M025-二路四路端到端对照.md",
+          "target": "01_KDL语音观察网页/docs/M025-二路四路端到端对照.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M024-安卓微信录音时长异常排查与首轮修复.md",
+          "readingCopy": "../../../M024-安卓微信录音时长异常排查与首轮修复.md",
+          "target": "01_KDL语音观察网页/docs/M024-安卓微信录音时长异常排查与首轮修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M024-上海测试不限次数更新.md",
+          "readingCopy": "../../../M024-上海测试不限次数更新.md",
+          "target": "01_KDL语音观察网页/docs/M024-上海测试不限次数更新.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M024-上海部署实施与验证.md",
+          "readingCopy": "../../../M024-上海部署实施与验证.md",
+          "target": "01_KDL语音观察网页/docs/M024-上海部署实施与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-最终综合检查收尾.md",
+          "readingCopy": "../../../M021-最终综合检查收尾.md",
+          "target": "01_KDL语音观察网页/docs/M021-最终综合检查收尾.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第8轮双端测试通过反馈.md",
+          "readingCopy": "../../../M021-第8轮双端测试通过反馈.md",
+          "target": "01_KDL语音观察网页/docs/M021-第8轮双端测试通过反馈.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-实时转写监控终端.md",
+          "readingCopy": "../../../M021-实时转写监控终端.md",
+          "target": "01_KDL语音观察网页/docs/M021-实时转写监控终端.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-麦克风失效即时准备与Safari授权.md",
+          "readingCopy": "../../../M021-麦克风失效即时准备与Safari授权.md",
+          "target": "01_KDL语音观察网页/docs/M021-麦克风失效即时准备与Safari授权.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-两段录屏跳动继续修复.md",
+          "readingCopy": "../../../M021-两段录屏跳动继续修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-两段录屏跳动继续修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-不限量测试授权-20260917.md",
+          "readingCopy": "../../../M021-不限量测试授权-20260917.md",
+          "target": "01_KDL语音观察网页/docs/M021-不限量测试授权-20260917.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-收回提速与播放卡片跳动修复.md",
+          "readingCopy": "../../../M021-收回提速与播放卡片跳动修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-收回提速与播放卡片跳动修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-恢复列表七条文字遮挡修复.md",
+          "readingCopy": "../../../M021-恢复列表七条文字遮挡修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-恢复列表七条文字遮挡修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-iPhone本轮交互反馈与转写复测.md",
+          "readingCopy": "../../../M021-iPhone本轮交互反馈与转写复测.md",
+          "target": "01_KDL语音观察网页/docs/M021-iPhone本轮交互反馈与转写复测.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-一位小数与手指跟随读秒.md",
+          "readingCopy": "../../../M021-一位小数与手指跟随读秒.md",
+          "target": "01_KDL语音观察网页/docs/M021-一位小数与手指跟随读秒.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-录音毫秒显示与取消提示调整.md",
+          "readingCopy": "../../../M021-录音毫秒显示与取消提示调整.md",
+          "target": "01_KDL语音观察网页/docs/M021-录音毫秒显示与取消提示调整.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-授权后偶发重新准备排查.md",
+          "readingCopy": "../../../M021-授权后偶发重新准备排查.md",
+          "target": "01_KDL语音观察网页/docs/M021-授权后偶发重新准备排查.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-麦克风授权后重复准备修复.md",
+          "readingCopy": "../../../M021-麦克风授权后重复准备修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-麦克风授权后重复准备修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-撤回位置跳动与恢复图标修复.md",
+          "readingCopy": "../../../M021-撤回位置跳动与恢复图标修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-撤回位置跳动与恢复图标修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-连续异常卡片重录修复.md",
+          "readingCopy": "../../../M021-连续异常卡片重录修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-连续异常卡片重录修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第8轮撤回与取消录音动效.md",
+          "readingCopy": "../../../M021-第8轮撤回与取消录音动效.md",
+          "target": "01_KDL语音观察网页/docs/M021-第8轮撤回与取消录音动效.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第7轮真实接入与验证.md",
+          "readingCopy": "../../../M021-第7轮真实接入与验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-第7轮真实接入与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "02_AI共创开发工具/co-creation-mcp/docs/M021门禁策略迁移-维护记录.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/co-creation-mcp/docs/M021门禁策略迁移-维护记录.md",
+          "target": "02_AI共创开发工具/co-creation-mcp/docs/M021门禁策略迁移-维护记录.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第7轮最新卡片与撤销入口.md",
+          "readingCopy": "../../../M021-第7轮最新卡片与撤销入口.md",
+          "target": "01_KDL语音观察网页/docs/M021-第7轮最新卡片与撤销入口.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-连续开课转写授权修复.md",
+          "readingCopy": "../../../M021-连续开课转写授权修复.md",
+          "target": "01_KDL语音观察网页/docs/M021-连续开课转写授权修复.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-转写启动与换网恢复-20260916.md",
+          "readingCopy": "../../../M021-转写启动与换网恢复-20260916.md",
+          "target": "01_KDL语音观察网页/docs/M021-转写启动与换网恢复-20260916.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第6轮真实接入与验证.md",
+          "readingCopy": "../../../M021-第6轮真实接入与验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-第6轮真实接入与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第6轮Demo登记与验证.md",
+          "readingCopy": "../../../M021-第6轮Demo登记与验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-第6轮Demo登记与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "readingCopy": "../../../M021-按住阈值与取消交互修订.md",
+          "target": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "readingCopy": "../../../M021-按住阈值与取消交互修订.md",
+          "target": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "readingCopy": "../../../M021-按住阈值与取消交互修订.md",
+          "target": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-颜料连续变形修正.md",
+          "readingCopy": "../../../M021-颜料连续变形修正.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料连续变形修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "readingCopy": "../../../M021-颜料成卡与并行转写Demo.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "readingCopy": "../../../M021-颜料成卡与并行转写Demo.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "readingCopy": "../../../M021-颜料成卡与并行转写Demo.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-颜料汇聚与变速修正.md",
+          "readingCopy": "../../../M021-颜料汇聚与变速修正.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料汇聚与变速修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-颜料汇聚与变速修正.md",
+          "readingCopy": "../../../M021-颜料汇聚与变速修正.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料汇聚与变速修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-第6轮颜料Demo实施与验证.md",
+          "readingCopy": "../../../M021-第6轮颜料Demo实施与验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-第6轮颜料Demo实施与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/design/M021/局部交互设计-v4-颜料录音.md",
+          "readingCopy": "../../../../design/M021/局部交互设计-v4-颜料录音.md",
+          "target": "01_KDL语音观察网页/design/M021/局部交互设计-v4-颜料录音.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-真实接入与本机验证.md",
+          "readingCopy": "../../../M021-真实接入与本机验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-真实接入与本机验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/project-history/goals/M021.md",
+          "readingCopy": "../../goals/M021.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M021.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-真实接入与本机验证.md",
+          "readingCopy": "../../../M021-真实接入与本机验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-真实接入与本机验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/M021-两端真机复测清单.md",
+          "readingCopy": "../../../M021-两端真机复测清单.md",
+          "target": "01_KDL语音观察网页/docs/M021-两端真机复测清单.md",
+          "fragment": ""
+        },
+        {
+          "original": "01_KDL语音观察网页/docs/fusion-plan/M027-语法拆分与35项分析-20261002.md",
+          "readingCopy": "../../../fusion-plan/M027-语法拆分与35项分析-20261002.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-语法拆分与35项分析-20261002.md",
+          "fragment": ""
+        }
+      ]
+    },
+    {
+      "source": "01_KDL语音观察网页/docs/project-history/有效决策索引.md",
+      "original": "有效决策索引-原始字节.md.txt",
+      "readingCopy": "有效决策索引-阅读版.md",
+      "bytes": 33968,
+      "characters": 14327,
+      "sha256": "27db22c2b81a3d290165e6b3fa04e399107b81f95c1c7a862d046c205f497c4f",
+      "readingSha256": "6cd5ca182e38b58f174c8cb5467ab58a800208405c01866cfb9850e63d251a97",
+      "links": [
+        {
+          "original": "generated/共创决定索引.md",
+          "readingCopy": "../../generated/共创决定索引.md",
+          "target": "01_KDL语音观察网页/docs/project-history/generated/共创决定索引.md",
+          "fragment": ""
+        },
+        {
+          "original": "用户决定来源-20261006.md",
+          "readingCopy": "../../用户决定来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/project-history/用户决定来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "仓库资料分类索引.md",
+          "readingCopy": "../../仓库资料分类索引.md",
+          "target": "01_KDL语音观察网页/docs/project-history/仓库资料分类索引.md",
+          "fragment": ""
+        },
+        {
+          "original": "仓库整理说明-20261006.md",
+          "readingCopy": "../../仓库整理说明-20261006.md",
+          "target": "01_KDL语音观察网页/docs/project-history/仓库整理说明-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../design/M027/figma-mobile-r1/Figma待同步.md",
+          "readingCopy": "../../../../design/M027/figma-mobile-r1/Figma待同步.md",
+          "target": "01_KDL语音观察网页/design/M027/figma-mobile-r1/Figma待同步.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#15-长期贡献段位与在线课堂计分",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#15-长期贡献段位与在线课堂计分"
+        },
+        {
+          "original": "../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#14-管理员名单与通知流程八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#14-管理员名单与通知流程八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#14-管理员名单与通知流程八项决定"
+        },
+        {
+          "original": "../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#11-访谈待确认与声纹维护八项决定",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#11-访谈待确认与声纹维护八项决定"
+        },
+        {
+          "original": "../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#10-团队长期声纹档案纠错权限",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#10-团队长期声纹档案纠错权限",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#10-团队长期声纹档案纠错权限"
+        },
+        {
+          "original": "../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#72-团队长期声纹档案纠错权限",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#72-团队长期声纹档案纠错权限",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": "#72-团队长期声纹档案纠错权限"
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#9-发言人纠正范围",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#9-发言人纠正范围",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#9-发言人纠正范围"
+        },
+        {
+          "original": "../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#71-已确认的发言人纠正规则",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#71-已确认的发言人纠正规则",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": "#71-已确认的发言人纠正规则"
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#8-参考音频积累与身份确认卡片",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#8-参考音频积累与身份确认卡片",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#8-参考音频积累与身份确认卡片"
+        },
+        {
+          "original": "../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#7-讯飞访谈声纹登记与团队复用",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#7-讯飞访谈声纹登记与团队复用",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#7-讯飞访谈声纹登记与团队复用"
+        },
+        {
+          "original": "../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#6-陌生声音提醒的建议条件",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md#6-陌生声音提醒的建议条件",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": "#6-陌生声音提醒的建议条件"
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#7-讯飞访谈声纹登记与团队复用",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#7-讯飞访谈声纹登记与团队复用",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#7-讯飞访谈声纹登记与团队复用"
+        },
+        {
+          "original": "../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "readingCopy": "../../../fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-讯飞访谈声纹渐进登记方案-20261009.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-本轮整合需求来源-20261006.md#6-逐项讨论云端转写选型",
+          "readingCopy": "../../../fusion-plan/M028-本轮整合需求来源-20261006.md#6-逐项讨论云端转写选型",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-本轮整合需求来源-20261006.md",
+          "fragment": "#6-逐项讨论云端转写选型"
+        },
+        {
+          "original": "../fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-国产云端长访谈实时转写选型-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "readingCopy": "../../../fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-课堂访谈协作与证据定位整合方案-20261006.md",
+          "fragment": ""
+        },
+        {
+          "original": "goals/M028.md",
+          "readingCopy": "../../goals/M028.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M028.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-精简观察提醒-20261004.md",
+          "readingCopy": "../../../fusion-plan/M028-精简观察提醒-20261004.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-精简观察提醒-20261004.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M028-证据覆盖与阶段观察提醒-20261003.md",
+          "readingCopy": "../../../fusion-plan/M028-证据覆盖与阶段观察提醒-20261003.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M028-证据覆盖与阶段观察提醒-20261003.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-手机卡牌与真实服务接入.md",
+          "readingCopy": "../../../fusion-plan/M027-手机卡牌与真实服务接入.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-手机卡牌与真实服务接入.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-正式页面与受控调度接入.md",
+          "readingCopy": "../../../fusion-plan/M027-正式页面与受控调度接入.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-正式页面与受控调度接入.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-目标与技术实施计划.md",
+          "readingCopy": "../../../fusion-plan/M027-目标与技术实施计划.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-目标与技术实施计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-目标与技术实施计划.md",
+          "readingCopy": "../../../fusion-plan/M027-目标与技术实施计划.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-目标与技术实施计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/总体项目计划.md",
+          "readingCopy": "../../../fusion-plan/总体项目计划.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/总体项目计划.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-按住阈值与取消交互修订.md",
+          "readingCopy": "../../../M021-按住阈值与取消交互修订.md",
+          "target": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-按住阈值与取消交互修订.md",
+          "readingCopy": "../../../M021-按住阈值与取消交互修订.md",
+          "target": "01_KDL语音观察网页/docs/M021-按住阈值与取消交互修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-第7轮最新卡片与撤销入口.md",
+          "readingCopy": "../../../M021-第7轮最新卡片与撤销入口.md",
+          "target": "01_KDL语音观察网页/docs/M021-第7轮最新卡片与撤销入口.md",
+          "fragment": ""
+        },
+        {
+          "original": "goals/M022.md",
+          "readingCopy": "../../goals/M022.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M022.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "target": "02_AI共创开发工具/UI资源库/基准/M027-手机卡牌-v1/UI基准.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "readingCopy": "../../../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "target": "01_KDL语音观察网页/design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "readingCopy": "../../../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "target": "01_KDL语音观察网页/design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "readingCopy": "../../../../design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "target": "01_KDL语音观察网页/design/M027/figma-mobile-r1/本轮交付与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-交互Demo页内选择对象.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo页内选择对象.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo页内选择对象.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-交互Demo共享候选名单.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo共享候选名单.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo共享候选名单.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-交互Demo第二轮修订.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo第二轮修订.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo第二轮修订.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-交互Demo首轮交付.md",
+          "readingCopy": "../../../fusion-plan/M027-交互Demo首轮交付.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-交互Demo首轮交付.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../../02_AI共创开发工具/co-creation-mcp/docs/M021门禁策略迁移-维护记录.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/co-creation-mcp/docs/M021门禁策略迁移-维护记录.md",
+          "target": "02_AI共创开发工具/co-creation-mcp/docs/M021门禁策略迁移-维护记录.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-第6轮真实接入与验证.md",
+          "readingCopy": "../../../M021-第6轮真实接入与验证.md",
+          "target": "01_KDL语音观察网页/docs/M021-第6轮真实接入与验证.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-颜料连续变形修正.md",
+          "readingCopy": "../../../M021-颜料连续变形修正.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料连续变形修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../design/M021/局部交互设计-v4-颜料录音.md",
+          "readingCopy": "../../../../design/M021/局部交互设计-v4-颜料录音.md",
+          "target": "01_KDL语音观察网页/design/M021/局部交互设计-v4-颜料录音.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-颜料成卡与并行转写Demo.md",
+          "readingCopy": "../../../M021-颜料成卡与并行转写Demo.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料成卡与并行转写Demo.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-颜料汇聚与变速修正.md",
+          "readingCopy": "../../../M021-颜料汇聚与变速修正.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料汇聚与变速修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "../M021-颜料汇聚与变速修正.md",
+          "readingCopy": "../../../M021-颜料汇聚与变速修正.md",
+          "target": "01_KDL语音观察网页/docs/M021-颜料汇聚与变速修正.md",
+          "fragment": ""
+        },
+        {
+          "original": "../../design/M021/局部交互设计-v4-颜料录音.md",
+          "readingCopy": "../../../../design/M021/局部交互设计-v4-颜料录音.md",
+          "target": "01_KDL语音观察网页/design/M021/局部交互设计-v4-颜料录音.md",
+          "fragment": ""
+        },
+        {
+          "original": "goals/M021.md",
+          "readingCopy": "../../goals/M021.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M021.md",
+          "fragment": ""
+        },
+        {
+          "original": "goals/M021.md",
+          "readingCopy": "../../goals/M021.md",
+          "target": "01_KDL语音观察网页/docs/project-history/goals/M021.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/覆盖与证据状态标准.md",
+          "readingCopy": "../../../fusion-plan/覆盖与证据状态标准.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/覆盖与证据状态标准.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/JEV试点与四题调用设计.md",
+          "readingCopy": "../../../fusion-plan/JEV试点与四题调用设计.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/JEV试点与四题调用设计.md",
+          "fragment": ""
+        },
+        {
+          "original": "../fusion-plan/M027-语法拆分与35项分析-20261002.md",
+          "readingCopy": "../../../fusion-plan/M027-语法拆分与35项分析-20261002.md",
+          "target": "01_KDL语音观察网页/docs/fusion-plan/M027-语法拆分与35项分析-20261002.md",
+          "fragment": ""
+        }
+      ]
+    },
+    {
+      "source": "01_KDL语音观察网页/README.md",
+      "original": "观察模块README-原始字节.md.txt",
+      "readingCopy": "观察模块README-阅读版.md",
+      "bytes": 428,
+      "characters": 186,
+      "sha256": "ad3878b57374bf149289f8bd74507b8565d62f419559d634f7924d28d5a9e45a",
+      "readingSha256": "666b60665d1d2ecd55765e8369db3fc98b470bce4bb7b17d7b0094d5ca7f8d6b",
+      "links": []
+    },
+    {
+      "source": "02_AI共创开发工具/README.md",
+      "original": "共创工具README-原始字节.md.txt",
+      "readingCopy": "共创工具README-阅读版.md",
+      "bytes": 530,
+      "characters": 212,
+      "sha256": "67eccf2e2441f93633ca83ab57b4fc2beadbb8458c6830fbbc0b9819ae19462e",
+      "readingSha256": "9c4677033b748b70ece821a076f3a1da8cbd6245e9d3a921e8476f223f73c70e",
+      "links": [
+        {
+          "original": "UI资源库/README.md",
+          "readingCopy": "../../../../../02_AI共创开发工具/UI资源库/README.md",
+          "target": "02_AI共创开发工具/UI资源库/README.md",
+          "fragment": ""
+        }
+      ]
+    },
+    {
+      "source": "01_KDL语音观察网页/docs/project-history/README.md",
+      "original": "历史入口README-原始字节.md.txt",
+      "readingCopy": "历史入口README-阅读版.md",
+      "bytes": 1097,
+      "characters": 605,
+      "sha256": "eceb6f1c7e0544c4c83ffb966ae9f67613b43bdae09a61e1fb60d0c10a2945c3",
+      "readingSha256": "e6e62e83c2015e26af1ccb977e2d393e01f5d096048c9e3d0601e736633dee4b",
+      "links": []
+    }
+  ]
+}

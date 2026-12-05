@@ -1,0 +1,20 @@
+[
+  {
+    "source": "项目当前状态.md",
+    "original": "项目当前状态-20261006-原始字节.md.txt",
+    "originalBytes": 64353,
+    "originalSha256": "8332d17c15949e17e941b0499fef381b5a18bea6bb37ff55622e66c5a5fd7c80",
+    "reader": "项目当前状态-20261006-阅读版.md",
+    "readerSha256": "214a32cd1b64c67afc86fc7d45f3449aafb0061be5b9536c030cfb7ac9b84b47",
+    "transform": "Reader prepends a historical note and rebases relative Markdown links from repository root; original bytes are unchanged."
+  },
+  {
+    "source": "KDL语音观察网页-项目目标与实施计划.md",
+    "original": "KDL语音观察网页-项目目标与实施计划-20261006-原始字节.md.txt",
+    "originalBytes": 14703,
+    "originalSha256": "e9ec4441244ce630aea621744ac355250eadbf6b627e43d0a14b9cd8caa01cfb",
+    "reader": "KDL语音观察网页-项目目标与实施计划-20261006-阅读版.md",
+    "readerSha256": "7566640dfc0976574eb8f79df52980929ac5aed66a4743c4cf6977e6f336348e",
+    "transform": "Reader prepends a historical note and rebases relative Markdown links from repository root; original bytes are unchanged."
+  }
+]

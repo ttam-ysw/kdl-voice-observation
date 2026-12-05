@@ -1,0 +1,22 @@
+{
+  "kind": "PLANNING_DOCUMENT_CHECK_ONLY",
+  "plan_version": "v0.2",
+  "checks": {
+    "nine_goals": true,
+    "eleven_acceptance_rows": true,
+    "local_links_resolve": true,
+    "demo_first": true,
+    "demo_boundaries": true,
+    "shared_components": true
+  },
+  "passed": 6,
+  "total": 6,
+  "plan_sha256": "66b8d903a403634b6caef6d8798401de6c56c50df0674b24a299de0443af3447",
+  "new_model_calls": 0,
+  "demo_implemented": false,
+  "runtime_tests_run": false,
+  "limitations": [
+    "仅检查修订计划，Demo及实际功能未实现或验证。"
+  ],
+  "previous_check": "history/M027-计划检查-v0.1.json"
+}

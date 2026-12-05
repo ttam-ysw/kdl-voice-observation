@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kdl.example/schemas/ledger-snapshot.schema.json",
+  "title": "M006 已结束原始账本快照",
+  "description": "第一阶段固定快照。URL仅为Schema标识；校验时从本地加载。不得包含本地导出进度或未来音频交付结果。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocolVersion", "schemaVersion", "errorCatalogVersion", "observationContext", "configSnapshot", "session", "records", "audioAssets", "exportManifest"],
+  "properties": {
+    "protocolVersion": { "const": "M006-1" },
+    "schemaVersion": { "const": "1.3" },
+    "errorCatalogVersion": { "type": "string", "minLength": 1 },
+    "observationContext": { "$ref": "observation-local.schema.json#/$defs/observationContext" },
+    "configSnapshot": { "$ref": "observation-local.schema.json#/$defs/configSnapshot" },
+    "session": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sessionId", "sessionStatus", "contextLockedAt", "startedAt", "endedAt", "errorHistory"],
+      "properties": {
+        "sessionId": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+        "sessionStatus": { "const": "ended" },
+        "contextLockedAt": { "type": "string", "format": "date-time" },
+        "startedAt": { "type": "string", "format": "date-time" },
+        "endedAt": { "type": "string", "format": "date-time" },
+        "errorHistory": { "type": "array", "items": { "$ref": "observation-local.schema.json#/$defs/errorEvent" } }
+      }
+    },
+    "records": { "type": "array", "items": { "$ref": "observation-local.schema.json#/$defs/record" } },
+    "audioAssets": { "type": "array", "items": { "$ref": "#/$defs/exportAudio" } },
+    "exportManifest": { "$ref": "observation-local.schema.json#/$defs/exportManifest" }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "object", "additionalProperties": false,
+      "required": ["algorithm", "value"],
+      "properties": { "algorithm": { "const": "sha256" }, "value": { "type": "string", "pattern": "^[a-f0-9]{64}$" } }
+    },
+    "exportAudio": {
+      "type": "object", "additionalProperties": false,
+      "required": ["audioId", "recordId", "sourceAttemptId", "mimeType", "fileExtension", "byteLength", "durationMs", "checksum", "exportedFileName"],
+      "properties": {
+        "audioId": { "type": "string", "minLength": 1 },
+        "recordId": { "type": "string", "minLength": 1 },
+        "sourceAttemptId": { "type": "string", "minLength": 1 },
+        "mimeType": { "type": "string", "minLength": 1 },
+        "fileExtension": { "type": "string", "pattern": "^[a-z0-9]+$" },
+        "byteLength": { "type": "integer", "minimum": 1 },
+        "durationMs": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "checksum": { "$ref": "#/$defs/sha256" },
+        "exportedFileName": { "type": "string", "pattern": "^[A-Za-z0-9_-]+\\.[a-z0-9]+$" }
+      }
+    }
+  }
+}

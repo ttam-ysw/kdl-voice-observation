@@ -1,0 +1,27 @@
+import { readFile, writeFile } from 'node:fs/promises';
+let text = await readFile(new URL('./verify-m011-live.mjs', import.meta.url), 'utf8');
+text = text.replaceAll('4180', '4181').replaceAll('evidence/m011/', 'evidence/m011-r3/');
+text = text.replace("await page.goto(origin + '/?scenario=editor');", `
+  await page.goto(origin + '/');
+  await page.waitForFunction(() => document.querySelector('[data-testid="page-viewport"]')?.dataset.phase === 'empty');
+  const capabilities = await page.evaluate(() => ({ secure: isSecureContext, uuid: typeof crypto.randomUUID, randomValues: typeof crypto.getRandomValues }));
+  check('same insecure LAN context reproduces UUID capability boundary', !capabilities.secure && capabilities.uuid === 'undefined' && capabilities.randomValues === 'function', capabilities);
+  await page.getByTestId('observer-input').fill('虚构手机入口验证');
+  await page.getByTestId('target-input').fill('虚构蓝3');
+  await page.getByTestId('start-button').click();
+  await page.waitForFunction(() => document.querySelector('[data-testid="page-viewport"]')?.dataset.page === 'observation');
+  const firstId = await page.getByTestId('observation-page').getAttribute('data-session-id');
+  check('LAN Go creates and opens observation successfully', /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(firstId));
+  await page.screenshot({ path: resolve(appRoot, 'evidence/m011-r3/screenshots/live-lan-observation.png') });
+  await page.getByTestId('end-observation').click();
+  await page.getByTestId('export-panel').waitFor();
+  check('LAN End opens save page', await page.getByTestId('export-ledger').isVisible());
+  await page.screenshot({ path: resolve(appRoot, 'evidence/m011-r3/screenshots/live-lan-save.png') });
+  await page.getByTestId('export-close').click(); await page.getByTestId('new-class').click();
+  await page.getByTestId('observer-input').fill('虚构下一场'); await page.getByTestId('target-input').fill('虚构红5');
+  await page.getByTestId('start-button').click(); await page.getByTestId('observation-page').waitFor();
+  check('LAN next class has a separate UUID and preserves ended class', await page.getByTestId('observation-page').getAttribute('data-session-id') !== firstId && /：2 场 · 已结束 1 场/.test(await page.getByTestId('m011-retained').innerText()));
+  await page.reload(); await page.getByTestId('home-shell').waitFor();
+  check('LAN actual reload clears mock state', await page.getByTestId('observer-input').inputValue() === '');
+  await page.goto(origin + '/?scenario=editor');`);
+await writeFile(new URL('./verify-m011-r3-live.mjs', import.meta.url), text);

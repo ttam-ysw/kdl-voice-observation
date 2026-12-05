@@ -1,0 +1,29 @@
+# Review and substitute RELEASE and RUN on the target host; not installed by M023.
+[Unit]
+Description=KDL private predeployment rehearsal
+After=network-online.target
+
+[Service]
+Type=simple
+User=kdl-rehearsal
+Group=kdl-rehearsal
+WorkingDirectory=/opt/kdl/releases/RELEASE
+EnvironmentFile=/etc/kdl-rehearsal/runtime.env
+ExecStartPre=/usr/bin/node scripts/start-m023-deployment.mjs --check
+ExecStart=/usr/bin/node scripts/start-m023-deployment.mjs
+# An authorization is single-run. Restarts must not refund or reset paid slots.
+Restart=no
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/kdl-rehearsal/RUN
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LimitCORE=0
+TimeoutStopSec=15
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+{
+  "name": "kdl-m006-contract-verification",
+  "private": true,
+  "type": "module",
+  "description": "M006 数据协议的虚构样例验证；不是网页工程或正式导出实现",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test *.test.mjs" },
+  "devDependencies": { "ajv": "8.17.1", "ajv-formats": "3.0.1" }
+}

@@ -1,0 +1,27 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/app.js",
+    "public/index.html",
+    "public/fixed-screen.css",
+    "public/fixed-screen.js",
+    "public/microphone.js",
+    "public/recorder-bridge.js",
+    "public/library-ui.css"
+  ],
+  "adjustments": [
+    "原卡片外观、品牌、录音按钮和颜料资源不变；新增/选中卡片及键盘恢复后仅滚动项目区域至可见。",
+    "三个管理提交按钮沿用原保存按钮的pointerdown防键盘失焦策略。",
+    "连接徽标按实际API成功状态，无新确认按钮或样例输入。"
+  ],
+  "verificationRefs": [
+    "evidence/project-connection/verification.json",
+    "evidence/project-connection/fixed-projects.png",
+    "evidence/project-connection/selected-custom.png",
+    "evidence/cards-attendance/verification.json",
+    "evidence/v12-regression/verification.json",
+    "evidence/connection-recovery/verification.json",
+    "evidence/live-v14/verification.json",
+    "evidence/deployment-v14.json"
+  ]
+}

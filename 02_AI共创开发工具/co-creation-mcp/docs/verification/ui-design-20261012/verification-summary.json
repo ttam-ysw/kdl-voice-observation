@@ -1,0 +1,24 @@
+{
+  "schema": "ui-design-maintenance-verification/v1",
+  "protectedFiles": 129,
+  "protectedFilesUnchanged": true,
+  "existingLibraryBindingsUnchanged": true,
+  "existingUiBaselineBindingUnchanged": true,
+  "workflowRevision": 979,
+  "installedVersion": "0.1.2+codex.20261012122136",
+  "installedSourceMatchedFiles": 8,
+  "oldInstalledPackagePreserved": true,
+  "pluginTests": {
+    "passed": 161,
+    "failed": 0
+  },
+  "libraryTests": {
+    "passed": 40,
+    "failed": 0
+  },
+  "installedHelperTests": {
+    "passed": 24,
+    "failed": 0
+  },
+  "checksDoNotProveUiAcceptance": true
+}

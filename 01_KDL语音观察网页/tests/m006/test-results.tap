@@ -1,0 +1,724 @@
+TAP version 13
+# Subtest: three strict schemas compile and the fictitious complete pair validates
+ok 1 - three strict schemas compile and the fictitious complete pair validates
+  ---
+  duration_ms: 101.3846
+  type: 'test'
+  ...
+# Subtest: snapshot excludes local storage, delivery and future confirmation/deletion state
+ok 2 - snapshot excludes local storage, delivery and future confirmation/deletion state
+  ---
+  duration_ms: 1.4566
+  type: 'test'
+  ...
+# Subtest: TXT preserves exact Unicode, whitespace, quotes, CR/LF and fake record headers
+ok 3 - TXT preserves exact Unicode, whitespace, quotes, CR/LF and fake record headers
+  ---
+  duration_ms: 1.0614
+  type: 'test'
+  ...
+# Subtest: TXT lists all original sequences, including revoked records and missing-audio exception
+ok 4 - TXT lists all original sequences, including revoked records and missing-audio exception
+  ---
+  duration_ms: 1.9614
+  type: 'test'
+  ...
+# Subtest: unfinished local session cannot become an export snapshot
+ok 5 - unfinished local session cannot become an export snapshot
+  ---
+  duration_ms: 1.5071
+  type: 'test'
+  ...
+# Subtest: export requires computed checksums, not the pre-export null placeholder
+ok 6 - export requires computed checksums, not the pre-export null placeholder
+  ---
+  duration_ms: 1.3868
+  type: 'test'
+  ...
+# Subtest: unknown analysis fields and leaked runtime fields are rejected by closed schemas
+ok 7 - unknown analysis fields and leaked runtime fields are rejected by closed schemas
+  ---
+  duration_ms: 1.3399
+  type: 'test'
+  ...
+# Subtest: swapping either export-set or snapshot identifier is detected
+ok 8 - swapping either export-set or snapshot identifier is detected
+  ---
+  duration_ms: 3.9883
+  type: 'test'
+  ...
+# Subtest: changing TXT, even only its line endings, is detected
+ok 9 - changing TXT, even only its line endings, is detected
+  ---
+  duration_ms: 1.2171
+  type: 'test'
+  ...
+# Subtest: changing JSON bytes after indexing is detected
+ok 10 - changing JSON bytes after indexing is detected
+  ---
+  duration_ms: 1.6599
+  type: 'test'
+  ...
+# Subtest: rehashing inconsistent TXT still fails content matching
+ok 11 - rehashing inconsistent TXT still fails content matching
+  ---
+  duration_ms: 1.1842
+  type: 'test'
+  ...
+# Subtest: corrupted original bytes fail size/hash verification
+ok 12 - corrupted original bytes fail size/hash verification
+  ---
+  duration_ms: 1.1257
+  type: 'test'
+  ...
+# Subtest: expected audio missing cannot masquerade as a complete pair
+ok 13 - expected audio missing cannot masquerade as a complete pair
+  ---
+  duration_ms: 1.0484
+  type: 'test'
+  ...
+# Subtest: claiming completeness with an unavailable expected clip fails
+ok 14 - claiming completeness with an unavailable expected clip fails
+  ---
+  duration_ms: 1.3406
+  type: 'test'
+  ...
+# Subtest: an explicitly recorded no-audio exception is not a missing ZIP member
+ok 15 - an explicitly recorded no-audio exception is not a missing ZIP member
+  ---
+  duration_ms: 1.1434
+  type: 'test'
+  ...
+# Subtest: revoked observations still require their original clips
+ok 16 - revoked observations still require their original clips
+  ---
+  duration_ms: 1.9642
+  type: 'test'
+  ...
+# Subtest: extra archive members and path traversal filenames are rejected
+ok 17 - extra archive members and path traversal filenames are rejected
+  ---
+  duration_ms: 1.7675
+  type: 'test'
+  ...
+# Subtest: reordered records, duplicate identities and broken audio joins are rejected
+ok 18 - reordered records, duplicate identities and broken audio joins are rejected
+  ---
+  duration_ms: 5.0119
+  type: 'test'
+  ...
+# Subtest: malformed UTF-8 and invalid JSON are rejected
+ok 19 - malformed UTF-8 and invalid JSON are rejected
+  ---
+  duration_ms: 0.8463
+  type: 'test'
+  ...
+# Subtest: immutable snapshot bytes are reused and cannot change under the same snapshot ID
+ok 20 - immutable snapshot bytes are reused and cannot change under the same snapshot ID
+  ---
+  duration_ms: 1.3588
+  type: 'test'
+  ...
+# Subtest: matching hashes cannot conceal an edited-text or revocation history mismatch
+ok 21 - matching hashes cannot conceal an edited-text or revocation history mismatch
+  ---
+  duration_ms: 3.0442
+  type: 'test'
+  ...
+# Subtest: checked-in illustrative text and JSON bytes match the reproducible synthetic model
+ok 22 - checked-in illustrative text and JSON bytes match the reproducible synthetic model
+  ---
+  duration_ms: 1.2079
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious confirmedLocal
+ok 23 - invariants accept fictitious confirmedLocal
+  ---
+  duration_ms: 2.5467
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious awaitingConfirmationLocal
+ok 24 - invariants accept fictitious awaitingConfirmationLocal
+  ---
+  duration_ms: 0.2853
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious unexportedLocal
+ok 25 - invariants accept fictitious unexportedLocal
+  ---
+  duration_ms: 0.2589
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious notStartedLocal
+ok 26 - invariants accept fictitious notStartedLocal
+  ---
+  duration_ms: 0.1729
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious activeAndPending
+ok 27 - invariants accept fictitious activeAndPending
+  ---
+  duration_ms: 0.5767
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious reconfirmedLocal
+ok 28 - invariants accept fictitious reconfirmedLocal
+  ---
+  duration_ms: 0.25
+  type: 'test'
+  ...
+# Subtest: invariants accept fictitious deletedLocal
+ok 29 - invariants accept fictitious deletedLocal
+  ---
+  duration_ms: 1.3611
+  type: 'test'
+  ...
+# Subtest: captureOrder may have abandoned-draft gaps; formal sequence remains continuous
+ok 30 - captureOrder may have abandoned-draft gaps; formal sequence remains continuous
+  ---
+  duration_ms: 0.1942
+  type: 'test'
+  ...
+# Subtest: observed wall clock moving backwards does not reorder classroom evidence
+ok 31 - observed wall clock moving backwards does not reorder classroom evidence
+  ---
+  duration_ms: 0.195
+  type: 'test'
+  ...
+# Subtest: unknown future error code is retained without inventing a mapping
+ok 32 - unknown future error code is retained without inventing a mapping
+  ---
+  duration_ms: 0.23
+  type: 'test'
+  ...
+# Subtest: duration unavailable remains null where short-audio decision does not depend on it
+ok 33 - duration unavailable remains null where short-audio decision does not depend on it
+  ---
+  duration_ms: 0.8741
+  type: 'test'
+  ...
+# Subtest: unexported local metadata need not invent an exported filename
+ok 34 - unexported local metadata need not invent an exported filename
+  ---
+  duration_ms: 0.2232
+  type: 'test'
+  ...
+# Subtest: duplicate finalization guard rejected
+ok 35 - duplicate finalization guard rejected
+  ---
+  duration_ms: 0.3254
+  type: 'test'
+  ...
+# Subtest: duplicate capture order rejected
+ok 36 - duplicate capture order rejected
+  ---
+  duration_ms: 0.3154
+  type: 'test'
+  ...
+# Subtest: duplicate formal sequence rejected
+ok 37 - duplicate formal sequence rejected
+  ---
+  duration_ms: 0.186
+  type: 'test'
+  ...
+# Subtest: formal sequence gap rejected
+ok 38 - formal sequence gap rejected
+  ---
+  duration_ms: 0.1634
+  type: 'test'
+  ...
+# Subtest: classroom order cannot follow ASR return order
+ok 39 - classroom order cannot follow ASR return order
+  ---
+  duration_ms: 0.1518
+  type: 'test'
+  ...
+# Subtest: draft cannot simultaneously share finalized observation
+ok 40 - draft cannot simultaneously share finalized observation
+  ---
+  duration_ms: 0.1727
+  type: 'test'
+  ...
+# Subtest: later record cannot bypass earlier pending observation
+ok 41 - later record cannot bypass earlier pending observation
+  ---
+  duration_ms: 0.2036
+  type: 'test'
+  ...
+# Subtest: pending list retains capture order
+ok 42 - pending list retains capture order
+  ---
+  duration_ms: 0.1826
+  type: 'test'
+  ...
+# Subtest: queued audio requires saved reference
+ok 43 - queued audio requires saved reference
+  ---
+  duration_ms: 0.1797
+  type: 'test'
+  ...
+# Subtest: queue must recover selected attempt
+ok 44 - queue must recover selected attempt
+  ---
+  duration_ms: 0.1549
+  type: 'test'
+  ...
+# Subtest: ready queue item must retain first returned text
+ok 45 - ready queue item must retain first returned text
+  ---
+  duration_ms: 0.1282
+  type: 'test'
+  ...
+# Subtest: draft cannot consume a formal sequence
+ok 46 - draft cannot consume a formal sequence
+  ---
+  duration_ms: 0.1615
+  type: 'test'
+  ...
+# Subtest: ordinary record cannot lose its asset
+ok 47 - ordinary record cannot lose its asset
+  ---
+  duration_ms: 0.1564
+  type: 'test'
+  ...
+# Subtest: ordinary record cannot own two formal assets
+ok 48 - ordinary record cannot own two formal assets
+  ---
+  duration_ms: 0.728
+  type: 'test'
+  ...
+# Subtest: audio from another record cannot be attached
+ok 49 - audio from another record cannot be attached
+  ---
+  duration_ms: 0.1798
+  type: 'test'
+  ...
+# Subtest: unselected rerecord attempt cannot be called source
+ok 50 - unselected rerecord attempt cannot be called source
+  ---
+  duration_ms: 0.1531
+  type: 'test'
+  ...
+# Subtest: missing-audio exception cannot invent audio id
+ok 51 - missing-audio exception cannot invent audio id
+  ---
+  duration_ms: 0.1333
+  type: 'test'
+  ...
+# Subtest: missing-audio exception must retain permanent review reason
+ok 52 - missing-audio exception must retain permanent review reason
+  ---
+  duration_ms: 0.1278
+  type: 'test'
+  ...
+# Subtest: short-audio reason must agree with actual duration
+ok 53 - short-audio reason must agree with actual duration
+  ---
+  duration_ms: 0.1351
+  type: 'test'
+  ...
+# Subtest: unknown duration cannot prove short audio
+ok 54 - unknown duration cannot prove short audio
+  ---
+  duration_ms: 0.1467
+  type: 'test'
+  ...
+# Subtest: max-duration formal record cannot retain failed ASR
+ok 55 - max-duration formal record cannot retain failed ASR
+  ---
+  duration_ms: 0.1265
+  type: 'test'
+  ...
+# Subtest: cross-session audio key rejected
+ok 56 - cross-session audio key rejected
+  ---
+  duration_ms: 0.1904
+  type: 'test'
+  ...
+# Subtest: raw text overwrite breaks the first revision link
+ok 57 - raw text overwrite breaks the first revision link
+  ---
+  duration_ms: 0.155
+  type: 'test'
+  ...
+# Subtest: editedText must replay to current text
+ok 58 - editedText must replay to current text
+  ---
+  duration_ms: 0.1294
+  type: 'test'
+  ...
+# Subtest: revoke state cannot exist without history
+ok 59 - revoke state cannot exist without history
+  ---
+  duration_ms: 0.1217
+  type: 'test'
+  ...
+# Subtest: duplicate revoke event rejected
+ok 60 - duplicate revoke event rejected
+  ---
+  duration_ms: 0.1475
+  type: 'test'
+  ...
+# Subtest: editing a revoked record requires restore first
+ok 61 - editing a revoked record requires restore first
+  ---
+  duration_ms: 0.2147
+  type: 'test'
+  ...
+# Subtest: resolved error requires a preceding raised event
+ok 62 - resolved error requires a preceding raised event
+  ---
+  duration_ms: 0.3546
+  type: 'test'
+  ...
+# Subtest: error resolution cannot change issue identity
+ok 63 - error resolution cannot change issue identity
+  ---
+  duration_ms: 0.6134
+  type: 'test'
+  ...
+# Subtest: clearing current issues cannot erase unresolved history
+ok 64 - clearing current issues cannot erase unresolved history
+  ---
+  duration_ms: 0.2692
+  type: 'test'
+  ...
+# Subtest: non-null main error cannot refer to empty activeIssues
+ok 65 - non-null main error cannot refer to empty activeIssues
+  ---
+  duration_ms: 0.1458
+  type: 'test'
+  ...
+# Subtest: ended classroom cannot contain active recording
+ok 66 - ended classroom cannot contain active recording
+  ---
+  duration_ms: 0.1602
+  type: 'test'
+  ...
+# Subtest: canEnd cannot be true while pending ASR exists
+ok 67 - canEnd cannot be true while pending ASR exists
+  ---
+  duration_ms: 0.1372
+  type: 'test'
+  ...
+# Subtest: manifest must contain every record including missing-audio exception
+ok 68 - manifest must contain every record including missing-audio exception
+  ---
+  duration_ms: 0.172
+  type: 'test'
+  ...
+# Subtest: manifest must not contain future delivery result
+ok 69 - manifest must not contain future delivery result
+  ---
+  duration_ms: 0.1368
+  type: 'test'
+  ...
+# Subtest: runtime batch must match fixed manifest
+ok 70 - runtime batch must match fixed manifest
+  ---
+  duration_ms: 0.1313
+  type: 'test'
+  ...
+# Subtest: audio delivery cannot precede successful ledger delivery
+ok 71 - audio delivery cannot precede successful ledger delivery
+  ---
+  duration_ms: 0.1278
+  type: 'test'
+  ...
+# Subtest: completed export cannot omit audio delivery
+ok 72 - completed export cannot omit audio delivery
+  ---
+  duration_ms: 0.1245
+  type: 'test'
+  ...
+# Subtest: handoff alone cannot start retention timer
+ok 73 - handoff alone cannot start retention timer
+  ---
+  duration_ms: 0.1368
+  type: 'test'
+  ...
+# Subtest: reminder is calculated from confirmation instead of lesson end
+ok 74 - reminder is calculated from confirmation instead of lesson end
+  ---
+  duration_ms: 0.1296
+  type: 'test'
+  ...
+# Subtest: new confirmation replaces reminder anchor but not history
+ok 75 - new confirmation replaces reminder anchor but not history
+  ---
+  duration_ms: 0.2207
+  type: 'test'
+  ...
+# Subtest: automatic audio deletion is forbidden even when reminder is due
+ok 76 - automatic audio deletion is forbidden even when reminder is due
+  ---
+  duration_ms: 0.1547
+  type: 'test'
+  ...
+# Subtest: deleted evidence must have confirmed export linkage
+ok 77 - deleted evidence must have confirmed export linkage
+  ---
+  duration_ms: 0.8261
+  type: 'test'
+  ...
+# Subtest: deletion must retain explicit user action
+ok 78 - deletion must retain explicit user action
+  ---
+  duration_ms: 1.3965
+  type: 'test'
+  ...
+# Subtest: deletion scope is whole class rather than arbitrary record subset
+ok 79 - deletion scope is whole class rather than arbitrary record subset
+  ---
+  duration_ms: 0.9697
+  type: 'test'
+  ...
+# Subtest: deleted audio cannot be relabelled as absent at capture
+ok 80 - deleted audio cannot be relabelled as absent at capture
+  ---
+  duration_ms: 0.7628
+  type: 'test'
+  ...
+# Subtest: deleted metadata must retain a deletion history
+ok 81 - deleted metadata must retain a deletion history
+  ---
+  duration_ms: 0.6104
+  type: 'test'
+  ...
+# Subtest: deleted status requires all audio removed
+ok 82 - deleted status requires all audio removed
+  ---
+  duration_ms: 0.6162
+  type: 'test'
+  ...
+# Subtest: due reminder leaves original audio present until explicit user deletion
+ok 83 - due reminder leaves original audio present until explicit user deletion
+  ---
+  duration_ms: 0.9067
+  type: 'test'
+  ...
+# Subtest: subsequent confirmed export preserves old batch and restarts seven-day reminder
+ok 84 - subsequent confirmed export preserves old batch and restarts seven-day reminder
+  ---
+  duration_ms: 0.3963
+  type: 'test'
+  ...
+# Subtest: whole-session deletion preserves records, first text, audio metadata and fixed exported manifest
+ok 85 - whole-session deletion preserves records, first text, audio metadata and fixed exported manifest
+  ---
+  duration_ms: 1.2145
+  type: 'test'
+  ...
+# Subtest: trusted previous snapshot detects coordinated raw-text and history rewrite
+ok 86 - trusted previous snapshot detects coordinated raw-text and history rewrite
+  ---
+  duration_ms: 0.2906
+  type: 'test'
+  ...
+# Subtest: transition preserves observation identity and config once classroom starts
+ok 87 - transition preserves observation identity and config once classroom starts
+  ---
+  duration_ms: 0.2594
+  type: 'test'
+  ...
+# Subtest: transition detects original timestamp overwrite without using timestamp to sort
+ok 88 - transition detects original timestamp overwrite without using timestamp to sort
+  ---
+  duration_ms: 0.2293
+  type: 'test'
+  ...
+# Subtest: transition refuses deletion of previous error, revision or export history
+ok 89 - transition refuses deletion of previous error, revision or export history
+  ---
+  duration_ms: 0.2436
+  type: 'test'
+  ...
+# Subtest: transition retains previous playable rerecord slot until archive
+ok 90 - transition retains previous playable rerecord slot until archive
+  ---
+  duration_ms: 0.2148
+  type: 'test'
+  ...
+# Subtest: transition cannot overwrite already returned first ASR result awaiting order
+ok 91 - transition cannot overwrite already returned first ASR result awaiting order
+  ---
+  duration_ms: 0.1712
+  type: 'test'
+  ...
+# Subtest: transition cannot silently drop a pending observation with no matching archive
+ok 92 - transition cannot silently drop a pending observation with no matching archive
+  ---
+  duration_ms: 0.1771
+  type: 'test'
+  ...
+# Subtest: transition preserves acquisition outcomes and technical review flags after archive
+ok 93 - transition preserves acquisition outcomes and technical review flags after archive
+  ---
+  duration_ms: 0.2048
+  type: 'test'
+  ...
+# Subtest: exported projection replays the same revision history without inventing local storage fields
+ok 94 - exported projection replays the same revision history without inventing local storage fields
+  ---
+  duration_ms: 0.7401
+  type: 'test'
+  ...
+# Subtest: main error follows storage before ASR at the same severity
+ok 95 - main error follows storage before ASR at the same severity
+  ---
+  duration_ms: 0.4953
+  type: 'test'
+  ...
+# Subtest: known capture policy version cannot silently change its agreed threshold
+ok 96 - known capture policy version cannot silently change its agreed threshold
+  ---
+  duration_ms: 0.255
+  type: 'test'
+  ...
+# Subtest: draft error history survives retry even if current error is cleared
+ok 97 - draft error history survives retry even if current error is cleared
+  ---
+  duration_ms: 0.3151
+  type: 'test'
+  ...
+# Subtest: archive filename must include the current export batch id
+ok 98 - archive filename must include the current export batch id
+  ---
+  duration_ms: 0.4854
+  type: 'test'
+  ...
+# Subtest: handed-off ledger cannot omit the required TXT file
+ok 99 - handed-off ledger cannot omit the required TXT file
+  ---
+  duration_ms: 0.2175
+  type: 'test'
+  ...
+# Subtest: handed-off audio cannot claim undeclared or duplicate files
+ok 100 - handed-off audio cannot claim undeclared or duplicate files
+  ---
+  duration_ms: 0.1843
+  type: 'test'
+  ...
+# Subtest: package contains order is immaterial while membership remains exact
+ok 101 - package contains order is immaterial while membership remains exact
+  ---
+  duration_ms: 0.156
+  type: 'test'
+  ...
+# Subtest: new partial batch keeps the previous complete confirmed retention anchor
+ok 102 - new partial batch keeps the previous complete confirmed retention anchor
+  ---
+  duration_ms: 0.3168
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts confirmedLocal
+ok 103 - strict local schema accepts confirmedLocal
+  ---
+  duration_ms: 67.6684
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts awaitingConfirmationLocal
+ok 104 - strict local schema accepts awaitingConfirmationLocal
+  ---
+  duration_ms: 0.6952
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts unexportedLocal
+ok 105 - strict local schema accepts unexportedLocal
+  ---
+  duration_ms: 0.4315
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts notStartedLocal
+ok 106 - strict local schema accepts notStartedLocal
+  ---
+  duration_ms: 1.9398
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts activeAndPending
+ok 107 - strict local schema accepts activeAndPending
+  ---
+  duration_ms: 2.4499
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts reconfirmedLocal
+ok 108 - strict local schema accepts reconfirmedLocal
+  ---
+  duration_ms: 0.4494
+  type: 'test'
+  ...
+# Subtest: strict local schema accepts deletedLocal
+ok 109 - strict local schema accepts deletedLocal
+  ---
+  duration_ms: 1.9719
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects missing raw original
+ok 110 - strict local schema rejects missing raw original
+  ---
+  duration_ms: 0.5956
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects invalid timestamp
+ok 111 - strict local schema rejects invalid timestamp
+  ---
+  duration_ms: 0.4789
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects unfinished formal record
+ok 112 - strict local schema rejects unfinished formal record
+  ---
+  duration_ms: 0.3725
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects fake audio missing exception
+ok 113 - strict local schema rejects fake audio missing exception
+  ---
+  duration_ms: 0.3529
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects missing review signal
+ok 114 - strict local schema rejects missing review signal
+  ---
+  duration_ms: 0.52
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects empty byte evidence
+ok 115 - strict local schema rejects empty byte evidence
+  ---
+  duration_ms: 0.4009
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects empty first raw text
+ok 116 - strict local schema rejects empty first raw text
+  ---
+  duration_ms: 0.2466
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects invented student assignment
+ok 117 - strict local schema rejects invented student assignment
+  ---
+  duration_ms: 0.2803
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects unsafe free-text error context
+ok 118 - strict local schema rejects unsafe free-text error context
+  ---
+  duration_ms: 0.2644
+  type: 'test'
+  ...
+# Subtest: strict local schema rejects automatic deletion setting
+ok 119 - strict local schema rejects automatic deletion setting
+  ---
+  duration_ms: 0.2606
+  type: 'test'
+  ...
+1..119
+# tests 119
+# suites 0
+# pass 119
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 335.1152

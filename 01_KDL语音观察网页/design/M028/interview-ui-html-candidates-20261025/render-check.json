@@ -1,0 +1,62 @@
+{
+  "kind": "STATIC_HTML_RENDER_ONLY",
+  "renderer": "Local Chromium via Playwright",
+  "date": "2026-10-25",
+  "layout": [
+    {
+      "id": "01",
+      "screen": {
+        "width": 390,
+        "height": 844
+      },
+      "footerInside": true,
+      "overflow": []
+    },
+    {
+      "id": "02",
+      "screen": {
+        "width": 390,
+        "height": 844
+      },
+      "footerInside": true,
+      "overflow": []
+    },
+    {
+      "id": "03",
+      "screen": {
+        "width": 390,
+        "height": 844
+      },
+      "footerInside": true,
+      "overflow": []
+    },
+    {
+      "id": "04",
+      "screen": {
+        "width": 390,
+        "height": 844
+      },
+      "footerInside": true,
+      "overflow": []
+    },
+    {
+      "id": "05",
+      "screen": {
+        "width": 390,
+        "height": 844
+      },
+      "footerInside": true,
+      "overflow": []
+    }
+  ],
+  "errors": [],
+  "externalRequests": 0,
+  "outputs": [
+    "00-overview.png",
+    "01-dialogue.png",
+    "02-caption.png",
+    "03-cards.png",
+    "04-timeline.png",
+    "05-guide.png"
+  ]
+}

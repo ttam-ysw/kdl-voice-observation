@@ -1,0 +1,21 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/app.js",
+    "public/fixed-screen.css",
+    "public/sw.js",
+    "public/library-ui.css"
+  ],
+  "adjustments": [
+    "保留绑定库原卡片外观与品牌，按用户要求单排横向滚动，不换行，选中项横向定位。",
+    "祖先允许两个方向内部滑动，整页仍固定并禁止缩放；录音按钮与冻结资源保留。"
+  ],
+  "verificationRefs": [
+    "evidence/horizontal-projects/verification.json",
+    "evidence/horizontal-projects/selected-custom.png",
+    "evidence/cards-attendance/verification.json",
+    "evidence/v12-regression/verification.json",
+    "evidence/live-v15/verification.json",
+    "evidence/deployment-v15.json"
+  ]
+}

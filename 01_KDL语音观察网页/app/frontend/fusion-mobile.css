@@ -1,0 +1,94 @@
+/* The demo always presents the phone journey, including in a wide desktop tab. */
+.fusion-demo-body { margin:0; background:#e9edf2; overflow:hidden; }
+.fusion-phone-app { width:min(100%,430px); height:100dvh; margin:0 auto; display:flex; flex-direction:column; overflow:hidden; background:var(--kdl-canvas); box-shadow:0 0 0 1px #dce1e5,0 12px 60px #18232d12; }
+.fusion-phone-app .fusion-demo-notice { flex:none; font-size:.6875rem; padding:7px 10px; line-height:1.5; }
+.fusion-screen-host { flex:1; min-height:0; overflow:hidden; container-type:size; }
+.fusion-phone-app .portal { max-width:none; height:100%; min-height:0; padding:0 18px max(24px,env(safe-area-inset-bottom)); overflow:auto; overscroll-behavior:contain; }
+.fusion-phone-app .portal-top { min-height:80px; gap:10px; }
+.fusion-phone-app .portal-top .kdl-brand { gap:10px; }
+.fusion-phone-app .portal-top .kdl-brand__logo { width:64px; }
+.fusion-phone-app .portal-top .kdl-brand__title { font-size:1rem; }
+.fusion-phone-app .portal-account { font-size:.7rem; max-width:95px; }
+.fusion-phone-app .portal-shell { display:block; min-height:0; }
+.fusion-phone-app .portal-sidebar { border-right:0; border-bottom:1px solid var(--kdl-border); padding:18px 0; }
+.fusion-phone-app .portal-sidebar h2,.fusion-phone-app .portal-sidebar-note { display:none; }
+.fusion-phone-app .portal-global-actions { grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
+.fusion-phone-app .portal-global-actions button { min-height:48px; font-size:.8125rem; padding-inline:10px; }
+.fusion-phone-app .portal-sidebar nav { display:flex; gap:8px; overflow:auto; margin-top:12px; }
+.fusion-phone-app .portal-class-link { min-width:155px; flex-shrink:0; padding:14px; }
+.fusion-phone-app .portal-main { padding:22px 0 0; }
+.fusion-phone-app .portal-main h1 { font-size:1.6rem; }
+.fusion-phone-app .portal-lead { font-size:.875rem; margin-bottom:20px; }
+.fusion-phone-app .portal-panel { padding:18px; }
+.fusion-phone-app .portal-panel-head { gap:8px; }
+.fusion-phone-app .portal-stats { gap:8px; margin:18px 0; }
+.fusion-phone-app .portal-stats>div { padding:15px 10px; }
+.fusion-phone-app .portal-stats strong { font-size:1.4rem; }
+.fusion-phone-app .portal-main>[data-testid='enter-class'],.fusion-phone-app .portal-main>[data-testid='start-class'] { width:100%; min-height:48px; }
+.fusion-phone-app .portal-legacy { margin-top:24px; }
+.fusion-phone-app .fusion-workspace { max-width:none; height:100%; padding:0 18px max(8px,env(safe-area-inset-bottom)); }
+.fusion-phone-app .fusion-header { min-height:68px; gap:4px; }
+.fusion-phone-app .fusion-header .kdl-brand { gap:0; }
+.fusion-phone-app .fusion-header .kdl-brand__logo { width:56px; }
+.fusion-phone-app .fusion-header .kdl-brand__title { display:none; }
+.fusion-phone-app .fusion-header>button:not(.fusion-icon) { min-height:44px; padding:9px 12px; font-size:.8125rem; }
+.fusion-phone-app .fusion-header .fusion-icon { min-width:44px; width:44px; padding:8px; }
+.fusion-phone-app .fusion-class { padding:16px 0; }
+.fusion-phone-app .fusion-class h1 { font-size:1.5rem; margin:6px 0; }
+.fusion-phone-app .fusion-layout { display:flex; gap:0; }
+.fusion-phone-app .fusion-content { width:100%; }
+.fusion-phone-app .fusion-aside { display:none; }
+.fusion-phone-app .fusion-guidance { padding:12px; gap:10px; }
+.fusion-phone-app .fusion-guidance h2 { font-size:.875rem; }
+.fusion-phone-app .fusion-guidance p { font-size:.75rem; }
+.fusion-phone-app .fusion-list-head { margin:14px 3px 10px; }
+.fusion-phone-app .fusion-inline-analysis .fusion-tag { font-size:.7rem; padding:4px 8px; }
+.fusion-phone-app .fusion-original[data-fixed] .m021-observation { display:flex; flex-direction:column; }
+.fusion-phone-app .fusion-dock-hint { font-size:.6875rem; }
+
+/* Discrete rail, tick marks and circular thumb follow the supplied Codex reference. */
+.fusion-direction { --direction-progress:100%; margin-top:14px; }
+.fusion-direction-label { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.fusion-dialog .fusion-direction-label label { margin:0; color:var(--kdl-text-secondary); font-size:.75rem; }
+.fusion-direction-label output { font-size:.9375rem; font-weight:650; color:#155eef; }
+.fusion-direction-control { position:relative; height:52px; margin-top:2px; }
+.fusion-direction-rail { position:absolute; top:11px; left:20px; right:20px; height:30px; border-radius:18px; background:linear-gradient(to right,#155eef 0%,#155eef var(--direction-progress),#e4eaf2 var(--direction-progress),#e4eaf2 100%); pointer-events:none; }
+.fusion-direction-rail i { position:absolute; top:12px; width:6px; height:6px; border-radius:50%; background:#879bb5; transform:translateX(-50%); }
+.fusion-direction-rail i:nth-child(-n+3) { background:#a9c4ff; }
+.fusion-dialog .fusion-direction input[type='range'] { appearance:none; -webkit-appearance:none; position:relative; z-index:1; width:100%; min-height:52px; height:52px; margin:0; padding:0; border:0; background:transparent; border-radius:18px; cursor:pointer; touch-action:pan-y; }
+.fusion-direction input::-webkit-slider-runnable-track { height:40px; background:transparent; border:0; }
+.fusion-direction input::-webkit-slider-thumb { -webkit-appearance:none; width:40px; height:40px; border-radius:50%; border:1px solid #d8e1ee; background:white; box-shadow:0 2px 7px #18232d26; }
+.fusion-direction input::-moz-range-track { height:40px; background:transparent; border:0; }
+.fusion-direction input::-moz-range-thumb { width:38px; height:38px; border-radius:50%; border:1px solid #d8e1ee; background:white; box-shadow:0 2px 7px #18232d26; }
+.fusion-direction-stops { display:flex; justify-content:space-between; gap:8px; font-size:.6875rem; color:var(--kdl-text-secondary); }
+.fusion-direction-stops span { flex:1; text-align:center; }
+.fusion-direction-stops span:first-child { text-align:left; }.fusion-direction-stops span:last-child { text-align:right; }
+.fusion-direction-stops .is-current { color:#155eef; font-weight:650; }
+.fusion-dialog .fusion-direction-unavailable { display:flex; align-items:center; gap:10px; min-height:44px; margin:8px 0 0; font-size:.8125rem; cursor:pointer; }
+.fusion-direction-unavailable input[type='checkbox'] { width:20px; height:20px; margin:0; accent-color:#155eef; flex:none; }
+.fusion-direction.is-unavailable .fusion-direction-control,.fusion-direction.is-unavailable .fusion-direction-stops { opacity:.4; }
+.fusion-direction.is-unavailable input[type='range'] { cursor:not-allowed; }
+.fusion-direction.is-unavailable .fusion-direction-label output { color:var(--kdl-text-secondary); }
+.fusion-direction.is-unavailable .fusion-direction-rail { background:#a7b2c1; }
+.fusion-direction-unavailable input:focus-visible { outline:2px solid var(--kdl-focus); outline-offset:3px; }
+.fusion-motion-dialog .m021-record-detail-head { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; gap:8px; padding:10px 12px; }
+.fusion-motion-dialog .m021-record-detail-head h2 { text-align:center; min-width:0; }
+@media(min-width:761px){.fusion-phone-app { width:min(430px,calc(100dvh * 9 / 19.5)); }}
+@media(max-height:660px){
+ .fusion-phone-app .fusion-class { padding:10px 0; }
+ .fusion-phone-app .fusion-class .fusion-eyebrow,.fusion-phone-app .fusion-step-number { display:none; }
+ .fusion-phone-app .fusion-header { min-height:60px; }
+ .fusion-phone-app .fusion-guidance { padding:9px 10px; }
+ .fusion-phone-app .fusion-list-head { margin:10px 3px 7px; }
+}
+@media(max-width:355px){.fusion-phone-app .portal,.fusion-phone-app .fusion-workspace { padding-inline:12px; }}
+/* Short screens and enlarged text reserve space for the record list and recorder. */
+@container (max-height:40em){
+ .fusion-phone-app .fusion-guidance,.fusion-phone-app .fusion-class .fusion-eyebrow { display:none; }
+ .fusion-phone-app .fusion-class { padding:8px 0; }
+}
+@media(forced-colors:active){.fusion-direction-rail { background:Canvas; border:1px solid CanvasText; }.fusion-direction input::-webkit-slider-thumb { background:Highlight; border-color:CanvasText; }}
+
+.fusion-export-screen { height:100%; display:flex; flex-direction:column; overflow:hidden; padding:12px; box-sizing:border-box; }
+.fusion-export-screen>button { flex:none; align-self:flex-start; margin-bottom:10px; }
+.fusion-export-screen>.m021-workspace { flex:1; height:auto; min-height:0; }

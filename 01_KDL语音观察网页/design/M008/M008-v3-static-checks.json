@@ -1,0 +1,93 @@
+{
+  "kind": "static-design-only",
+  "artifacts": [
+    {
+      "file": "M008-v3-主要界面.svg",
+      "sha256": "87231d00078eae6f55cc6e60dcb0764da2fc3872236616fb6223a1a6052993a3"
+    },
+    {
+      "file": "M008-v3-主要界面.png",
+      "sha256": "cb11fb166bd0cbaafc752e26f6de9fbed1e08d92400c258cee3e8572d2714c19",
+      "width": 1120,
+      "height": 1136
+    },
+    {
+      "file": "M008-v3-录音按钮两状态.svg",
+      "sha256": "18c84bcc603d909ff68dc1d1088aa30c2457cc2111badfec4e0785c0414df646"
+    },
+    {
+      "file": "M008-v3-录音按钮两状态.png",
+      "sha256": "1178b989207362bc9039d995e1a2e4e1eac971cda4f4b9a5c172ed81f5373e58",
+      "width": 1120,
+      "height": 1136
+    },
+    {
+      "file": "M008-v3-录音控件放大.svg",
+      "sha256": "5692b5b90dffb6a6670a59fe7d1d9d5a9437f686712578a9a76ee0a3f2e9c8d0"
+    },
+    {
+      "file": "M008-v3-录音控件放大.png",
+      "sha256": "94c1a094f6543c60f7b648844906739b66cc8532b694e6a38073ad40dab13398",
+      "width": 1120,
+      "height": 454
+    }
+  ],
+  "contrastChecks": [
+    {
+      "fg": "idleText",
+      "bg": "idleSurface",
+      "ratio": 15.94,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "idleBorder",
+      "bg": "idleSurface",
+      "ratio": 3.74,
+      "min": 3,
+      "pass": true
+    },
+    {
+      "fg": "voiceText",
+      "bg": "canvas",
+      "ratio": 10.76,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "wave",
+      "bg": "voiceCore",
+      "ratio": 7.02,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "wave",
+      "bg": "voiceBlue",
+      "ratio": 5.37,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "fg": "wave",
+      "bg": "startRed",
+      "ratio": 5.45,
+      "min": 4.5,
+      "pass": true
+    }
+  ],
+  "gradientChecks": [
+    {
+      "label": "录音标题",
+      "minRatio": 8.1,
+      "pass": true
+    },
+    {
+      "label": "松开说明",
+      "minRatio": 6.06,
+      "pass": true
+    }
+  ],
+  "originalV2SourceUnchanged": true,
+  "productImplemented": false
+}

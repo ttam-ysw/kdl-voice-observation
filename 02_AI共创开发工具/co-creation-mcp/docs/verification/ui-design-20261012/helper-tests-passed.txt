@@ -1,0 +1,32 @@
+✔ read-only discovery does not create configuration or workflow for an unconfigured project (18.2421ms)
+✔ disabled configuration and missing library allow independent work (13.0845ms)
+✔ search is compact and category/query scoped, supports context cache (18.1596ms)
+✔ design discovery is read-only and does not initialize or inherit project rules (10.7248ms)
+✔ legacy projects without design guidance keep resource resolution available (20.6907ms)
+✔ design command returns traceable local rules and examples without approval or file mutation (21.5433ms)
+✔ changing page or style rules invalidates both design and resource discovery caches (32.5945ms)
+✔ invalid or missing design references do not bypass containment or block ordinary resources (32.5355ms)
+✔ design references reject redirected paths and respect disabled project configuration (14.3943ms)
+✔ resolve closes JS and CSS dependencies, skips unrelated changed source (13.4017ms)
+✔ selected source corruption is refused and not repinned (16.1081ms)
+✔ manifest or index drift is refused before reuse (16.9862ms)
+✔ brand disabled by default; explicit brand permission allows hash-checked export (17.7272ms)
+✔ brand file guard also applies to an unbranded resource with a branded dependency (13.0698ms)
+✔ library category policy applies to selected resources (13.9675ms)
+✔ absolute root mandatory; copied config/workflow and two state folders rejected (11.7409ms)
+✔ legacy state directory reused without new directory or workflow writes (11.5041ms)
+✔ different projects never inherit binding; external shared library requires explicit permission (12.7241ms)
+✔ exports selected closure into a new project folder and refuses overwrite/traversal/state (57.6254ms)
+✔ symlink/junction destination escapes and state redirects are rejected (13.6228ms)
+✔ usage receipts append hashes and evidence without changing workflow or acceptance (29.0742ms)
+✔ usage refuses foreign goal, missing evidence, external paths and baseline-as-target (40.8307ms)
+✔ bundled helper remains standalone outside repository and installed cwd (63.1319ms)
+✔ unsupported bare/computed imports are reported, not silently exported as complete (23.9338ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 600.6805

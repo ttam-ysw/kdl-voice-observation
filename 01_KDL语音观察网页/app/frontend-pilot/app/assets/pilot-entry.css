@@ -1,0 +1,52 @@
+/* Match src/main.ts exactly: historical cascade first, pilot overrides last. */
+@import '../../../frontend/tokens.css';
+@import '../../../frontend/styles.css';
+@import '../../../frontend/observation.css';
+@import '../../../frontend/interaction.css';
+@import '../../../frontend/m011.css';
+@import '../../../frontend/fixed-layout.css';
+@import '../../../frontend/m012.css';
+@import '../../../frontend/m014.css';
+@import '../../../frontend/m015.css';
+@import '../../../frontend/m019.css';
+@import '../../../frontend/m021.css';
+@import '../../../frontend/fusion-workspace.css';
+@import '../../../frontend/fusion-mobile.css';
+@import '../../../frontend/fusion-card-portal.css';
+@import '../../../frontend/fusion-card-review.css';
+@import '../../../frontend/fusion-processing.css';
+@import '../../../frontend/fusion-coverage.css';
+@import '../../../frontend/fusion-touch.css';
+@import '../../../frontend/online-classroom.css';
+@import '../../../frontend/interview.css';
+@import '../../../frontend/online-reading-layout.css';
+@import '../../../frontend/single-screen.css';
+@import '../../src/pilot.css';
+@import '../../src/ui/tokens.css';
+
+/* Nuxt adds a root node; preserve the old one-screen #app layout within it. */
+#__nuxt{height:100dvh;min-height:0;overflow:hidden}
+#app[data-nuxt-route]{position:relative}
+.nuxt-preview-device,.nuxt-preview-phone{display:contents}
+.nuxt-preview-label{display:none}
+/* Enabled only by the isolated preview launcher; ordinary phones keep full screen. */
+html[data-kdl-preview],html[data-kdl-preview] body{width:100%;height:100%;margin:0;overflow:hidden;background:#e9eef0}
+html[data-kdl-preview] #__nuxt{height:100%;overflow:hidden}
+html[data-kdl-preview] .nuxt-preview-device{position:absolute;left:50%;top:50%;display:flex;flex-direction:column;width:406px;height:860px;transform:translate(-50%,-50%) scale(var(--kdl-preview-scale,1));transform-origin:center}
+html[data-kdl-preview] .nuxt-preview-label{position:absolute;top:-42px;left:0;width:100%;box-sizing:border-box;display:flex;height:30px;align-items:center;justify-content:space-between;padding:0 8px;font:13px system-ui,"Microsoft YaHei",sans-serif;color:#344654}
+html[data-kdl-preview=observer] .nuxt-preview-label strong{color:#248641}
+html[data-kdl-preview=administrator] .nuxt-preview-label strong{color:#155eef}
+html[data-kdl-preview] .nuxt-preview-phone{position:relative;display:block;flex:none;box-sizing:border-box;width:406px;height:860px;padding:5px;border:3px solid #344654;border-radius:30px;background:white;box-shadow:0 20px 60px #253b5320}
+html[data-kdl-preview] #app[data-nuxt-route]{box-sizing:border-box;width:390px!important;height:844px!important;max-width:none;min-height:0;margin:0;overflow:hidden;border-radius:22px;background:#f7f8f6}
+html[data-kdl-preview] dialog[open]{scale:var(--kdl-preview-scale,1);transform-origin:center}
+.nuxt-persistent-workspace{display:contents}
+.nuxt-persistent-workspace[hidden],.nuxt-route-support[hidden]{display:none!important}
+.nuxt-route-support{position:absolute;right:12px;bottom:max(8px,env(safe-area-inset-bottom));z-index:800}
+.nuxt-route-support>.online-button{display:block;text-decoration:none;box-shadow:0 2px 12px #18232d18}
+.nuxt-recovery-page>.online-heading{margin:16px 14px 4px}
+.nuxt-recovery-status{display:flex;flex-direction:column;gap:12px;margin:12px 0;padding:16px;border:1px solid var(--online-line);border-radius:14px;background:white;font-size:14px;line-height:1.6}
+.nuxt-recovery-status dt{font-weight:700;color:var(--online-blue)}
+.nuxt-recovery-status dd{margin:2px 0 0}
+.nuxt-recovery-page .pilot-content>.online-button{align-self:flex-start;text-decoration:none;margin-top:auto}
+/* Keep the existing direct-child desktop layout rule across the stable host. */
+@media(min-width:760px){.fusion-phone-app:has(>.nuxt-persistent-workspace:not([hidden])>.online-classroom-hub[data-detail=true]:not([hidden])){width:min(1120px,calc(100vw - 40px))}}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f8f6"/><stop offset="1" stop-color="#eaf2f6"/></linearGradient>
+    <radialGradient id="go" cx="35%" cy="28%"><stop stop-color="#e55349"/><stop offset=".58" stop-color="#c73029"/><stop offset="1" stop-color="#ac201c"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#18232d" flood-opacity=".14"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#006b95"/></marker>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;fill:#18232d}
+      .title{font-size:38px;font-weight:700}.label{font-size:24px;font-weight:650}.small{font-size:18px;fill:#52606d}.phone{fill:#fff;stroke:#dce1e5;stroke-width:3}.card{fill:#fff;stroke:#dce1e5;stroke-width:2}.pill{fill:#fff;stroke:#e7ebe9;stroke-width:2}.muted{fill:#e8edf4}.line{stroke:#006b95;stroke-width:5;fill:none;stroke-linecap:round;marker-end:url(#arrow)}.dash{stroke-dasharray:12 12}.red{fill:#c73029}.blue{fill:#0866d9}.green{fill:#216a46}.step{font-size:19px;font-weight:650;fill:#006b95}
+    </style>
+  </defs>
+  <rect width="1800" height="980" fill="url(#bg)"/>
+  <text x="70" y="72" class="title">M009 三页面交互动效故事板 v1</text>
+  <text x="70" y="108" class="small">设计示意｜时间、幅度和缓动为首版候选｜不代表真实录音、识别、保存或下载</text>
+
+  <!-- Home -->
+  <g transform="translate(70 160)">
+    <text x="210" y="-22" text-anchor="middle" class="label">1｜首页：输入完成</text>
+    <rect class="phone" rx="42" width="420" height="720" filter="url(#shadow)"/>
+    <text x="210" y="90" text-anchor="middle" font-size="54" font-weight="800">KDL</text>
+    <text x="210" y="126" text-anchor="middle" class="small">智能观察</text>
+    <circle cx="210" cy="260" r="73" fill="#f4deda"/>
+    <circle cx="210" cy="260" r="62" fill="url(#go)"/>
+    <text x="210" y="273" text-anchor="middle" font-size="36" font-weight="800" fill="#fff">GO!</text>
+    <g class="red">
+      <ellipse cx="210" cy="176" rx="4" ry="11"/><ellipse cx="265" cy="196" rx="4" ry="10" transform="rotate(40 265 196)"/>
+      <ellipse cx="294" cy="250" rx="4" ry="11" transform="rotate(84 294 250)"/><ellipse cx="272" cy="316" rx="4" ry="10" transform="rotate(132 272 316)"/>
+      <ellipse cx="147" cy="316" rx="4" ry="10" transform="rotate(48 147 316)"/><ellipse cx="126" cy="248" rx="4" ry="11" transform="rotate(96 126 248)"/>
+    </g>
+    <rect x="38" y="380" width="344" height="62" rx="31" class="muted"/><text x="66" y="418" font-size="19">demo</text>
+    <rect x="38" y="462" width="344" height="62" rx="31" class="muted"/><text x="66" y="500" font-size="19">蓝3</text>
+    <text x="210" y="570" text-anchor="middle" class="step">暗红 → 114%弹跳 → 亮红</text>
+    <text x="210" y="604" text-anchor="middle" class="small">峰值溅出约12枚红色水滴</text>
+    <path d="M80 650H340" class="line dash"/><text x="210" y="692" text-anchor="middle" class="small">点击后GO放大、变淡</text>
+  </g>
+
+  <!-- Transition and observation -->
+  <g transform="translate(690 160)">
+    <text x="210" y="-22" text-anchor="middle" class="label">2｜KDL分流 → 观察页</text>
+    <rect class="phone" rx="42" width="420" height="720" filter="url(#shadow)"/>
+    <g font-size="54" font-weight="800">
+      <text x="148" y="92">K</text><text x="198" y="92">D</text><text x="254" y="92">L</text>
+    </g>
+    <path d="M157 112C170 96 170 86 166 78M157 112C151 250 100 410 36 650" class="line"/>
+    <path d="M214 112V78M214 112V676" class="line"/>
+    <path d="M270 112C255 96 255 86 260 78M270 112C278 260 330 438 389 650" class="line"/>
+    <text x="210" y="148" text-anchor="middle" class="small">先反方向蓄力，再沿三路冲出屏幕</text>
+
+    <g transform="translate(30 200)">
+      <text x="20" y="25" font-size="23" font-weight="700">智能观察</text>
+      <rect x="182" y="0" width="102" height="46" rx="23" class="pill"/><text x="206" y="30" font-size="18">↶</text><text x="255" y="30" font-size="18">↷</text>
+      <rect x="294" y="0" width="66" height="46" rx="23" class="pill"/><text x="327" y="30" text-anchor="middle" font-size="16">结束</text>
+      <text x="20" y="86" class="small">demo · 蓝3　2条记录</text>
+      <rect x="12" y="112" width="356" height="106" rx="24" class="card"/><circle cx="52" cy="164" r="23" fill="#e8f2f7"/><text x="52" y="172" text-anchor="middle" class="blue">▶</text><text x="88" y="151" font-size="17">第1条 · 原始转写</text><text x="88" y="184" class="small">黄三第一次没有接到球。</text>
+      <rect x="12" y="236" width="356" height="106" rx="24" class="card"/><circle cx="52" cy="288" r="23" fill="#e8f2f7"/><text x="52" y="296" text-anchor="middle" class="blue">▶</text><text x="88" y="275" font-size="17">第2条 · 待识别</text><text x="88" y="308" class="small">原音已保存，可继续录下一条</text>
+      <rect x="12" y="376" width="356" height="64" rx="24" fill="#fff" stroke="#77cafc" stroke-width="3"/><text x="190" y="416" text-anchor="middle" font-size="19" font-weight="650">按住说一条观察</text>
+    </g>
+    <g transform="translate(15 664)"><text class="step">标题 → 操作 → 摘要 → 卡片 → 录音区</text><text y="30" class="small">82% → 104% → 100%，每组错开70ms</text></g>
+  </g>
+
+  <!-- Export -->
+  <g transform="translate(1310 160)">
+    <text x="210" y="-22" text-anchor="middle" class="label">3｜导出页：步骤接力</text>
+    <rect class="phone" rx="42" width="420" height="720" filter="url(#shadow)"/>
+    <text x="34" y="68" font-size="28" font-weight="750">结束与导出</text>
+    <rect x="318" y="30" width="68" height="46" rx="23" class="pill"/><text x="352" y="59" text-anchor="middle" font-size="16">关闭</text>
+    <rect x="28" y="110" width="364" height="170" rx="24" class="card"/>
+    <circle cx="64" cy="150" r="19" class="blue"/><text x="64" y="157" text-anchor="middle" font-size="18" fill="#fff">1</text>
+    <text x="96" y="158" font-size="21" font-weight="700">导出账本</text><text x="48" y="202" class="small">TXT + JSON，同一批次</text>
+    <rect x="48" y="224" width="324" height="42" rx="21" fill="#006b95"/><text x="210" y="252" text-anchor="middle" font-size="17" fill="#fff">导出账本</text>
+    <rect x="28" y="302" width="364" height="170" rx="24" class="card"/>
+    <circle cx="64" cy="342" r="19" fill="#e5e9ec"/><text x="64" y="349" text-anchor="middle" font-size="18">2</text>
+    <text x="96" y="350" font-size="21" font-weight="700">导出原音</text><text x="48" y="394" class="small">账本交付后解锁</text>
+    <rect x="48" y="416" width="324" height="42" rx="21" fill="#e5e9ec"/><text x="210" y="444" text-anchor="middle" font-size="17" fill="#52606d">导出原音</text>
+    <rect x="28" y="500" width="364" height="58" rx="24" fill="#edf6ef"/><text x="210" y="536" text-anchor="middle" class="green" font-size="17">账本交付后，第二步轻弹解锁</text>
+    <rect x="28" y="586" width="364" height="54" rx="24" fill="#e5e9ec"/><text x="210" y="620" text-anchor="middle" class="small">确认两份文件可打开</text>
+    <text x="210" y="674" text-anchor="middle" class="step">面板上移，内容自上而下弹入</text>
+    <text x="210" y="705" text-anchor="middle" class="small">失败只留在当前步骤，不伪造成功</text>
+  </g>
+
+  <path d="M510 520C555 470 605 470 650 520" class="line dash"/>
+  <text x="580" y="455" text-anchor="middle" class="step">约1120ms</text>
+  <path d="M1130 520C1175 470 1225 470 1270 520" class="line dash"/>
+  <text x="1200" y="455" text-anchor="middle" class="step">结束通过后</text>
+
+  <rect x="70" y="920" width="1660" height="1" fill="#dce1e5"/>
+  <text x="70" y="954" class="small">共用按钮：按下放大104%｜松开缩至97%｜101.8% → 99.4% → 100.8% → 100%，260ms内轻抬两次</text>
+</svg>

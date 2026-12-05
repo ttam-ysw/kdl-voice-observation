@@ -1,0 +1,14 @@
+{
+  "description": "Unified mode switch only; no duplicate workflow or assessment injection.",
+  "hooks": {
+    "UserPromptSubmit": [{
+      "hooks": [{
+        "type": "command",
+        "command": "node \"$PLUGIN_ROOT/scripts/mode-router.mjs\"",
+        "command_windows": "node \"$env:PLUGIN_ROOT\\scripts\\mode-router.mjs\"",
+        "timeout": 10,
+        "additionalContextLimit": 450
+      }]
+    }]
+  }
+}

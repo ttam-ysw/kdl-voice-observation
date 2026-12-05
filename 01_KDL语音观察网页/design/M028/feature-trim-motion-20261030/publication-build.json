@@ -1,0 +1,33 @@
+{
+  "status": "STATIC_DEMO_PACKAGED_NOT_DEPLOYED",
+  "slug": "feature-trim-motion-20261030-c4a2",
+  "url": "https://preview.kdl-observe.cn/design/feature-trim-motion-20261030-c4a2/",
+  "archive": "D:\\codexproject\\KDL_Intelligent_Observation_Clean\\01_KDL语音观察网页\\design\\M028\\feature-trim-motion-20261030\\feature-trim-motion-20261030-c4a2.tar.gz",
+  "archiveSha256": "58835785d3ccb8743434a4ae550c01290b2193daf51ff46182b3cef4b7566b67",
+  "publisherFile": "publish-demo.py",
+  "publisherSha256": "426e0f6d0353db67c69bd2a38e8450a373d9cd293997d697550dd2003b9ef3f0",
+  "files": {
+    "200.html": "7fab655a1f36f75a4da252ec34491550453c8f25be7b76d3a65cef95ca117f2f",
+    "404.html": "882324952e870594cf8baf232d0840f2bf86c9b39c16dbec8081758670054128",
+    "_nuxt/BAxM380t.js": "473c690a118f4901e0653dd0f4fdb0f8fc2598d596da6d2f5615ef0c981db91b",
+    "_nuxt/BB8mFFd-.js": "f9c5c872dbf46646c666720f11c800538028afa56f3c9d5ac2aca02cf8359982",
+    "_nuxt/C-StajWo.js": "0f13fe97967a06e9a673f8f7925a4e9aa10b111299b11aac7589cf3aa5ed0495",
+    "_nuxt/CeMS18GC.js": "a1047ea0f5a1c7c31c8c96e5a3f5a0ab79708a76f7c36c3630a5e50a8d59bc79",
+    "_nuxt/DquwOXwq.js": "f74295b7f8e2181aa8eed210ef05606cba7187645b012870a5c0fff110142cd9",
+    "_nuxt/entry.BFmM8Qju.css": "702f554d27d2b0db244d7b05e4e259a46237f3bb438b8e0c1408366ba7a4f540",
+    "_nuxt/error-404.C6_liQMl.css": "5290207a4c491f12789e6de855d492a6554047422e1a60ea9887f157acf46428",
+    "_nuxt/error-500.CDT5UP77.css": "62db20f2a93c6953c5e3c24aa1e0b0750c879c9f95749191200b4cc8a2a6f481",
+    "_nuxt/inflate-worker-C61EUSLj.js": "2e2dace289dbeea441d21d42495b9da3f905504724d147fe18fc5b9cb3ab2bd2",
+    "index.html": "882324952e870594cf8baf232d0840f2bf86c9b39c16dbec8081758670054128",
+    "kdl-logo.png": "225e09df683ae42b6065b7171125ab48dce2f756c4b81a4956ef52efa4a7c095",
+    "publication-manifest.json": "7891e41ecfc812b6ffb100fb41e8df044b5f87255e0cf123a5368a1f09e96c13"
+  },
+  "bytes": 762040,
+  "inlineScriptHashes": [
+    "sha256-7In0XUxeQ+5uYtzJekGhZ2QzOwKQUEs9WGm9LsxkRpY=",
+    "sha256-fs4LCY92HdJIN1pJK8XL5uUzFQdhh695Ns+3ZqiBnTY=",
+    "sha256-kYFuzjTtFvCEOCCUOmnqpObEk+3KAXFjUUqScNxNdu4=",
+    "sha256-rt56R2diGNfzM14BSLoGY5BR7OLO3qnBncSh7jCW95Q="
+  ],
+  "contentSecurityPolicy": "default-src 'none'; script-src 'self' 'sha256-7In0XUxeQ+5uYtzJekGhZ2QzOwKQUEs9WGm9LsxkRpY=' 'sha256-fs4LCY92HdJIN1pJK8XL5uUzFQdhh695Ns+3ZqiBnTY=' 'sha256-kYFuzjTtFvCEOCCUOmnqpObEk+3KAXFjUUqScNxNdu4=' 'sha256-rt56R2diGNfzM14BSLoGY5BR7OLO3qnBncSh7jCW95Q='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src https://preview.kdl-observe.cn/design/feature-trim-motion-20261030-c4a2/; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; worker-src 'none'"
+}

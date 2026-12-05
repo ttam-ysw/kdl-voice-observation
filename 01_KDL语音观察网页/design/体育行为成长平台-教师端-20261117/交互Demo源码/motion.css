@@ -1,0 +1,62 @@
+/* Values adapted from KDL-MOTION-v3 and the common KDL dialog surface. */
+.phone > .teacher-dialog-layer {
+  position: absolute;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  overflow: hidden;
+  background: rgb(24 35 45 / 20%);
+  animation: teacher-dialog-scrim 220ms ease-out both;
+}
+
+.teacher-dialog-layer > .teacher-dialog {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 16px;
+  width: min(100%, 360px);
+  max-height: 100%;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--kdl-ui-panel-radius);
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 14px 30px rgb(24 35 45 / 15%);
+  animation: teacher-dialog-open 460ms cubic-bezier(.18,.76,.28,1) both;
+}
+
+.teacher-dialog > h2 {
+  font-size: 20px;
+}
+
+.teacher-dialog-content {
+  min-height: 0;
+  overflow: auto;
+  white-space: pre-line;
+  line-height: 1.6;
+}
+
+.teacher-dialog-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@keyframes teacher-dialog-scrim {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes teacher-dialog-open {
+  from { clip-path: inset(33% 34% round var(--kdl-ui-panel-radius)); opacity: 0; }
+  78% { clip-path: inset(0 round var(--kdl-ui-panel-radius)); opacity: 1; }
+  to { clip-path: inset(0 round var(--kdl-ui-panel-radius)); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phone > .teacher-dialog-layer,
+  .teacher-dialog-layer > .teacher-dialog {
+    animation: none;
+  }
+}

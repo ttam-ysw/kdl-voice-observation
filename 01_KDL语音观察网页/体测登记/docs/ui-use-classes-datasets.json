@@ -1,0 +1,28 @@
+{
+  "goalId": "T001",
+  "targets": [
+    "public/recorder-bridge.js",
+    "public/microphone.js",
+    "public/library-ui.css",
+    "public/index.html",
+    "public/app.js",
+    "public/fixed-screen.css",
+    "public/fixed-screen.js",
+    "public/wheel-picker.js"
+  ],
+  "adjustments": [
+    "原冻结录音、颜料动效、tokens和品牌保持；真实语音adapter延用。",
+    "增加固定课堂/前后测切换、签到内部滚动、独立新增弹层，沿用原卡片与230ms减少动效支持。",
+    "项目选择改下拉以容纳自定义项目，分秒/秒小数/米小数继续使用现有滚轮。",
+    "未登记卡片浅红底和深红文字并保留文本标签。"
+  ],
+  "verificationRefs": [
+    "evidence/classes-datasets/verification.json",
+    "evidence/classes-datasets/attendance.png",
+    "evidence/classes-datasets/results.png",
+    "evidence/classes-datasets/export-verification.json",
+    "evidence/v10-regression/verification.json",
+    "evidence/live-v11/verification.json",
+    "evidence/live-v11-voice/verification.json"
+  ]
+}

@@ -1,0 +1,6 @@
+<script setup lang="ts">
+import type { KdlState } from '../types.ts';
+withDefaults(defineProps<{ state?: KdlState; title?: string; live?: boolean }>(), { state: 'normal', live: true });
+</script>
+<template><section class="kdl-notice" data-kdl-ui="notice" :data-state="state" :role="live ? state === 'error' ? 'alert' : 'status' : undefined"><strong v-if="title" class="kdl-notice__title">{{ title }}</strong><div class="kdl-notice__body"><slot /></div><div v-if="$slots.actions" class="kdl-notice__actions"><slot name="actions" /></div></section></template>
+<style scoped>.kdl-notice{box-sizing:border-box;display:flex;flex-direction:column;gap:6px;padding:10px 12px;border:1px solid var(--kdl-ui-line);border-radius:12px;background:var(--kdl-ui-muted-surface);color:var(--kdl-ui-muted);font:400 var(--kdl-ui-text-sm)/1.6 var(--kdl-ui-font);overflow-wrap:anywhere}.kdl-notice[data-state=success]{background:var(--kdl-ui-green-soft);color:var(--kdl-ui-green)}.kdl-notice[data-state=error]{background:var(--kdl-ui-red-soft);color:var(--kdl-ui-red)}.kdl-notice[data-state=loading],.kdl-notice[data-state=pending]{background:var(--kdl-ui-blue-soft);color:var(--kdl-ui-blue)}.kdl-notice__title{font-size:var(--kdl-ui-text-md)}.kdl-notice__body{min-inline-size:0}.kdl-notice__actions{display:flex;flex-wrap:wrap;gap:8px}</style>
